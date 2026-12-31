@@ -1,0 +1,2607 @@
+{
+ "meta": {
+  "title": "أصول قبطية — بيشاي ١٩٦٤",
+  "layer": "موثّق",
+  "count": 98,
+  "desc": "فحص بيشاي ٢٠٥ كلمة قيل إنها قبطية وقبل ١٠٩ فقط. الطبقة الوحيدة اللي بنقول عليها «مؤكد»."
+ },
+ "entries": [
+  {
+   "id": "b-آ",
+   "word": "آ",
+   "coptic": "ⲁⲁ",
+   "meaning": "أيوه / نعم",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٣٩",
+   "confidence": "مؤكد",
+   "note": "القبطي ٢ (الألف) اتشال فطال الحرف",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲁⲁ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": ""
+  },
+  {
+   "id": "b-آل",
+   "word": "آل",
+   "coptic": "ⲁⲗ",
+   "meaning": "لعبة حصى (عن صبحي)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٠",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲁⲗ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": ""
+  },
+  {
+   "id": "b-باج",
+   "word": "باج",
+   "coptic": "ⲡⲱϣⲉ / ⲡⲱⲕⲉ / ⲡⲁⲕⲉ",
+   "meaning": "الجزء اللي بيفضل من الأرض للبرسيم أو الفول",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٠",
+   "confidence": "مرجّح",
+   "note": "بيشاي قال possibly",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲡⲱϣⲉ",
+     "label": "",
+     "note": ""
+    },
+    {
+     "form": "ⲡⲱⲕⲉ",
+     "label": "",
+     "note": ""
+    },
+    {
+     "form": "ⲡⲁⲕⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«شِقفة»"
+  },
+  {
+   "id": "b-بجلولة",
+   "word": "بجلولة",
+   "coptic": "ⲡⲉⲕⲉⲗⲱⲗ",
+   "meaning": "فقاعة (هوا)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٠",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲡⲉⲕⲉⲗⲱⲗ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "بأداة التعريف"
+  },
+  {
+   "id": "b-بقرور",
+   "word": "بقرور",
+   "coptic": "ⲡⲉⲕⲣⲟⲡ",
+   "meaning": "ضفدع (في الصعيد)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٠",
+   "confidence": "مؤكد",
+   "note": "دخل الأول صعيدي وبعدين القاهرة خدتها بقرير",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲡⲉⲕⲣⲟⲡ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "بأداة التعريف · «الضفدع»"
+  },
+  {
+   "id": "b-بقوطي",
+   "word": "بقوطي",
+   "coptic": "ⲡⲕⲟⲧⲡⲉ",
+   "meaning": "سلة صغيرة (وسط مصر)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٠",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲡⲕⲟⲧⲡⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "بأداة التعريف"
+  },
+  {
+   "id": "b-بلهوم",
+   "word": "بلهوم",
+   "coptic": "ⲃⲁⲗϩⲁⲙⲟⲧ",
+   "meaning": "يتفزلك / يهيّص",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٠",
+   "confidence": "مؤكد",
+   "note": "اسم قبيلة البلميين المعروفين بالتفزلك",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲃⲁⲗϩⲁⲙⲟⲧ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": ""
+  },
+  {
+   "id": "b-بلشوم",
+   "word": "بلشوم",
+   "coptic": "ⲡⲉⲗϣⲱⲃ",
+   "meaning": "طير البلشون",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٠",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲡⲉⲗϣⲱⲃ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "بأداة التعريف · «البلشون»"
+  },
+  {
+   "id": "b-برسيم",
+   "word": "برسيم",
+   "coptic": "ⲃⲉⲣⲥⲓⲙ",
+   "meaning": "البرسيم / الفصفصة",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٠",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲃⲉⲣⲥⲓⲙ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": ""
+  },
+  {
+   "id": "b-بشاروش",
+   "word": "بشاروش",
+   "coptic": "ⲡⲉⲧⲟⲣⲉϥⲣⲱϥ",
+   "meaning": "طير الفلامنجو (عن سبيرو)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٠",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲡⲉⲧⲟⲣⲉϥⲣⲱϥ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«اللي لونه أحمر»"
+  },
+  {
+   "id": "b-بيخ",
+   "word": "بيخ",
+   "coptic": "ⲡⲓϣ",
+   "meaning": "كلمة بيقولها الولاد لما يخوّفوا بعض",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٠",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲡⲓϣ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«الشيطان»"
+  },
+  {
+   "id": "b-بصارة",
+   "word": "بصارة",
+   "coptic": "ⲡⲓⲥⲁⲣⲱⲡⲓⲥⲁⲣⲱ",
+   "meaning": "الفول المطبوخ",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٠",
+   "confidence": "مرجّح",
+   "note": "بيشاي قال possibly",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲡⲓⲥⲁⲣⲱⲡⲓⲥⲁⲣⲱ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«يطبخ» · «فول»"
+  },
+  {
+   "id": "b-بشكة",
+   "word": "بشكة",
+   "coptic": "ⲡⲓϣⲱ",
+   "meaning": "جزء من المحراث / حده (عن فيتشيخل وصبحي)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤١",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲡⲓϣⲱ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "بأداة التعريف · «مقبض المحراث»"
+  },
+  {
+   "id": "b-بشبش",
+   "word": "بشبش",
+   "coptic": "ⲡϣⲟⲡϣ",
+   "meaning": "زغرودة/نداء ترحيب في الأفراح الريفية",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤١",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲡϣⲟⲡϣ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "بأداة التعريف · «استقبال، تسلية»"
+  },
+  {
+   "id": "b-بوري",
+   "word": "بوري",
+   "coptic": "ⲃⲱⲣⲉ",
+   "meaning": "نوع سمك (بوري)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤١",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲃⲱⲣⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "كرام · «سمك نيلج cephalus»"
+  },
+  {
+   "id": "b-برش",
+   "word": "برش",
+   "coptic": "ⲡⲟⲣϣ",
+   "meaning": "حَصيرة من سعف النخل",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤١",
+   "confidence": "مؤكد",
+   "note": "بيشاي أكّد إنها مش عربية",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲡⲟⲣϣ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«يفرش»"
+  },
+  {
+   "id": "b-بوش",
+   "word": "بوش",
+   "coptic": "ⲡⲟⲟⲩϣ / ⲡⲱⲟⲩϣ",
+   "meaning": "عصيدة (عن فيتشيخل)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤١",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲡⲟⲟⲩϣ",
+     "label": "صعيدي",
+     "note": ""
+    },
+    {
+     "form": "ⲡⲱⲟⲩϣ",
+     "label": "بحيري",
+     "note": ""
+    }
+   ],
+   "copticNote": "«عصيدة»"
+  },
+  {
+   "id": "b-دميرة",
+   "word": "دميرة",
+   "coptic": "ⲧⲉⲙⲏⲣⲉ",
+   "meaning": "وقت فيضان النيل",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤١",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲧⲉⲙⲏⲣⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«المية العالية، الفيضان»"
+  },
+  {
+   "id": "b-دبة",
+   "word": "دبّة",
+   "coptic": "ⲧⲉⲃⲱ",
+   "meaning": "ترباس باب خشب",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤١",
+   "confidence": "مؤكد",
+   "note": "قلب t لـ d شاذ",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲧⲉⲃⲱ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "بأداة التعريف"
+  },
+  {
+   "id": "b-فلت",
+   "word": "فلت",
+   "coptic": "ⲫⲗⲁⲧ",
+   "meaning": "المقعدة/الفخذ (عن صبحي)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤١",
+   "confidence": "مرجّح",
+   "note": "بيشاي قال إن أصلها القبطي غير مؤكد",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲫⲗⲁⲧ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«فخذ، ورك»"
+  },
+  {
+   "id": "b-فرفر",
+   "word": "فرفر",
+   "coptic": "ϥⲟⲣϥⲉⲣ",
+   "meaning": "يرفرف بجناحيه وهو واقع",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤١",
+   "confidence": "مرجّح",
+   "note": "ممكن تكون مقلوبة من rafraf العربي",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϥⲟⲣϥⲉⲣ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«يقع، يندفع»"
+  },
+  {
+   "id": "b-فط",
+   "word": "فط",
+   "coptic": "ⲡⲱⲧ",
+   "meaning": "ينط أو يجري",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤١",
+   "confidence": "مؤكد",
+   "note": "منها فطّاط",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲡⲱⲧ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«يهرب»"
+  },
+  {
+   "id": "b-فوطة",
+   "word": "فوطة",
+   "coptic": "ⲫⲱⲧⲉ",
+   "meaning": "فوطة / منشفة",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤١",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲫⲱⲧⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«يمسح»"
+  },
+  {
+   "id": "b-غشوة",
+   "word": "غشوة",
+   "coptic": "ⲕⲁϫⲱⲟⲩ",
+   "meaning": "نوع سمك (كرام)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤١",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲕⲁϫⲱⲟⲩ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«من ضمن السمك»"
+  },
+  {
+   "id": "b-جيل",
+   "word": "جيل",
+   "coptic": "ⲕⲏⲗ",
+   "meaning": "نوع سمك",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤١",
+   "confidence": "مؤكد",
+   "note": "شال صيغة الصعيدي منها",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲕⲏⲗ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«سمكة»"
+  },
+  {
+   "id": "b-هجاص",
+   "word": "هجّاص",
+   "coptic": "ⲣⲁϫⲉⲟⲩⲁϣ",
+   "meaning": "ثرثار / كتّير الكلام",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤١",
+   "confidence": "مؤكد",
+   "note": "منها حقيق «يتفزلك بالكلام» وتجحيص «تفزلك» (ص ٤٢)",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲣⲁϫⲉⲟⲩⲁϣ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«اللي بيتكلم»"
+  },
+  {
+   "id": "b-هلوس",
+   "word": "هلوس",
+   "coptic": "ϩⲁⲗⲱⲟⲩϣ",
+   "meaning": "بيت العنكبوت",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٢",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϩⲁⲗⲱⲟⲩϣ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«شبكة العنكبوت»"
+  },
+  {
+   "id": "b-همس-همس",
+   "word": "همّس",
+   "coptic": "ϩⲙⲟⲟⲥ",
+   "meaning": "يقعد (عن فيتشيخل)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٢",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϩⲙⲟⲟⲥ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«يقعد، يسكن، يفضل»"
+  },
+  {
+   "id": "b-هوجل",
+   "word": "هوجل",
+   "coptic": "ϩⲁⲧϣⲁⲗ",
+   "meaning": "مرساة / أنجر (عن صبحي)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٢",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϩⲁⲧϣⲁⲗ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": ""
+  },
+  {
+   "id": "b-هوش",
+   "word": "هوش",
+   "coptic": "ϩⲱϣ",
+   "meaning": "يتفزلك بالكلام الخشن",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٢",
+   "confidence": "مؤكد",
+   "note": "منها «تهويش» و«هوّاش»",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϩⲱϣ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«يشتم أو يهين»"
+  },
+  {
+   "id": "b-هيبة",
+   "word": "هيبة",
+   "coptic": "ϩⲏⲃⲁ",
+   "meaning": "طير (أبو قردان/الطير النيلي) (عن صبحي)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٢",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϩⲏⲃⲁ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«طير أبو منجل»"
+  },
+  {
+   "id": "b-هنية",
+   "word": "هنية",
+   "coptic": "ϩⲟⲩⲛⲉ",
+   "meaning": "حاجة / أمر / شيء",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٢",
+   "confidence": "مؤكد",
+   "note": "بيشاي: اتحولت لـ honye وبعدين hnayye على وزن تصغير عربي",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϩⲟⲩⲛⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": ""
+  },
+  {
+   "id": "b-حلوم",
+   "word": "حلوم",
+   "coptic": "ϩⲁⲗⲱⲙ",
+   "meaning": "جبنة قريش / جبنة كريمية",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٢",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϩⲁⲗⲱⲙ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«جبنة»"
+  },
+  {
+   "id": "b-حندوس",
+   "word": "حندوس",
+   "coptic": "ϩⲁⲛⲧⲟⲩⲥ",
+   "meaning": "دحّوس / عظاية (عن صبحي)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٢",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϩⲁⲛⲧⲟⲩⲥ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": ""
+  },
+  {
+   "id": "b-حنطور",
+   "word": "حنطور",
+   "coptic": "ⲉϩⲧⲱⲣ",
+   "meaning": "حنطور / عربية حنطور",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٢",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲉϩⲧⲱⲣ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«خيول»"
+  },
+  {
+   "id": "b-إدى",
+   "word": "إدّى",
+   "coptic": "ϯ",
+   "meaning": "أعطى",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٢",
+   "confidence": "مرجّح",
+   "note": "بيشاي وصف صيغة «إدّي» بالأمر إنها مشكلة لأنها مش على وزن عربي معروف",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϯ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«يعطي»"
+  },
+  {
+   "id": "b-جكس",
+   "word": "جكس",
+   "coptic": "ϫⲱⲕⲥ",
+   "meaning": "ضرطة / خروج ريح (في الصعيد، وفي القاهرة «جِس»)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٣",
+   "confidence": "مؤكد",
+   "note": "بيشاي وصف تفخيم الحرف بالشاذ",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϫⲱⲕⲥ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "كرام"
+  },
+  {
+   "id": "b-كعكة",
+   "word": "كعكة",
+   "coptic": "ⲕⲁⲕⲉ",
+   "meaning": "كعكة / كحكة",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٣",
+   "confidence": "محل خلاف",
+   "note": "بيشاي نفسه مش حاسم: ممكن قبطي وممكن فارسي، وقال إنه ميّال للقبطي",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [
+    {
+     "note": "بيشاي نفسه مش حاسم: ممكن قبطي وممكن فارسي، وقال إنه ميّال للقبطي"
+    }
+   ],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲕⲁⲕⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": ""
+  },
+  {
+   "id": "b-كاكولة",
+   "word": "كاكولة",
+   "coptic": "ⲕⲟⲩⲕⲗⲉ",
+   "meaning": "لبسة خارجية / قلنسوة",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٣",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲕⲟⲩⲕⲗⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«قلنسوة الرهبان»"
+  },
+  {
+   "id": "b-كلع",
+   "word": "كلع",
+   "coptic": "ⲕⲱⲗϫ",
+   "meaning": "يعرج",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٣",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲕⲱⲗϫ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«يتقوّس»"
+  },
+  {
+   "id": "b-كلح",
+   "word": "كلح",
+   "coptic": "ⲕⲱⲗϩ",
+   "meaning": "كوز الدرة بعد ما تفرط",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٣",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲕⲱⲗϩ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«يضرب»"
+  },
+  {
+   "id": "b-كاس",
+   "word": "كاس",
+   "coptic": "ⲕⲏⲥ",
+   "meaning": "نحس / وجع (بتقوله الستات في المأتم)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٣",
+   "confidence": "مرجّح",
+   "note": "صبحي ذكر ⲕⲁⲥ «وجع» بدون مرجع",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲕⲏⲥ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«دفن أو جثة»"
+  },
+  {
+   "id": "b-كخ",
+   "word": "كخ",
+   "coptic": "ⲕⲁϩ",
+   "meaning": "وسخ",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٣",
+   "confidence": "مرجّح",
+   "note": "بيشاي: نقل القبطي ϩ كـ خ نادر جدًا وده بيلقي شك",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲕⲁϩ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«تراب، أرض»"
+  },
+  {
+   "id": "b-لبيس",
+   "word": "لبيس",
+   "coptic": "ⲗⲁⲃⲓⲥ",
+   "meaning": "نوع سمك",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٣",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲗⲁⲃⲓⲥ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "كرام · «سمك cyprinus niloticus»"
+  },
+  {
+   "id": "b-لج",
+   "word": "لجّ",
+   "coptic": "ⲗⲱϣ",
+   "meaning": "يبقى عنيد / مصرّ",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٣",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲗⲱϣ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«وقح، مصرّ»"
+  },
+  {
+   "id": "b-لبان",
+   "word": "لبان",
+   "coptic": "ⲗⲉⲃⲁⲛ",
+   "meaning": "حبل/كيبل المركب",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٣",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲗⲉⲃⲁⲛ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": ""
+  },
+  {
+   "id": "b-مجور",
+   "word": "مجور",
+   "coptic": "ⲙⲁϫⲱⲣ",
+   "meaning": "طاجن/برمة العجين",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٣",
+   "confidence": "محل خلاف",
+   "note": "بيشاي: الصيغة القبطية مش مدوّنة كلمة واحدة، والتطور ممكن",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [
+    {
+     "note": "بيشاي: الصيغة القبطية مش مدوّنة كلمة واحدة، والتطور ممكن"
+    }
+   ],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲙⲁϫⲱⲣ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«مكان»"
+  },
+  {
+   "id": "b-مرسي",
+   "word": "مرسي",
+   "coptic": "ⲙⲁⲣⲏⲥ",
+   "meaning": "جهة القبلي / جنوبي (في الريح)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٣",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲙⲁⲣⲏⲥ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«البلاد الجنوبية»"
+  },
+  {
+   "id": "b-مبي",
+   "word": "مبي",
+   "coptic": "ⲙⲙⲟⲟⲩⲡⲉ",
+   "meaning": "مية للشرب (بتتقال للعيال)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٣",
+   "confidence": "مؤكد",
+   "note": "بيشاي: فيه قلب بين ⲡ وⲙ",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲙⲙⲟⲟⲩⲡⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«مية»"
+  },
+  {
+   "id": "b-ميهياص",
+   "word": "ميهياص",
+   "coptic": "ⲙⲉϩⲛⲟⲩϣ",
+   "meaning": "متفزلك / متنفخ",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٣",
+   "confidence": "محل خلاف",
+   "note": "بيشاي قال perhaps",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [
+    {
+     "note": "بيشاي قال perhaps"
+    }
+   ],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲙⲉϩⲛⲟⲩϣ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«مليان»"
+  },
+  {
+   "id": "b-مناو",
+   "word": "مناو",
+   "coptic": "ⲙⲁⲩ",
+   "meaning": "هُناك (عن صبحي)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٤",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲙⲁⲩ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«هناك»"
+  },
+  {
+   "id": "b-مناي",
+   "word": "مناي",
+   "coptic": "ⲙⲁⲓ",
+   "meaning": "هُنا (عن صبحي)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٤",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲙⲁⲓ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«هنا»"
+  },
+  {
+   "id": "b-نباري",
+   "word": "نباري",
+   "coptic": "ⲛⲁⲡⲣⲉ",
+   "meaning": "محصول الدرة الشتوي",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٤",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲛⲁⲡⲣⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": ""
+  },
+  {
+   "id": "b-ناف",
+   "word": "ناف",
+   "coptic": "ⲛⲁϩⲃ",
+   "meaning": "نِير المحراث (عن صبحي)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٤",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲛⲁϩⲃ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«نير»"
+  },
+  {
+   "id": "b-نغرة",
+   "word": "نغرة",
+   "coptic": "ⲛⲁϩⲣⲁⲣⲏ",
+   "meaning": "حر النهار (في الصعيد)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٤",
+   "confidence": "محل خلاف",
+   "note": "بيشاي قال perhaps",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [
+    {
+     "note": "بيشاي قال perhaps"
+    }
+   ],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲛⲁϩⲣⲁⲣⲏ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«شمس قوية»"
+  },
+  {
+   "id": "b-ننوس",
+   "word": "ننوس",
+   "coptic": "ⲛⲁⲛⲟⲩϥ",
+   "meaning": "لطيف/ظريف/مُدلّل",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٤",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲛⲁⲛⲟⲩϥ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": ""
+  },
+  {
+   "id": "b-نش",
+   "word": "نش",
+   "coptic": "ⲛⲟϭ",
+   "meaning": "كبير (عن صبحي)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٤",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲛⲟϭ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": ""
+  },
+  {
+   "id": "b-نيشة",
+   "word": "نيشة",
+   "coptic": "ⲛⲟⲩϣⲉ",
+   "meaning": "حُمّى (خصوصًا التيفود)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٤",
+   "confidence": "مرجّح",
+   "note": "معنى القبطي مش معروف بالظبط",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲛⲟⲩϣⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": ""
+  },
+  {
+   "id": "b-رطاوي",
+   "word": "رطاوي",
+   "coptic": "ⲣⲁⲡⲧⲟⲟⲩ",
+   "meaning": "مكيال غلة = ربع كيلة (في الصعيد)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٤",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲣⲁⲡⲧⲟⲟⲩ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": ""
+  },
+  {
+   "id": "b-رمريم",
+   "word": "رمريم",
+   "coptic": "ⲣⲁⲙⲉ",
+   "meaning": "سمك صغير (عن صبحي)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٤",
+   "confidence": "محل خلاف",
+   "note": "بيشاي قال possibly",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [
+    {
+     "note": "بيشاي قال possibly"
+    }
+   ],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲣⲁⲙⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "كرام · «سمك بلطي»"
+  },
+  {
+   "id": "b-راي",
+   "word": "راي",
+   "coptic": "ⲣⲏⲓ",
+   "meaning": "نوع سمك",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٤",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲣⲏⲓ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "كرام · «سمك alestes dentes»"
+  },
+  {
+   "id": "b-ريتة",
+   "word": "ريتة",
+   "coptic": "ⲣⲓⲧⲁ",
+   "meaning": "نبات الصابون (sapindus)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٤",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲣⲓⲧⲁ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«نبات، زهر الغار»"
+  },
+  {
+   "id": "b-سمت",
+   "word": "سمت",
+   "coptic": "ⲥⲁⲙⲓⲧ",
+   "meaning": "خبز ناعم من دقيق فاخر",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٤",
+   "confidence": "مؤكد",
+   "note": "بيشاي: شكلها سامد/سيميد العربي لكن حرف t بيورّي إنها من القبطي",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲥⲁⲙⲓⲧ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«دقيق ناعم»"
+  },
+  {
+   "id": "b-ساس",
+   "word": "ساس",
+   "coptic": "ⲥⲁⲁⲥⲉ",
+   "meaning": "مشاقة (قش الكتان)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٤",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲥⲁⲁⲥⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«مشاقة»"
+  },
+  {
+   "id": "b-سنو",
+   "word": "سنّو",
+   "coptic": "ⲥⲛⲁⲩ",
+   "meaning": "الدور التاني في لعبة الكورة عند أولاد الريف",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٤",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲥⲛⲁⲩ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«اتنين»"
+  },
+  {
+   "id": "b-شبوة",
+   "word": "شبوة",
+   "coptic": "ϣⲃⲣⲣⲏ",
+   "meaning": "شبورة / ضباب",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٤",
+   "confidence": "محل خلاف",
+   "note": "بيشاي قال perhaps",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [
+    {
+     "note": "بيشاي قال perhaps"
+    }
+   ],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϣⲃⲣⲣⲏ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«تغيّر الشمس»"
+  },
+  {
+   "id": "b-شال",
+   "word": "شال",
+   "coptic": "ⲕⲏⲗ",
+   "meaning": "سمك (إحالة لمدخل جيل)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٤",
+   "confidence": "مرجّح",
+   "note": "مدخل إحالة عند بيشاي، مش شرح مستقل",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲕⲏⲗ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«جيل»"
+  },
+  {
+   "id": "b-شمر-شمار",
+   "word": "شمر / شمّار",
+   "coptic": "ϣⲁⲙⲁϩⲣ",
+   "meaning": "نبات الشمر (الينسون البري)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٥",
+   "confidence": "مؤكد",
+   "note": "أصل الكلمة القبطية نفسها لسه مش معروف",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϣⲁⲙⲁϩⲣ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«شمر»"
+  },
+  {
+   "id": "b-شاشا",
+   "word": "شاشا",
+   "coptic": "ϣⲁ",
+   "meaning": "يطلع/يبان (للقمر والنجوم والفجر)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٥",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϣⲁ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«يطلع»"
+  },
+  {
+   "id": "b-شوشو",
+   "word": "شوشو",
+   "coptic": "ϣⲟⲩϣⲟⲩ",
+   "meaning": "يضرب بالكرباج",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٥",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϣⲟⲩϣⲟⲩ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«يضرب، يدوس»"
+  },
+  {
+   "id": "b-شبار",
+   "word": "شبار",
+   "coptic": "ϣⲡⲉⲣⲉ",
+   "meaning": "عجيبة/دهشة (في «شبار شبار عليّا»)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٥",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϣⲡⲉⲣⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«عجيبة»"
+  },
+  {
+   "id": "b-شلجل",
+   "word": "شلجل",
+   "coptic": "ϣⲗⲟⲕⲗⲉ",
+   "meaning": "جرس (عن فيتشيخل)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٥",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϣⲗⲟⲕⲗⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«جرس»"
+  },
+  {
+   "id": "b-شلبة",
+   "word": "شلبة",
+   "coptic": "ϣⲗⲁⲗⲟⲟⲩ",
+   "meaning": "نوع سمك (السلور)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٥",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϣⲗⲁⲗⲟⲟⲩ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "كرام · «سمك silurus mystus»"
+  },
+  {
+   "id": "b-شنف",
+   "word": "شنف",
+   "coptic": "ϣⲛⲟϥϣⲉⲛⲟϥ",
+   "meaning": "شنفة/شوال قش",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٥",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϣⲛⲟϥϣⲉⲛⲟϥ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«سلة أو قفص»"
+  },
+  {
+   "id": "b-شنتيان",
+   "word": "شنتيان",
+   "coptic": "ϣⲉⲛⲧⲱ",
+   "meaning": "لباس داخلي واسع (عن صبحي)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٥",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϣⲉⲛⲧⲱ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«لباس كتان»"
+  },
+  {
+   "id": "b-شوب",
+   "word": "شوب",
+   "coptic": "ϣⲱⲧϣⲟⲧ",
+   "meaning": "حر النهار / لفحة الشمس",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٥",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϣⲱⲧϣⲟⲧ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«نار أو يحرق»"
+  },
+  {
+   "id": "b-شونة",
+   "word": "شونة",
+   "coptic": "ϣⲱⲛⲉ",
+   "meaning": "مخزن الغلة",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٥",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϣⲱⲛⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "تنطق shewne"
+  },
+  {
+   "id": "b-شيشة",
+   "word": "شيشة",
+   "coptic": "ϣⲟⲩϣⲧ",
+   "meaning": "شباك صغير / روشان",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٥",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϣⲟⲩϣⲧ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«شباك»"
+  },
+  {
+   "id": "b-شوشة",
+   "word": "شوشة",
+   "coptic": "ϣⲱϣ",
+   "meaning": "خصلة شعر / عُرف",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٥",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϣⲱϣ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«خصلة أو ضفيرة»"
+  },
+  {
+   "id": "b-سكة",
+   "word": "سكة",
+   "coptic": "ⲥⲕⲁⲓ",
+   "meaning": "سكة المحراث / السكة الحديدة",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٥",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲥⲕⲁⲓ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«يحرث»"
+  },
+  {
+   "id": "b-سر",
+   "word": "سر",
+   "coptic": "ⲥⲏⲣ",
+   "meaning": "مالح (سر المية)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٥",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲥⲏⲣ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": ""
+  },
+  {
+   "id": "b-تف",
+   "word": "تف",
+   "coptic": "ⲧⲁϥ",
+   "meaning": "يبصق / يتف",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٦",
+   "confidence": "مؤكد",
+   "note": "منها «تفّة» و«متفوف عليه»",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲧⲁϥ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": ""
+  },
+  {
+   "id": "b-تخ",
+   "word": "تخ",
+   "coptic": "ⲧⲁϩⲉ",
+   "meaning": "يسكر",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٦",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲧⲁϩⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«يسكر»"
+  },
+  {
+   "id": "b-تمساح",
+   "word": "تمساح",
+   "coptic": "ⲉⲙⲥⲁϩ",
+   "meaning": "التمساح",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٦",
+   "confidence": "مؤكد",
+   "note": "دخل بأداة التعريف القبطية",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲉⲙⲥⲁϩ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«التمساح»"
+  },
+  {
+   "id": "b-توت",
+   "word": "توت",
+   "coptic": "ⲧⲱⲟⲩⲧⲉ",
+   "meaning": "يجمع (في «توت يا حاوي»)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٦",
+   "confidence": "مؤكد",
+   "note": "مش شهر توت",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲧⲱⲟⲩⲧⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«يتجمع»"
+  },
+  {
+   "id": "b-طاش",
+   "word": "طاش",
+   "coptic": "ⲧⲁϣ",
+   "meaning": "حد الأرض / التخم",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٦",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲧⲁϣ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«حد، تخم»"
+  },
+  {
+   "id": "b-طياب",
+   "word": "طياب",
+   "coptic": "ⲧⲟⲩⲉⲓⲁⲧⲧⲏⲩ",
+   "meaning": "ريح شرقية / الهوا الشرقي",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٦",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲧⲟⲩⲉⲓⲁⲧⲧⲏⲩ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«ريح» · «شرق»"
+  },
+  {
+   "id": "b-طحمة",
+   "word": "طحمة",
+   "coptic": "ⲧⲱϩⲙ",
+   "meaning": "عزومة / دعوة (عن صبحي)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٦",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲧⲱϩⲙ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«يدعو»"
+  },
+  {
+   "id": "b-طوبة",
+   "word": "طوبة",
+   "coptic": "ⲧⲱⲃⲉ",
+   "meaning": "الطوب / الآجر",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٦",
+   "confidence": "مؤكد",
+   "note": "منها كلمة adobe الإنجليزية عن at-ṭūba. مش شهر طوبة",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲧⲱⲃⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": ""
+  },
+  {
+   "id": "b-طورية",
+   "word": "طورية",
+   "coptic": "ⲧⲟⲣⲓ",
+   "meaning": "فأس / طورية",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٦",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲧⲟⲣⲓ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«مجرفة أو معول»"
+  },
+  {
+   "id": "b-أوني",
+   "word": "أوني",
+   "coptic": "ⲉⲱⲛⲓ",
+   "meaning": "دوي الطاحونة",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٦",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲉⲱⲛⲓ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«طاحونة»"
+  },
+  {
+   "id": "b-واحة",
+   "word": "واحة",
+   "coptic": "ⲟⲩⲁϩⲉ",
+   "meaning": "واحة",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٦",
+   "confidence": "مؤكد",
+   "note": "بيشاي: دخلت حتى الفصحى",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲟⲩⲁϩⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": ""
+  },
+  {
+   "id": "b-وهوه",
+   "word": "وهوه",
+   "coptic": "ⲟⲩⲁⲣⲃⲉϣ",
+   "meaning": "يعوّط من الوجع / ينبح",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٦",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲟⲩⲁⲣⲃⲉϣ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«نباح، هدير»"
+  },
+  {
+   "id": "b-ورشور",
+   "word": "ورشور",
+   "coptic": "ⲃⲁϣⲟⲩⲣ",
+   "meaning": "منشار خشب (عن صبحي)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٦",
+   "confidence": "مرجّح",
+   "note": "بيشاي: ممكن القبطي نفسه مقترض من سامي",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲃⲁϣⲟⲩⲣ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«منشار»"
+  },
+  {
+   "id": "b-وبة",
+   "word": "وبة",
+   "coptic": "ⲟⲓⲡⲉ / ⲟⲓⲡⲉ",
+   "meaning": "مكيال غلة (كيلتين أو سدس إردب)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٦",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲟⲓⲡⲉ",
+     "label": "صعيدي",
+     "note": ""
+    },
+    {
+     "form": "ⲟⲓⲡⲉ",
+     "label": "بحيري",
+     "note": ""
+    }
+   ],
+   "copticNote": "«مكيال غلة»"
+  },
+  {
+   "id": "b-ورور",
+   "word": "ورور",
+   "coptic": "ⲃⲉⲣⲣⲉ / ⲃⲣⲣⲉ",
+   "meaning": "طازة (ورور يا فجل)",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٧",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ⲃⲉⲣⲣⲉ",
+     "label": "",
+     "note": ""
+    },
+    {
+     "form": "ⲃⲣⲣⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«صغير أو طازة»"
+  },
+  {
+   "id": "b-زير",
+   "word": "زير",
+   "coptic": "ϫⲏⲣ",
+   "meaning": "زير مية كبير",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٧",
+   "confidence": "مؤكد",
+   "note": "",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϫⲏⲣ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": "«جرّة»"
+  },
+  {
+   "id": "b-زرطة",
+   "word": "زرطة",
+   "coptic": "ϭⲁⲣⲁⲧⲥⲉ",
+   "meaning": "ضرطة",
+   "layer": "موثّق",
+   "sourceId": "bishai1964",
+   "locator": "ص ٤٧",
+   "confidence": "مؤكد",
+   "note": "بيشاي وصف تطورها بالتفصيل من sarchat لـ sarta",
+   "origin": "قبطي",
+   "originDetail": "بيشاي 1964",
+   "disagreements": [],
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   },
+   "copticForms": [
+    {
+     "form": "ϭⲁⲣⲁⲧⲥⲉ",
+     "label": "",
+     "note": ""
+    }
+   ],
+   "copticNote": ""
+  }
+ ]
+}
