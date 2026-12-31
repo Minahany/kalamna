@@ -102,6 +102,12 @@
       const d = this.drafts().find((x) => x.id === id);
       return d ? { ...d, layerKey: 'draft' } : null;
     },
+    ev: null,
+    async loadEveryday() {
+      if (this.ev) return this.ev;
+      this.ev = await fetch('everyday.json').then((r) => r.json());
+      return this.ev;
+    },
     source(id) { return this.sources.find((s) => s.id === id); },
     all() { return [...this.drafts(), ...this.entries(Object.keys(LAYERS))]; },
   };
@@ -176,6 +182,8 @@
       const q = $('#q').value.trim();
       location.href = q ? `lexicon.html?q=${encodeURIComponent(q)}&all=1` : 'lexicon.html';
     });
+
+    if ($('#everyday')) await renderHomeOrigins();
   };
 
   /* ---------- المعجم ---------- */
@@ -442,6 +450,63 @@
     $('#monthCount').textContent = arNum(store.months.length);
   };
 
+  /* ---------- أشهر الكلمات وأصلها ---------- */
+  const origCard = (e) => `
+    <article class="orig-card">
+      <div class="orig-top">
+        <span class="orig-word">${esc(e.word)}</span>
+        <span class="chip chip-ink">${esc(e.origin)}</span>
+      </div>
+      <p class="orig-meaning">${esc(e.meaning)}</p>
+      <div class="orig-meta">
+        ${e.originForm ? `<span class="orig-form" dir="ltr">${esc(e.originForm)}</span>` : ''}
+        <span>باداوي وهندس ١٩٨٦${e.page ? ` · ص ${arNum(e.page)}` : ''}</span>
+        ${e.confidence ? `<span class="chip ${e.confidence === 'عالية' ? 'chip-ok' : 'chip-mid'}" style="font-size:11px">ثقة ${esc(e.confidence)}</span>` : ''}
+      </div>
+      ${e.note ? `<div class="${e.disputed ? 'warn-box' : 'note-box'}" style="margin-top:8px">${e.disputed ? '<b>خلاف بين المصادر:</b> ' : ''}${esc(e.note)}</div>` : ''}
+    </article>`;
+
+  const renderOrigins = async () => {
+    const data = await store.loadEveryday();
+    const list = data.entries.slice().sort((a, b) => a.word.localeCompare(b.word, 'ar'));
+    let origin = 'الكل';
+    let q = '';
+    const counts = {};
+    list.forEach((e) => { counts[e.origin] = (counts[e.origin] || 0) + 1; });
+    const order = ['الكل'].concat(Object.keys(counts).sort((a, b) => counts[b] - counts[a]));
+    const paint = () => {
+      $('#ofilters').innerHTML = order.map((o) =>
+        `<button class="seg" data-origin="${esc(o)}" aria-pressed="${o === origin}">${esc(o)}${o === 'الكل' ? ' ' + arNum(list.length) : ' ' + arNum(counts[o])}</button>`
+      ).join('');
+      $$('[data-origin]').forEach((b) => b.addEventListener('click', () => { origin = b.dataset.origin; paint(); draw(); }));
+    };
+    const draw = () => {
+      const nq = normalize(q);
+      const out = list.filter((e) => (origin === 'الكل' || e.origin === origin)
+        && (!nq || normalize(`${e.word} ${e.meaning} ${e.origin} ${e.originForm}`).includes(nq)));
+      $('#ocount').textContent = `${arNum(out.length)} كلمة`;
+      $('#ohint').textContent = origin === 'الكل'
+        ? `${arNum(list.length)} كلمة من ${arNum(Object.keys(counts).length)} أصل، كلها من معجم واحد.`
+        : `أصل ${origin}: ${arNum(counts[origin])} كلمة.`;
+      $('#ocards').innerHTML = out.length
+        ? out.map(origCard).join('')
+        : `<div class="empty"><b>مفيش نتائج</b>جرّب أصل تاني أو كلمة تانية.</div>`;
+    };
+    $('#q').addEventListener('input', (e) => { q = e.target.value; draw(); });
+    $('#searchbar').addEventListener('submit', (e) => { e.preventDefault(); q = $('#q').value; draw(); });
+    paint();
+    draw();
+  };
+
+  const renderHomeOrigins = async () => {
+    const data = await store.loadEveryday();
+    const byOrigin = {};
+    data.entries.forEach((e) => { if (!byOrigin[e.origin]) byOrigin[e.origin] = e; });
+    const picks = ['فرنساوي', 'تركي', 'إيطالي', 'يوناني', 'قبطي', 'فارسي']
+      .map((o) => byOrigin[o]).filter(Boolean).slice(0, 6);
+    $('#everyday').innerHTML = picks.map(origCard).join('');
+  };
+
   /* ---------- الإقلاع ---------- */
   const boot = async () => {
     initTheme();
@@ -454,6 +519,7 @@
     if (page === 'add') await renderAdd();
     if (page === 'about') renderAbout();
     if (page === 'months') renderMonths();
+    if (page === 'origins') await renderOrigins();
     if (new URLSearchParams(location.search).has('measure')) {
       setTimeout(() => { document.title = 'H' + document.documentElement.scrollHeight; }, 700);
     }

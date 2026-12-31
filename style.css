@@ -355,3 +355,12 @@ html[data-theme="dark"] .toast { color: #0E1715; }
 .month-card .org { font-size: 14px; }
 .month-card a { font-size: 12.5px; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 @media (min-width: 560px) { .month-grid { grid-template-columns: 1fr 1fr; } }
+
+/* أشهر الكلمات وأصلها */
+.orig-list { display: grid; gap: 10px; }
+.orig-card { border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--surface); padding: 13px 15px; display: grid; gap: 5px; }
+.orig-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.orig-word { font-family: "Noto Kufi Arabic", "Noto Sans Arabic", sans-serif; font-size: 19px; font-weight: 600; color: var(--ink); }
+.orig-meaning { font-size: 14.5px; color: var(--ink); }
+.orig-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 12px; color: var(--muted); }
+.orig-form { font-family: "Noto Sans Arabic", sans-serif; background: var(--bg-2); border-radius: 6px; padding: 1px 7px; font-size: 12.5px; color: var(--ink); }
