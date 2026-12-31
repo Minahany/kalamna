@@ -1,0 +1,4279 @@
+{
+ "meta": {
+  "count": 106,
+  "note": "المعاني بالعربية الفصحى. الأصل والدرجة ورقم الصفحة من مقال بيشاي ١٩٦٤.",
+  "updated": "2026-12-31"
+ },
+ "words": [
+  {
+   "id": "a",
+   "word": "آ",
+   "pronunciation": "ʾā",
+   "coptic": "ⲁⲁ",
+   "meaning": "أيوه / نعم",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SB)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٣٩",
+    "page": 39
+   },
+   "note": "القبطي ٢ (الألف) اتشال فطال الحرف",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "ajbiya",
+   "word": "أجبية",
+   "pronunciation": "ʾajbiya",
+   "coptic": "ⲁⲱⲛⲓ (جمع)",
+   "meaning": "كتاب صلوات الأقباط",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٠",
+    "page": 40
+   },
+   "note": "دخل على وزن جمع تكسير عربي",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "al",
+   "word": "آل",
+   "pronunciation": "ʾāl",
+   "coptic": "ⲁⲗ",
+   "meaning": "لعبة حصى (عن صبحي)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (B)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٠",
+    "page": 40
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "amandi",
+   "word": "أماندي",
+   "pronunciation": "ʾamandi",
+   "coptic": "ⲁⲙⲉⲛⲧⲓ (BF) / ⲁⲙⲛⲧⲉ (SA)",
+   "meaning": "جهنم / العالم الآخر",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٠",
+    "page": 40
+   },
+   "note": "معناها الحرفي «المكان الغربي»",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "amnut",
+   "word": "أمنوت",
+   "pronunciation": "ʾamnūt",
+   "coptic": "ⲁⲙⲛⲟⲩⲧ",
+   "meaning": "بوّاب / خادم الكنيسة (عن فيتشيخل)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SBAF)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٠",
+    "page": 40
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "anba",
+   "word": "أنبا",
+   "pronunciation": "ʾanba",
+   "coptic": "ⲁⲃⲃⲁ (B) / ⲁⲛⲁ (S)",
+   "meaning": "لقب للقساوسة الأقباط",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي عن آرامي",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٠",
+    "page": 40
+   },
+   "note": "بيشاي رجّح القبطي على الآرامي",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "bag",
+   "word": "باج",
+   "pronunciation": "bāg",
+   "coptic": "ⲡⲱϣⲉ / ⲡⲱⲕⲉ / ⲡⲁⲕⲉ «شِقفة»",
+   "meaning": "الجزء اللي بيفضل من الأرض للبرسيم أو الفول",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مرجّح",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٠",
+    "page": 40
+   },
+   "note": "بيشاي قال possibly",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "baglula",
+   "word": "بجلولة",
+   "pronunciation": "baglūla",
+   "coptic": "ⲡⲉⲕⲉⲗⲱⲗ (بأداة التعريف) «كوز/جرّة»",
+   "meaning": "فقاعة (هوا)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SB)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٠",
+    "page": 40
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "bagrur",
+   "word": "بقرور",
+   "pronunciation": "bagrūr",
+   "coptic": "ⲡⲉⲕⲣⲟⲡ (بأداة التعريف) «الضفدع»",
+   "meaning": "ضفدع (في الصعيد)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٠",
+    "page": 40
+   },
+   "note": "دخل الأول صعيدي وبعدين القاهرة خدتها بقرير",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "baguti",
+   "word": "بقوطي",
+   "pronunciation": "bagūṭi",
+   "coptic": "ⲡⲕⲟⲧ (بأداة التعريف ⲡⲉ)",
+   "meaning": "سلة صغيرة (وسط مصر)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٠",
+    "page": 40
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "balham",
+   "word": "بلهوم",
+   "pronunciation": "balham",
+   "coptic": "ⲃⲁⲗϩⲁⲙⲟⲧ",
+   "meaning": "يتفزلك / يهيّص",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٠",
+    "page": 40
+   },
+   "note": "اسم قبيلة البلميين المعروفين بالتفزلك",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "balshum",
+   "word": "بلشوم",
+   "pronunciation": "balshūm",
+   "coptic": "ⲡⲉⲗϣⲱⲃ (بأداة التعريف) «البلشون»",
+   "meaning": "طير البلشون",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٠",
+    "page": 40
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "barsim",
+   "word": "برسيم",
+   "pronunciation": "barsīm",
+   "coptic": "ⲃⲉⲣⲥⲓⲙ",
+   "meaning": "البرسيم / الفصفصة",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SB)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٠",
+    "page": 40
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "basharosh",
+   "word": "بشاروش",
+   "pronunciation": "basharōsh",
+   "coptic": "ⲡⲉⲧ-ⲟⲣⲉϥⲣⲱϥ «اللي لونه أحمر»",
+   "meaning": "طير الفلامنجو (عن سبيرو)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٠",
+    "page": 40
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "bikh",
+   "word": "بيخ",
+   "pronunciation": "bīkh",
+   "coptic": "ⲡⲓϣ «الشيطان»",
+   "meaning": "كلمة بيقولها الولاد لما يخوّفوا بعض",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (B)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٠",
+    "page": 40
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "birba",
+   "word": "بيربة",
+   "pronunciation": "birba",
+   "coptic": "ⲡⲣⲡⲉ «المعبد»",
+   "meaning": "مكان معبد خرِب",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٠",
+    "page": 40
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "bisara",
+   "word": "بصارة",
+   "pronunciation": "bisāra",
+   "coptic": "*ⲡⲓⲥⲁⲣⲱ = ⲡⲓⲥ «يطبخ» + ⲁⲣⲱ «فول»",
+   "meaning": "الفول المطبوخ",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي",
+   "confidence": "مرجّح",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٠",
+    "page": 40
+   },
+   "note": "بيشاي قال possibly",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "bishka",
+   "word": "بشكة",
+   "pronunciation": "bishka",
+   "coptic": "ⲡⲓϣⲱ (بأداة التعريف) «مقبض المحراث»",
+   "meaning": "جزء من المحراث / حده (عن فيتشيخل وصبحي)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (B)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤١",
+    "page": 41
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "bshobesh",
+   "word": "بشبش",
+   "pronunciation": "bshōbesh",
+   "coptic": "ⲡϣⲟⲡϣ (بأداة التعريف) «استقبال، تسلية»",
+   "meaning": "زغرودة/نداء ترحيب في الأفراح الريفية",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SB)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤١",
+    "page": 41
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "buri",
+   "word": "بوري",
+   "pronunciation": "būri",
+   "coptic": "ⲃⲱⲣⲉ «سمك نيلج cephalus» (كرام)",
+   "meaning": "نوع سمك (بوري)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤١",
+    "page": 41
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "bursh",
+   "word": "برش",
+   "pronunciation": "bursh",
+   "coptic": "ⲡⲟⲣϣ «يفرش»",
+   "meaning": "حَصيرة من سعف النخل",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤١",
+    "page": 41
+   },
+   "note": "بيشاي أكّد إنها مش عربية",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "bush",
+   "word": "بوش",
+   "pronunciation": "būsh",
+   "coptic": "ⲡⲟⲟⲩϣ (S) / ⲡⲱⲟⲩϣ (B) «عصيدة»",
+   "meaning": "عصيدة (عن فيتشيخل)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤١",
+    "page": 41
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "damira",
+   "word": "دميرة",
+   "pronunciation": "damīra",
+   "coptic": "ⲧⲉⲙⲏⲣⲉ «المية العالية، الفيضان»",
+   "meaning": "وقت فيضان النيل",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤١",
+    "page": 41
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "dabbah",
+   "word": "دبّة",
+   "pronunciation": "dabbah",
+   "coptic": "ⲧⲉⲃⲱ (بأداة التعريف)",
+   "meaning": "ترباس باب خشب",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤١",
+    "page": 41
+   },
+   "note": "قلب t لـ d شاذ",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "falt",
+   "word": "فلت",
+   "pronunciation": "falt",
+   "coptic": "ⲫⲗⲁⲧ «فخذ، ورك»",
+   "meaning": "المقعدة/الفخذ (عن صبحي)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SB)",
+   "confidence": "مرجّح",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤١",
+    "page": 41
+   },
+   "note": "بيشاي قال إن أصلها القبطي غير مؤكد",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "farfar",
+   "word": "فرفر",
+   "pronunciation": "farfar",
+   "coptic": "ϥⲟⲣϥⲉⲣ «يقع، يندفع»",
+   "meaning": "يرفرف بجناحيه وهو واقع",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (B)",
+   "confidence": "مرجّح",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤١",
+    "page": 41
+   },
+   "note": "ممكن تكون مقلوبة من rafraf العربي",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "fatt",
+   "word": "فط",
+   "pronunciation": "fatt",
+   "coptic": "ⲡⲱⲧ «يهرب»",
+   "meaning": "ينط أو يجري",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SAF)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤١",
+    "page": 41
+   },
+   "note": "منها فطّاط",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "futa",
+   "word": "فوطة",
+   "pronunciation": "fūṭa",
+   "coptic": "ⲫⲱⲧⲉ «يمسح»",
+   "meaning": "فوطة / منشفة",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤١",
+    "page": 41
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "gashwa",
+   "word": "غشوة",
+   "pronunciation": "gashwa",
+   "coptic": "ⲕⲁϫⲱⲟⲩ «من ضمن السمك»",
+   "meaning": "نوع سمك (كرام)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤١",
+    "page": 41
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "gil",
+   "word": "جيل",
+   "pronunciation": "gīl",
+   "coptic": "ⲕⲏⲗ «سمكة»",
+   "meaning": "نوع سمك",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (B)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤١",
+    "page": 41
+   },
+   "note": "شال صيغة الصعيدي منها",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "hajjas",
+   "word": "هجّاص",
+   "pronunciation": "hajjāṣ",
+   "coptic": "ⲣⲁϫⲉⲟⲩⲁϣ «اللي بيتكلم»",
+   "meaning": "ثرثار / كتّير الكلام",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤١",
+    "page": 41
+   },
+   "note": "منها حقيق «يتفزلك بالكلام» وتجحيص «تفزلك» (ص ٤٢)",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "hallus",
+   "word": "هلوس",
+   "pronunciation": "hallūs",
+   "coptic": "ϩⲁⲗⲱⲟⲩϣ «شبكة العنكبوت»",
+   "meaning": "بيت العنكبوت",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SB)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٢",
+    "page": 42
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "hammas-hemmis",
+   "word": "همّس / همّس",
+   "pronunciation": "hammas / hemmis",
+   "coptic": "ϩⲙⲟⲟⲥ «يقعد، يسكن، يفضل»",
+   "meaning": "يقعد (عن فيتشيخل)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٢",
+    "page": 42
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "hawjal",
+   "word": "هوجل",
+   "pronunciation": "hawjal",
+   "coptic": "ϩⲁⲧϣⲁⲗ",
+   "meaning": "مرساة / أنجر (عن صبحي)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (B)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٢",
+    "page": 42
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "hawsh",
+   "word": "هوش",
+   "pronunciation": "hawsh",
+   "coptic": "ϩⲱϣ «يشتم أو يهين»",
+   "meaning": "يتفزلك بالكلام الخشن",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٢",
+    "page": 42
+   },
+   "note": "منها «تهويش» و«هوّاش»",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "heba",
+   "word": "هيبة",
+   "pronunciation": "hēba",
+   "coptic": "ϩⲏⲃⲁ «طير أبو منجل»",
+   "meaning": "طير (أبو قردان/الطير النيلي) (عن صبحي)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SF)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٢",
+    "page": 42
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "hnayye",
+   "word": "هنية",
+   "pronunciation": "hnayye",
+   "coptic": "ϩⲟⲩⲛⲉ",
+   "meaning": "حاجة / أمر / شيء",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٢",
+    "page": 42
+   },
+   "note": "بيشاي: اتحولت لـ honye وبعدين hnayye على وزن تصغير عربي",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "halum",
+   "word": "حلوم",
+   "pronunciation": "hālūm",
+   "coptic": "ϩⲁⲗⲱⲙ «جبنة»",
+   "meaning": "جبنة قريش / جبنة كريمية",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SAB)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٢",
+    "page": 42
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "handus",
+   "word": "حندوس",
+   "pronunciation": "handūs",
+   "coptic": "ϩⲁⲛⲧⲟⲩⲥ",
+   "meaning": "دحّوس / عظاية (عن صبحي)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (B)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٢",
+    "page": 42
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "hantur",
+   "word": "حنطور",
+   "pronunciation": "hanṭūr",
+   "coptic": "ⲉϩⲧⲱⲣ «خيول»",
+   "meaning": "حنطور / عربية حنطور",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SF)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٢",
+    "page": 42
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "idda",
+   "word": "إدّى",
+   "pronunciation": "idda",
+   "coptic": "ϯ «يعطي»",
+   "meaning": "أعطى",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SB)",
+   "confidence": "مرجّح",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٢",
+    "page": 42
+   },
+   "note": "بيشاي وصف صيغة «إدّي» بالأمر إنها مشكلة لأنها مش على وزن عربي معروف",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "juks",
+   "word": "جكس",
+   "pronunciation": "juks",
+   "coptic": "ϫⲱⲕⲥ (كرام)",
+   "meaning": "ضرطة / خروج ريح (في الصعيد، وفي القاهرة «جِس»)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (B)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٣",
+    "page": 43
+   },
+   "note": "بيشاي وصف تفخيم الحرف بالشاذ",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "kaka",
+   "word": "كعكة",
+   "pronunciation": "kaʿka",
+   "coptic": "ⲕⲁⲕⲉ",
+   "meaning": "كعكة / كحكة",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "محل خلاف",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٣",
+    "page": 43
+   },
+   "note": "",
+   "disagreements": [
+    {
+     "sourceId": "bishai1964",
+     "note": "بيشاي نفسه مش حاسم: ممكن قبطي وممكن فارسي، وقال إنه ميّال للقبطي"
+    }
+   ],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "kakula",
+   "word": "كاكولة",
+   "pronunciation": "kākūla",
+   "coptic": "ⲕⲟⲩⲕⲗⲉ «قلنسوة الرهبان»",
+   "meaning": "لبسة خارجية / قلنسوة",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٣",
+    "page": 43
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "kalaj",
+   "word": "كلع",
+   "pronunciation": "kalaj",
+   "coptic": "ⲕⲱⲗϫ «يتقوّس»",
+   "meaning": "يعرج",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SB)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٣",
+    "page": 43
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "kalah",
+   "word": "كلح",
+   "pronunciation": "kalāḥ",
+   "coptic": "ⲕⲱⲗϩ «يضرب»",
+   "meaning": "كوز الدرة بعد ما تفرط",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٣",
+    "page": 43
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "kas",
+   "word": "كاس",
+   "pronunciation": "kās",
+   "coptic": "ⲕⲏⲥ، صفة لـ«دفن أو جثة»",
+   "meaning": "نحس / وجع (بتقوله الستات في المأتم)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SB)",
+   "confidence": "مرجّح",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٣",
+    "page": 43
+   },
+   "note": "صبحي ذكر ⲕⲁⲥ «وجع» بدون مرجع",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "kekh",
+   "word": "كخ",
+   "pronunciation": "kekh",
+   "coptic": "ⲕⲁϩ «تراب، أرض»",
+   "meaning": "وسخ",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مرجّح",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٣",
+    "page": 43
+   },
+   "note": "بيشاي: نقل القبطي ϩ كـ خ نادر جدًا وده بيلقي شك",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "labis",
+   "word": "لبيس",
+   "pronunciation": "labīs",
+   "coptic": "ⲗⲁⲃⲓⲥ «سمك cyprinus niloticus» (كرام)",
+   "meaning": "نوع سمك",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٣",
+    "page": 43
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "lajj",
+   "word": "لجّ",
+   "pronunciation": "lājj",
+   "coptic": "ⲗⲱϣ «وقح، مصرّ»",
+   "meaning": "يبقى عنيد / مصرّ",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٣",
+    "page": 43
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "liban",
+   "word": "لبان",
+   "pronunciation": "libān",
+   "coptic": "ⲗⲉⲃⲁⲛ",
+   "meaning": "حبل/كيبل المركب",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SB)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٣",
+    "page": 43
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "lush",
+   "word": "لوش",
+   "pronunciation": "lūsh",
+   "coptic": "ⲗⲱⲟⲩϣ «تاج»",
+   "meaning": "نوع من الصلوات (عن فيتشيخل)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SB)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٣",
+    "page": 43
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "majur",
+   "word": "مجور",
+   "pronunciation": "majūr",
+   "coptic": "يمكن ⲙⲁ-ϫⲱⲣ = «مكان» + «يفرش/ينثر»",
+   "meaning": "طاجن/برمة العجين",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (بالتأليف من جزئين)",
+   "confidence": "محل خلاف",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٣",
+    "page": 43
+   },
+   "note": "",
+   "disagreements": [
+    {
+     "sourceId": "bishai1964",
+     "note": "بيشاي: الصيغة القبطية مش مدوّنة كلمة واحدة، والتطور ممكن"
+    }
+   ],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "marisi",
+   "word": "مرسي",
+   "pronunciation": "marīsi",
+   "coptic": "ⲙⲁⲣⲏⲥ «البلاد الجنوبية»",
+   "meaning": "جهة القبلي / جنوبي (في الريح)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SBF)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٣",
+    "page": 43
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "mbi",
+   "word": "مبي",
+   "pronunciation": "mbi",
+   "coptic": "ⲙⲙⲟⲟⲩ «مية» + أداة التعريف ⲡ(ⲉ)",
+   "meaning": "مية للشرب (بتتقال للعيال)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٣",
+    "page": 43
+   },
+   "note": "بيشاي: فيه قلب بين ⲡ وⲙ",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "mihyas",
+   "word": "ميهياص",
+   "pronunciation": "mihyāṣ",
+   "coptic": "يمكن *ⲙⲉϩⲛⲟⲩϣ = «مليان» + «سرعة/عجلة»",
+   "meaning": "متفزلك / متنفخ",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (مُرجّح)",
+   "confidence": "محل خلاف",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٣",
+    "page": 43
+   },
+   "note": "",
+   "disagreements": [
+    {
+     "sourceId": "bishai1964",
+     "note": "بيشاي قال perhaps"
+    }
+   ],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "mnaw",
+   "word": "مناو",
+   "pronunciation": "mnāw",
+   "coptic": "ⲙⲁⲩ «هناك»",
+   "meaning": "هُناك (عن صبحي)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (B)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٤",
+    "page": 44
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "mnay",
+   "word": "مناي",
+   "pronunciation": "mnāy",
+   "coptic": "ⲙⲁⲓ «هنا»",
+   "meaning": "هُنا (عن صبحي)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (B)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٤",
+    "page": 44
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "nabari",
+   "word": "نباري",
+   "pronunciation": "nabāri",
+   "coptic": "ⲛⲁⲡⲣⲉ «غلة/قمح»",
+   "meaning": "محصول الدرة الشتوي",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٤",
+    "page": 44
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "naf",
+   "word": "ناف",
+   "pronunciation": "nāf",
+   "coptic": "ⲛⲁϩⲃ «نير»",
+   "meaning": "نِير المحراث (عن صبحي)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SAB)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٤",
+    "page": 44
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "nagra",
+   "word": "نغرة",
+   "pronunciation": "nagra",
+   "coptic": "يمكن *ⲛⲁϩⲣⲁ-ⲣⲏ = «شمس قوية»",
+   "meaning": "حر النهار (في الصعيد)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (مُركّب)",
+   "confidence": "محل خلاف",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٤",
+    "page": 44
+   },
+   "note": "",
+   "disagreements": [
+    {
+     "sourceId": "bishai1964",
+     "note": "بيشاي قال perhaps"
+    }
+   ],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "nannus",
+   "word": "ننوس",
+   "pronunciation": "nannūs",
+   "coptic": "ⲛⲁⲛⲟⲩϥ «حلو/جميل»",
+   "meaning": "لطيف/ظريف/مُدلّل",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SAF)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٤",
+    "page": 44
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "nush",
+   "word": "نش",
+   "pronunciation": "nūsh",
+   "coptic": "ⲛⲟϭ «عظيم/كبير»",
+   "meaning": "كبير (عن صبحي)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٤",
+    "page": 44
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "nusha",
+   "word": "نيشة",
+   "pronunciation": "nūsha",
+   "coptic": "ⲛⲟⲩϣⲉ",
+   "meaning": "حُمّى (خصوصًا التيفود)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مرجّح",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٤",
+    "page": 44
+   },
+   "note": "معنى القبطي مش معروف بالظبط",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "ratawi",
+   "word": "رطاوي",
+   "pronunciation": "raṭāwi",
+   "coptic": "ⲣⲁⲡⲧⲟⲟⲩ «ربع/جزء من أربعة»",
+   "meaning": "مكيال غلة = ربع كيلة (في الصعيد)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٤",
+    "page": 44
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "ramrum",
+   "word": "رمريم",
+   "pronunciation": "ramrūm",
+   "coptic": "يمكن ⲣⲁⲙⲉ «سمك بلطي» (كرام)",
+   "meaning": "سمك صغير (عن صبحي)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي",
+   "confidence": "محل خلاف",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٤",
+    "page": 44
+   },
+   "note": "",
+   "disagreements": [
+    {
+     "sourceId": "bishai1964",
+     "note": "بيشاي قال possibly"
+    }
+   ],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "ray",
+   "word": "راي",
+   "pronunciation": "rāy",
+   "coptic": "ⲣⲏⲓ «سمك alestes dentes» (كرام)",
+   "meaning": "نوع سمك",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SB)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٤",
+    "page": 44
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "rita",
+   "word": "ريتة",
+   "pronunciation": "rīta",
+   "coptic": "ⲣⲓⲧⲁ «نبات، زهر الغار»",
+   "meaning": "نبات الصابون (sapindus)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (B)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٤",
+    "page": 44
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "samit",
+   "word": "سمت",
+   "pronunciation": "samit",
+   "coptic": "ⲥⲁⲙⲓⲧ «دقيق ناعم»",
+   "meaning": "خبز ناعم من دقيق فاخر",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SB)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٤",
+    "page": 44
+   },
+   "note": "بيشاي: شكلها سامد/سيميد العربي لكن حرف t بيورّي إنها من القبطي",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "sas",
+   "word": "ساس",
+   "pronunciation": "sās",
+   "coptic": "ⲥⲁⲁⲥⲉ «مشاقة»",
+   "meaning": "مشاقة (قش الكتان)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٤",
+    "page": 44
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "senno",
+   "word": "سنّو",
+   "pronunciation": "sennō",
+   "coptic": "ⲥⲛⲁⲩ «اتنين»",
+   "meaning": "الدور التاني في لعبة الكورة عند أولاد الريف",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SAB)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٤",
+    "page": 44
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "shabbura",
+   "word": "شبوة",
+   "pronunciation": "shabbūra",
+   "coptic": "يمكن *ϣⲃⲣ-ⲣⲏ «تغيّر الشمس»",
+   "meaning": "شبورة / ضباب",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (مُركّب)",
+   "confidence": "محل خلاف",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٤",
+    "page": 44
+   },
+   "note": "",
+   "disagreements": [
+    {
+     "sourceId": "bishai1964",
+     "note": "بيشاي قال perhaps"
+    }
+   ],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "shal",
+   "word": "شال",
+   "pronunciation": "shāl",
+   "coptic": "انظر ⲕⲏⲗ تحت «جيل»",
+   "meaning": "سمك (إحالة لمدخل جيل)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي",
+   "confidence": "مرجّح",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٤",
+    "page": 44
+   },
+   "note": "مدخل إحالة عند بيشاي، مش شرح مستقل",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "shamar-shamar",
+   "word": "شمر / شمّار",
+   "pronunciation": "shamar / shamār",
+   "coptic": "ϣⲁⲙⲁϩⲣ «شمر»",
+   "meaning": "نبات الشمر (الينسون البري)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٥",
+    "page": 45
+   },
+   "note": "أصل الكلمة القبطية نفسها لسه مش معروف",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "shasha",
+   "word": "شاشا",
+   "pronunciation": "shāsha",
+   "coptic": "ϣⲁ «يطلع»",
+   "meaning": "يطلع/يبان (للقمر والنجوم والفجر)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٥",
+    "page": 45
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "shawshaw",
+   "word": "شوشو",
+   "pronunciation": "shawshaw",
+   "coptic": "ϣⲟⲩϣⲟⲩ «يضرب، يدوس»",
+   "meaning": "يضرب بالكرباج",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SB)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٥",
+    "page": 45
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "shbar",
+   "word": "شبار",
+   "pronunciation": "shbār",
+   "coptic": "ϣⲡⲉⲣⲉ «عجيبة»",
+   "meaning": "عجيبة/دهشة (في «شبار شبار عليّا»)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٥",
+    "page": 45
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "shilgil",
+   "word": "شلجل",
+   "pronunciation": "shilgil",
+   "coptic": "ϣⲗⲟⲕⲗⲉ «جرس»",
+   "meaning": "جرس (عن فيتشيخل)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٥",
+    "page": 45
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "shilba",
+   "word": "شلبة",
+   "pronunciation": "shilba",
+   "coptic": "ϣⲗⲁⲗⲟⲟⲩ «سمك silurus mystus» (كرام)",
+   "meaning": "نوع سمك (السلور)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٥",
+    "page": 45
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "shinf",
+   "word": "شنف",
+   "pronunciation": "shinf",
+   "coptic": "ϣⲛⲟϥ أو ϣⲉⲛⲟϥ «سلة أو قفص»",
+   "meaning": "شنفة/شوال قش",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٥",
+    "page": 45
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "shintyan",
+   "word": "شنتيان",
+   "pronunciation": "shintyān",
+   "coptic": "ϣⲉⲛⲧⲱ «لباس كتان»",
+   "meaning": "لباس داخلي واسع (عن صبحي)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (B)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٥",
+    "page": 45
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "shob",
+   "word": "شوب",
+   "pronunciation": "shōb",
+   "coptic": "ϣⲱⲧ أو ϣⲟⲧ «نار أو يحرق»",
+   "meaning": "حر النهار / لفحة الشمس",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (B)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٥",
+    "page": 45
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "shuna",
+   "word": "شونة",
+   "pronunciation": "shūna",
+   "coptic": "ϣⲱⲛⲉ (تنطق shewne)",
+   "meaning": "مخزن الغلة",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (B)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٥",
+    "page": 45
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "shuriya",
+   "word": "شورية",
+   "pronunciation": "shūriya",
+   "coptic": "ϣⲟⲩⲣⲏ",
+   "meaning": "شورية (مبخرة الكنيسة) (عن صبحي)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SBF)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٥",
+    "page": 45
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "shisha",
+   "word": "شيشة",
+   "pronunciation": "shīsha",
+   "coptic": "ϣⲟⲩϣⲧ «شباك»",
+   "meaning": "شباك صغير / روشان",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SAB)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٥",
+    "page": 45
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "shusha",
+   "word": "شوشة",
+   "pronunciation": "shūsha",
+   "coptic": "ϣⲱϣ «خصلة أو ضفيرة»",
+   "meaning": "خصلة شعر / عُرف",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٥",
+    "page": 45
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "sikka",
+   "word": "سكة",
+   "pronunciation": "sikka",
+   "coptic": "ⲥⲕⲁⲓ «يحرث»",
+   "meaning": "سكة المحراث / السكة الحديدة",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٥",
+    "page": 45
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "sir",
+   "word": "سر",
+   "pronunciation": "sir",
+   "coptic": "ⲥⲏⲣ «ماء مالح/محلول ملحي»",
+   "meaning": "مالح (سر المية)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٥",
+    "page": 45
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "taff",
+   "word": "تف",
+   "pronunciation": "taff",
+   "coptic": "ⲧⲁϥ",
+   "meaning": "يبصق / يتف",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٦",
+    "page": 46
+   },
+   "note": "منها «تفّة» و«متفوف عليه»",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "takhkh",
+   "word": "تخ",
+   "pronunciation": "takhkh",
+   "coptic": "ⲧⲁϩⲉ «يسكر»",
+   "meaning": "يسكر",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (A)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٦",
+    "page": 46
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "timsah",
+   "word": "تمساح",
+   "pronunciation": "timsāḥ",
+   "coptic": "ⲉⲙⲥⲁϩ «التمساح»",
+   "meaning": "التمساح",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SB)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٦",
+    "page": 46
+   },
+   "note": "دخل بأداة التعريف القبطية",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "tut",
+   "word": "توت",
+   "pronunciation": "tūt",
+   "coptic": "ⲧⲱⲟⲩⲧⲉ «يتجمع»",
+   "meaning": "يجمع (في «توت يا حاوي»)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٦",
+    "page": 46
+   },
+   "note": "مش شهر توت",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "tabha",
+   "word": "طبة",
+   "pronunciation": "ṭabha",
+   "coptic": "ⲧⲱⲃϩ «يصلي»",
+   "meaning": "صلاة (عن صبحي)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SABF)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٦",
+    "page": 46
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "tash",
+   "word": "طاش",
+   "pronunciation": "ṭāsh",
+   "coptic": "ⲧⲁϣ «حد، تخم»",
+   "meaning": "حد الأرض / التخم",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SAF) عن صبحي",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٦",
+    "page": 46
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "tayab",
+   "word": "طياب",
+   "pronunciation": "ṭayāb",
+   "coptic": "ⲧⲟⲩⲉⲓⲁⲧ من ⲧⲏⲩ «ريح» + «شرق»",
+   "meaning": "ريح شرقية / الهوا الشرقي",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٦",
+    "page": 46
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "tohma",
+   "word": "طحمة",
+   "pronunciation": "ṭohma",
+   "coptic": "ⲧⲱϩⲙ «يدعو»",
+   "meaning": "عزومة / دعوة (عن صبحي)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٦",
+    "page": 46
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "tuba",
+   "word": "طوبة",
+   "pronunciation": "ṭūba",
+   "coptic": "ⲧⲱⲃⲉ",
+   "meaning": "الطوب / الآجر",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٦",
+    "page": 46
+   },
+   "note": "منها كلمة adobe الإنجليزية عن at-ṭūba. مش شهر طوبة",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "turya",
+   "word": "طورية",
+   "pronunciation": "ṭūrya",
+   "coptic": "ⲧⲟⲣⲓ «مجرفة أو معول»",
+   "meaning": "فأس / طورية",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SA)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٦",
+    "page": 46
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "uni",
+   "word": "أوني",
+   "pronunciation": "ʿūnī",
+   "coptic": "ⲉⲱⲛⲓ «طاحونة»",
+   "meaning": "دوي الطاحونة",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (B)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٦",
+    "page": 46
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "waha",
+   "word": "واحة",
+   "pronunciation": "wāḥa",
+   "coptic": "ⲟⲩⲁϩⲉ",
+   "meaning": "واحة",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٦",
+    "page": 46
+   },
+   "note": "بيشاي: دخلت حتى الفصحى",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "wahwah",
+   "word": "وهوه",
+   "pronunciation": "wahwah",
+   "coptic": "ⲟⲩⲁⲣⲃⲉϣ «نباح، هدير»",
+   "meaning": "يعوّط من الوجع / ينبح",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SB)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٦",
+    "page": 46
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "warshur",
+   "word": "ورشور",
+   "pronunciation": "wārshūr",
+   "coptic": "ⲃⲁϣⲟⲩⲣ «منشار»",
+   "meaning": "منشار خشب (عن صبحي)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (B)",
+   "confidence": "مرجّح",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٦",
+    "page": 46
+   },
+   "note": "بيشاي: ممكن القبطي نفسه مقترض من سامي",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "weba",
+   "word": "وبة",
+   "pronunciation": "wēba",
+   "coptic": "ⲟⲓⲡⲉ (S) / ⲟⲓⲡⲉ (B) «مكيال غلة»",
+   "meaning": "مكيال غلة (كيلتين أو سدس إردب)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٦",
+    "page": 46
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "wirwir",
+   "word": "ورور",
+   "pronunciation": "wirwir",
+   "coptic": "ⲃⲉⲣⲣⲉ / ⲃⲣⲣⲉ «صغير أو طازة»",
+   "meaning": "طازة (ورور يا فجل)",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (SA)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٧",
+    "page": 47
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "zir",
+   "word": "زير",
+   "pronunciation": "zīr",
+   "coptic": "ϫⲏⲣ «جرّة»",
+   "meaning": "زير مية كبير",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (B)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٧",
+    "page": 47
+   },
+   "note": "",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  },
+  {
+   "id": "zarta",
+   "word": "زرطة",
+   "pronunciation": "zarta",
+   "coptic": "ϭⲁⲣⲁⲧⲥⲉ",
+   "meaning": "ضرطة",
+   "example": null,
+   "place": {
+    "label": "مصر",
+    "governorate": "",
+    "town": "",
+    "lat": null,
+    "lng": null
+   },
+   "origin": "قبطي",
+   "originDetail": "قبطي (S)",
+   "confidence": "مؤكد",
+   "source": {
+    "id": "bishai1964",
+    "locator": "ص ٤٧",
+    "page": 47
+   },
+   "note": "بيشاي وصف تطورها بالتفصيل من sarchat لـ sarta",
+   "disagreements": [],
+   "audio": {
+    "file": null,
+    "duration": null,
+    "speaker": null,
+    "speakerYear": null,
+    "recordedAt": null
+   },
+   "transcript": null,
+   "contributor": "فريق كلامنا",
+   "addedAt": "2026-12-31",
+   "reviewStatus": "مراجَع",
+   "votes": {
+    "heard": 0,
+    "notHeard": 0
+   }
+  }
+ ]
+}

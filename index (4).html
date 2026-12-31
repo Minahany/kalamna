@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>كلامنا — أرشيف الكلام المصري</title>
+<meta name="description" content="كلامنا: معجم مصري حيّ. كل كلمة بمعناها، وبمكانها، وبصوت اللي بيقولها، وبمصدر أصلها.">
+<meta name="theme-color" content="#FBF6EA">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600&family=Noto+Naskh+Arabic:wght@400;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+
+<header class="topbar">
+  <a class="brand" href="index.html" aria-label="كلامنا — الصفحة الرئيسية"><span class="logo"></span></a>
+  <div class="tools">
+    <button class="icon-btn" data-theme-toggle aria-label="الوضع الليلي"></button>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <span class="eyebrow">أرشيف الكلام المصري</span>
+    <h1>كل كلمة مصرية، لها مكان وصوت.</h1>
+    <p class="lead">سجّل كلمة من بلدك، واسمع كلام أهلها، واعرف أصلها من مصدر مكتوب.</p>
+
+    <form class="searchbar" id="searchbar" role="search">
+      <span data-icon="search"></span>
+      <input id="q" type="search" name="q" placeholder="دوّر على كلمة أو معنى" aria-label="ابحث في المعجم" autocomplete="off">
+    </form>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="add.html"><span data-icon="plus"></span> أضف كلمة</a>
+      <a class="btn btn-ghost" href="lexicon.html"><span data-icon="book"></span> المعجم</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div id="wotd"></div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2>من المعجم</h2>
+      <a class="more" href="lexicon.html">كل المعجم ←</a>
+    </div>
+    <div class="word-list" id="latest"></div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>الأرقام</h2></div>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2>خريطة الكلام</h2>
+      <a class="more" href="lexicon.html?place=1">الكلمات اللي ليها مكان ←</a>
+    </div>
+    <div class="card map-card">
+      <div id="mapbox"></div>
+      <div class="map-legend" id="mapLegend"><span><i class="dot" style="background:var(--accent)"></i> مكان مذكور في المصدر</span></div>
+    </div>
+    
+  </section>
+
+  <section class="section">
+    <a class="card card-pad" href="months.html" style="display:block">
+      <span class="eyebrow">قسم منفصل</span>
+      <h2 style="font-size:22px">الشهور القبطية</h2>
+      <p class="lead" style="margin-top:4px">اثنا عشر شهرًا بنستخدم أسماءها لحد اليوم، وأصل كل اسم.</p>
+      <span class="more" style="display:inline-block;margin-top:8px;color:var(--accent);font-weight:600">افتح القسم ←</span>
+    </a>
+  </section>
+
+  <section class="section">
+    <div class="card card-pad" style="text-align:center">
+      <h2 style="font-size:22px">عندك كلمة من بلدك؟</h2>
+      <p class="lead" style="margin-top:6px">سجّلها بصوتك، وحدّد مكانها، ولو تعرف أصلها اكتب مصدره.</p>
+      <a class="btn btn-accent" href="add.html" style="margin-top:12px"><span data-icon="mic"></span> ابدأ التسجيل</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer wrap">
+  <p>كلامنا — أرشيف الكلام المصري. كل أصل مكتوب هنا له مصدر، وكل كلمة بلا مصدر لا تُنشر.</p>
+  <div class="fl">
+    <a href="about.html">عن المشروع</a>
+    <a href="about.html#sources">المصادر</a>
+    <a href="lexicon.html">المعجم</a>
+    <a href="add.html">أضف كلمة</a>
+  </div>
+</footer>
+
+<nav class="tabbar" aria-label="التنقل">
+  <a href="index.html" aria-current="page"><span data-icon="home"></span> الرئيسية</a>
+  <a href="lexicon.html"><span data-icon="book"></span> المعجم</a>
+  <a href="months.html"><span data-icon="calendar"></span> الشهور</a>
+  <a href="add.html"><span data-icon="plus"></span> أضف كلمة</a>
+  <a href="about.html"><span data-icon="info"></span> عن المشروع</a>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>

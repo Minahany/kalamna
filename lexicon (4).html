@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>المعجم — كلامنا</title>
+<meta name="description" content="ابحث في معجم كلامنا: كلمات مصرية بمعناها ومكانها وأصلها ومصدره.">
+<meta name="theme-color" content="#FBF6EA">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600&family=Noto+Naskh+Arabic:wght@400;700&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="lexicon">
+
+<header class="topbar">
+  <a class="brand" href="index.html" aria-label="كلامنا — الصفحة الرئيسية"><span class="logo"></span></a>
+  <div class="tools">
+    <button class="icon-btn" data-theme-toggle aria-label="الوضع الليلي"></button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero" style="padding-bottom:0">
+    <span class="eyebrow">المعجم</span>
+    <h1 style="font-size:27px">ابحث، وفلتر، واسمع.</h1>
+
+    <form class="searchbar" id="searchbar" role="search">
+      <span data-icon="search"></span>
+      <input id="q" type="search" placeholder="كلمة، معنى، أو مكان" aria-label="ابحث في المعجم" autocomplete="off">
+    </form>
+
+    <div class="filters">
+      <div class="filter-row" role="group" aria-label="فلترة بالأصل">
+        <button class="seg" data-origin="الكل" aria-pressed="true">كل الأصول</button>
+        <button class="seg" data-origin="قبطي" aria-pressed="false">قبطي</button>
+        <button class="seg" data-origin="مصري قديم" aria-pressed="false">مصري قديم</button>
+      </div>
+      <div class="filter-row" role="group" aria-label="فلترة بدرجة الثقة">
+        <button class="seg" data-conf="الكل" aria-pressed="true">كل الدرجات</button>
+        <button class="seg" data-conf="مؤكد" aria-pressed="false">مؤكد</button>
+        <button class="seg" data-conf="مرجّح" aria-pressed="false">مرجّح</button>
+        <button class="seg" data-conf="محل خلاف" aria-pressed="false">محل خلاف</button>
+        <button class="seg" id="onlyPlaces" aria-pressed="false">ليها مكان</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="result-count"><span id="count">…</span><a href="add.html" style="color:var(--accent);font-weight:600">أضف كلمة</a></div>
+
+  <div class="word-list" id="results"></div>
+
+  <div style="text-align:center;margin:26px 0 10px">
+    <a class="btn btn-ghost" id="addMissing" href="add.html" style="display:none"><span data-icon="plus"></span> الكلمة مش موجودة؟ ضيفها</a>
+  </div>
+</main>
+
+<footer class="footer wrap">
+  <p>كل كلمة هنا لها مصدر مكتوب لأصلها، ودرجة ثقة ظاهرة. الكلمات اللي عليها خلاف بيظهر خلافها في صفحتها.</p>
+  <div class="fl">
+    <a href="about.html">عن المشروع</a>
+    <a href="about.html#sources">المصادر</a>
+  </div>
+</footer>
+
+<nav class="tabbar" aria-label="التنقل">
+  <a href="index.html"><span data-icon="home"></span> الرئيسية</a>
+  <a href="lexicon.html" aria-current="page"><span data-icon="book"></span> المعجم</a>
+  <a href="months.html"><span data-icon="calendar"></span> الشهور</a>
+  <a href="add.html"><span data-icon="plus"></span> أضف كلمة</a>
+  <a href="about.html"><span data-icon="info"></span> عن المشروع</a>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>
