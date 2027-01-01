@@ -94,7 +94,7 @@
   /* ---------- الطبقات ---------- */
   const LAYERS = {
     bishai: { file: 'bishai.json', label: 'بيشاي ١٩٦٤', short: 'موثّق', hint: 'الطبقة الموثوقة: ٩٨ كلمة قبطية قبلها الباحث.' },
-    taymour: { file: 'taymour.json', label: 'تيمور', short: 'معاني', hint: 'معاني الكلمات من معجم تيمور. الأصل هنا غير معروف في الغالب.' },
+    taymour: { file: 'taymour-1.json', label: 'تيمور', short: 'معاني', hint: 'معاني الكلمات من معجم تيمور. الأصل هنا غير معروف في الغالب.' },
     everyday: { file: 'everyday.json', label: 'أشهر الكلمات', short: 'أصل', hint: 'كلمات شائعة موثّقة الأصل من باداوي وهندس.' },
   };
 
