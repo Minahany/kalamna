@@ -259,7 +259,7 @@
           <div class="chips" style="margin-top:10px">${confChip(day.confidence)}<span class="chip">بيشاي ١٩٦٤، ${esc(day.locator)}</span></div>
           <div class="wotd-foot">
             <a class="btn btn-primary btn-sm" href="word.html?w=${encodeURIComponent(day.id)}">افتح الكلمة ${ICON.arrow}</a>
-            <a class="btn btn-ghost btn-sm" href="add.html?w=${encodeURIComponent(day.id)}">سجّل صوتك</a>
+            <a class="btn btn-ghost btn-sm" href="add.html?w=${encodeURIComponent(day.id)}">سجّل نطقها</a>
           </div>
         </div>
       </div>`;
