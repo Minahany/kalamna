@@ -662,7 +662,7 @@
 
     $('#word').innerHTML = `
       <div class="word-head">
-        <span class="eyebrow">${esc(LAYERS[w.layerKey]?.label || 'كلمة مضافة')}</span>
+        <span class="eyebrow">${esc(w.layerKey === 'db' ? 'مساهمة معتمدة' : (LAYERS[w.layerKey]?.label || 'كلمة مضافة'))}</span>
         <h1 class="word-big">${esc(w.word)}</h1>
         ${w.pronunciation && /[A-Za-z]/.test(w.pronunciation) ? `<div class="word-pron">${esc(w.pronunciation)}</div>` : ''}
         <div class="chips" style="margin-top:12px">
