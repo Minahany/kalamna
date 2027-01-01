@@ -87,6 +87,19 @@
     setDrafts(d) { localStorage.setItem(DRAFT_KEY, JSON.stringify(d)); },
     async load(key) {
       if (this.loaded[key]) return this.loaded[key];
+      if (key === 'taymour') {
+        const first = await fetch('taymour-1.json').then((r) => r.json());
+        this.loaded.taymour = first;
+        this.more = Promise.all([2, 3, 4].map((n) => fetch('taymour-' + n + '.json').then((r) => r.json())))
+          .then((parts) => {
+            const all = { meta: first.meta, entries: first.entries.concat(...parts.map((p) => p.entries)) };
+            this.loaded.taymour = all;
+            if (typeof this.onMore === 'function') this.onMore();
+            return all;
+          })
+          .catch(() => first);
+        return first;
+      }
       const r = await fetch(LAYERS[key].file);
       const j = await r.json();
       this.loaded[key] = j;
@@ -308,6 +321,7 @@
         : `<div class="empty"><b>لا نتائج</b>جرّب كلمة أخرى، أو ابحث في طبقة أخرى.</div>`;
       $('#more').style.display = list.length > cap ? 'inline-flex' : 'none';
       $('#more').onclick = () => { capN += 100; draw(); };
+      store.onMore = () => { if (!q && tab === 'all' && conf === 'الكل' && origin === 'الكل') draw(); };
       $('#addMissing').style.display = list.length ? 'none' : 'inline-flex';
     };
 
