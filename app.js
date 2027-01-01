@@ -660,7 +660,7 @@
       <div class="field"><h3>كما تُقال</h3>
         ${w.example
           ? `<p class="quote">«${esc(w.example)}»</p>`
-          : `<div class="soft-box"><b>لم تُسجَّل جملة لهذه الكلمة بعد</b><span>الجملة تأتي من إنسان يقولها في مكانها، لا من كتاب.</span><br><button type="button" class="btn btn-ghost btn-sm" style="margin-top:8px" data-quick="sentence" data-id="${esc(w.id)}">${ICON.plus} أضف جملة</button></div>`}
+          : `<div class="soft-box"><b>لم تُسجَّل جملة لهذه الكلمة بعد</b><span>الجملة تُنقل ممن يستخدم الكلمة في مكانها، لا من كتاب.</span><br><button type="button" class="btn btn-ghost btn-sm" style="margin-top:8px" data-quick="sentence" data-id="${esc(w.id)}">${ICON.plus} أضف جملة</button></div>`}
       </div>
       <div class="field">
         <h3>هل سمعتها من قبل؟</h3>
