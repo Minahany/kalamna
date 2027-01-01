@@ -544,7 +544,7 @@
     };
     const paint = (noVoice) => {
       if (noVoice) {
-        box.innerHTML = '<span class="tts-note">جهازك مفيهوش صوت عربي.</span>';
+        box.innerHTML = '<span class="tts-note">لا يوجد صوت عربي على جهازك.</span>';
         return;
       }
       box.innerHTML = `<button class="btn btn-ghost btn-sm" type="button" data-tts>${ICON.sound} اسمع النطق</button>`
