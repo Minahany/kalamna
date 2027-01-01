@@ -140,7 +140,7 @@
       return f ? (/^https?:/i.test(f) ? f : 'audio/' + encodeURIComponent(f)) : null;
     },
     source(id) { return this.sources.find((s) => s.id === id); },
-    all() { return [...this.drafts(), ...this.entries(Object.keys(LAYERS))]; },
+    all() { return [...this.drafts(), ...this.entries(Object.keys(LAYERS).filter((k) => k !== 'everyday'))]; },
   };
 
   const loadCommon = async () => {
@@ -278,14 +278,14 @@
           }));
         } catch (e) { store.dbRows = []; }
       }
-      if (t === 'all') await Promise.all(Object.keys(LAYERS).map((k) => store.load(k)));
+      if (t === 'all') await Promise.all(Object.keys(LAYERS).filter((k) => k !== 'everyday').map((k) => store.load(k)));
       else await store.load(t);
       await store.loadAudioIndex();
       draw();
     };
 
     const draw = () => {
-      const keys = tab === 'all' ? Object.keys(LAYERS) : [tab];
+      const keys = tab === 'all' ? Object.keys(LAYERS).filter((k) => k !== 'everyday') : [tab];
       let list = store.entries(keys);
       if (tab === 'bishai' || tab === 'all') list = [...(store.dbRows || []), ...store.drafts(), ...list];
       const nq = normalize(q);
