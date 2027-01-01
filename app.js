@@ -121,7 +121,7 @@
     async recorded(id) {
       const idx = await this.loadAudioIndex();
       const f = idx && idx[id];
-      return f ? 'audio/' + encodeURIComponent(f) : null;
+      return f ? (/^https?:/i.test(f) ? f : 'audio/' + encodeURIComponent(f)) : null;
     },
     source(id) { return this.sources.find((s) => s.id === id); },
     all() { return [...this.drafts(), ...this.entries(Object.keys(LAYERS))]; },
@@ -779,7 +779,7 @@
     if (head) head.textContent = `${arNum(total)} كلمة فيها تسجيل آلي لحد الآن.`;
     $('#sounds').innerHTML = ids.map((id) => {
       const word = id.replace(/^[a-z]+-/, '');
-      return `<button class="sound-item" type="button" data-snd="${esc('audio/' + encodeURIComponent(idx[id]))}" data-word="${esc(id)}">
+      return `<button class="sound-item" type="button" data-snd="${esc(/^https?:/i.test(idx[id]) ? idx[id] : 'audio/' + encodeURIComponent(idx[id]))}" data-word="${esc(id)}">
         <span class="sound-play">${ICON.play}</span>
         <span class="sound-txt"><b>${esc(word)}</b><span>تسجيل آلي</span></span>
       </button>`;
