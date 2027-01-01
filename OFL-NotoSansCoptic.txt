@@ -1,0 +1,9 @@
+Noto Sans Coptic
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/coptic)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+The full license text is available at:
+https://openfontlicense.org/open-font-license-official-text/
+
+The font is used here as a webfont (noto-coptic.woff2) to display Coptic
+characters. It is not modified.
