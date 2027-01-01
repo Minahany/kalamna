@@ -95,6 +95,7 @@
           .then((parts) => {
             const all = { meta: first.meta, entries: first.entries.concat(...parts.map((p) => p.entries)) };
             this.loaded.taymour = all;
+            this.fullLoaded = true;
             if (typeof this.onMore === 'function') this.onMore();
             return all;
           })
@@ -306,8 +307,9 @@
         const oc = {};
         store.entries(keys).forEach((w) => { const o = String(w.origin || '').trim() || 'غير معروف'; oc[o] = (oc[o] || 0) + 1; });
         const opts = [['الكل', store.entries(keys).length]].concat(Object.entries(oc).sort((a, b) => b[1] - a[1]));
+        const full = store.fullLoaded === true;
         $('#originFilters').innerHTML = opts.map(([o, n]) =>
-          `<button class="seg" data-origin2="${esc(o)}" aria-pressed="${o === origin}">${esc(o === 'الكل' ? 'كل الأصول' : 'أصل ' + o)} ${arNum(n)}</button>`).join('');
+          `<button class="seg" data-origin2="${esc(o)}" aria-pressed="${o === origin}">${esc(o === 'الكل' ? 'كل الأصول' : 'أصل ' + o)}${full ? ' ' + arNum(n) : ''}</button>`).join('');
         $$('[data-origin2]').forEach((b) => b.addEventListener('click', () => { origin = b.dataset.origin2; draw(); }));
       }
       const cap = capN;
@@ -334,7 +336,7 @@
         : `<div class="empty"><b>لا نتائج</b>جرّب كلمة أخرى، أو ابحث في طبقة أخرى.</div>`;
       $('#more').style.display = list.length > cap ? 'inline-flex' : 'none';
       $('#more').onclick = () => { capN += 100; draw(); };
-      store.onMore = () => { if (!q && tab === 'all' && conf === 'الكل' && origin === 'الكل') draw(); };
+      store.onMore = () => { if (!q && tab === 'all' && conf === 'الكل' && origin === 'الكل') draw(); else if ($('#originFilters')) draw(); };
       $('#addMissing').style.display = list.length ? 'none' : 'inline-flex';
     };
 
