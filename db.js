@@ -37,7 +37,7 @@
       const res = await req('words?status=eq.approved&select=*&order=created_at.desc&limit=' + (limit || 200));
       return res.json();
     },
-    /* إضافة كلمة من زائر: دايماً pending، ومفيش أي وعد بالموافقة */
+    /* إضافة كلمة من زائر: دائمًا pending، ولا يوجد أي وعد بالموافقة */
     async addWord(w) {
       await req('words', {
         method: 'POST',
@@ -56,6 +56,51 @@
       });
       return true;
     },
+    /* ---------- تسجيل الدخول (صاحب المشروع) ---------- */
+    session() {
+      try { return JSON.parse(localStorage.getItem('kalamna:session') || 'null'); } catch { return null; }
+    },
+    saveSession(s) {
+      if (s) localStorage.setItem('kalamna:session', JSON.stringify(s));
+      else localStorage.removeItem('kalamna:session');
+    },
+    async signIn(email, password) {
+      const res = await fetch(URL + '/auth/v1/token?grant_type=password', {
+        method: 'POST',
+        headers: { apikey: KEY, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, password })
+      });
+      const j = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(j.error_description || j.msg || 'تعذّر تسجيل الدخول');
+      this.saveSession({ access_token: j.access_token, refresh_token: j.refresh_token, email });
+      return true;
+    },
+    signOut() { this.saveSession(null); },
+    async authReq(path, opts) {
+      opts = opts || {};
+      const s = this.session();
+      if (!s) throw new Error('يلزم تسجيل الدخول');
+      const res = await fetch(URL + '/rest/v1/' + path, {
+        method: opts.method || 'GET',
+        headers: Object.assign({ apikey: KEY, Authorization: 'Bearer ' + s.access_token, 'Content-Type': 'application/json' }, opts.headers || {}),
+        body: opts.body
+      });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res;
+    },
+    async pending(limit) {
+      const res = await this.authReq('words?status=eq.pending&select=*&order=created_at.asc&limit=' + (limit || 100));
+      return res.json();
+    },
+    async setStatus(id, status) {
+      await this.authReq('words?id=eq.' + encodeURIComponent(id), {
+        method: 'PATCH',
+        headers: { Prefer: 'return=minimal' },
+        body: JSON.stringify({ status })
+      });
+      return true;
+    },
+
     async addRecording(r) {
       await req('recordings', {
         method: 'POST',
