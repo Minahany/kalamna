@@ -40,6 +40,7 @@
     mic: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0013 0M12 18v3"/></svg>',
     share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M8 8l4-4 4 4"/><path d="M5 14v5a1 1 0 001 1h12a1 1 0 001-1v-5"/></svg>',
     check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>',
+    sound: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.2L12 5.6v12.8L7.2 14.5H4z"/><path d="M16 9.2a4 4 0 010 5.6M18.6 6.6a7.6 7.6 0 010 10.8"/></svg>',
   };
 
   /* ---------- الوضع الليلي ---------- */
@@ -296,6 +297,56 @@
     });
   };
 
+  /* ---------- النطق بصوت الجهاز ---------- */
+  const ttsPick = () => {
+    if (!('speechSynthesis' in window)) return null;
+    let vs = [];
+    try { vs = window.speechSynthesis.getVoices() || []; } catch { vs = []; }
+    if (!vs.length) return null;
+    const lang = (v) => String(v.lang || '').replace('_', '-').toLowerCase();
+    return vs.find((v) => lang(v) === 'ar-eg')
+      || vs.find((v) => lang(v).startsWith('ar'))
+      || vs.find((v) => /arab/i.test(v.name || ''))
+      || null;
+  };
+  const ttsBox = (w) => `
+    <div class="tts-box" data-tts-box data-word="${esc(w.word)}">
+      <button class="btn btn-ghost btn-sm" type="button" data-tts>${ICON.sound} اسمع النطق</button>
+      <span class="tts-note">النطق بصوت الجهاز، وليس تسجيلًا بشريًا.</span>
+    </div>`;
+  const bindTts = () => {
+    const box = $('[data-tts-box]');
+    if (!box) return;
+    const word = box.dataset.word || '';
+    const say = () => {
+      const v = ttsPick();
+      if (!v) return false;
+      const btn = $('[data-tts]', box);
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(word);
+      u.voice = v;
+      u.lang = v.lang || 'ar-EG';
+      u.rate = 0.9;
+      if (btn) btn.classList.add('is-speaking');
+      u.onend = () => { if (btn) btn.classList.remove('is-speaking'); };
+      u.onerror = () => { if (btn) btn.classList.remove('is-speaking'); };
+      window.speechSynthesis.speak(u);
+      return true;
+    };
+    const btn = $('[data-tts]', box);
+    if (btn) btn.addEventListener('click', () => {
+      if (!say()) box.innerHTML = '<span class="tts-note">جهازك مفيهوش صوت عربي.</span>';
+    });
+    if (ttsPick()) return;
+    let tries = 0;
+    const check = () => {
+      if (ttsPick()) return;
+      if (++tries > 20) { box.innerHTML = '<span class="tts-note">جهازك مفيهوش صوت عربي.</span>'; return; }
+      setTimeout(check, 150);
+    };
+    setTimeout(check, 150);
+  };
+
   const renderWord = async () => {
     const id = new URLSearchParams(location.search).get('w');
     const k = id ? { b: 'bishai', t: 'taymour', m: 'mark', n: 'nadian' }[id[0]] : null;
@@ -327,7 +378,7 @@
 
       ${hasAudio
         ? playerMarkup(w)
-        : `<div class="soft-box"><b>لا يوجد تسجيل لهذه الكلمة بعد</b><span>التسجيلات تأتي من أشخاص يقولون الكلمة في مكانها.</span></div>`}
+        : `<div class="soft-box"><b>لا يوجد تسجيل لهذه الكلمة بعد</b><span>التسجيلات تأتي من أشخاص يقولون الكلمة في مكانها.</span></div>${ttsBox(w)}`}
       <div class="cta-row" style="margin-top:10px">
         <a class="btn btn-primary btn-sm" href="add.html?w=${encodeURIComponent(w.id)}">${ICON.mic} سجّل صوتك لهذه الكلمة</a>
         <button class="btn btn-ghost btn-sm" id="shareBtn">${ICON.share} شارك الكلمة</button>
@@ -378,6 +429,7 @@
       <p style="font-size:12.5px;color:var(--muted);margin-top:22px">${w.addedAt ? `أُضيفت ${arDate(w.addedAt)} · ` : ''}المساهم: ${esc(w.contributor || 'فريق كلامنا')}</p>`;
 
     bindPlayers($('#word'));
+    bindTts();
     $('#shareBtn').addEventListener('click', async () => {
       const url = location.href;
       if (navigator.share) { try { await navigator.share({ title: w.word, url }); return; } catch {} }

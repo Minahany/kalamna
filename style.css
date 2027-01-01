@@ -124,6 +124,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 .searchbar input::placeholder { color: var(--muted); opacity: .85; }
 .cta-row { display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
+.tts-box { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 10px; }
+.tts-note { font-size: 12.5px; color: var(--muted); line-height: 1.7; }
+.btn.is-speaking { border-color: var(--accent); color: var(--accent); }
+.btn.is-speaking svg { animation: ttsPulse .9s ease-in-out infinite; }
+@keyframes ttsPulse { 0%,100% { opacity: .45; } 50% { opacity: 1; } }
 
 /* ---------- الأزرار ---------- */
 .btn {
