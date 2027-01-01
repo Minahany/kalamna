@@ -229,7 +229,7 @@
     $('#stats').innerHTML = `
       <div class="stat"><b>${arNum(b.entries.length)}</b><span>أصل قبطي موثّق</span></div>
       <div class="stat"><b>${arNum(4697)}</b><span>معنى من تيمور</span></div>
-      <div class="stat"><b>${arNum(b.entries.length + 4697)}</b><span>مدخل من مصدرين، بيمثلوا ٤٬٧٠٤ كلمة فريدة</span></div>`;
+      <div class="stat"><b>${arNum(b.entries.length + 4697)}</b><span>مدخل من مصدرين، تمثل ٤٬٧٠٤ كلمة فريدة</span></div>`;
 
     $('#searchbar').addEventListener('submit', (e) => {
       e.preventDefault();
@@ -313,7 +313,7 @@
         : `${arNum(list.length)} كلمة`;
       if ($('#countNote')) {
         const dupNote = totalEntries > uniqueCount
-          ? ` ${arNum(totalEntries)} مدخل من مصدرين، بيمثلوا ${arNum(uniqueCount)} كلمة فريدة. فيه ${arNum(totalEntries - uniqueCount)} مكررة معمولين في نتيجة واحدة.`
+          ? ` ${arNum(totalEntries)} مدخل من مصدرين، تمثل ${arNum(uniqueCount)} كلمة فريدة. فيه ${arNum(totalEntries - uniqueCount)} مكررة معمولين في نتيجة واحدة.`
           : '';
         $('#countNote').textContent = (list.length > cap
           ? `معروض أول ${arNum(shown.length)} نتيجة فقط. زد بـ«اعرض نتائج أكثر»، أو استخدم البحث والفلاتر للوصول إلى أي كلمة.`
