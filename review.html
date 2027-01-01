@@ -30,11 +30,24 @@
         <button class="seg" data-role="مراجع" aria-pressed="true">مراجع</button>
         <button class="seg" data-role="مدير" aria-pressed="false">مدير</button>
       </div>
-      <p class="hint">الدور الحالي: <b id="roleNow">مراجع</b> · هذا نموذج محلي على جهازك حتى يتوفر خادم.</p>
+      <p class="hint" id="reviewStatus">جارٍ التحقق من تسجيل الدخول…</p>
     </div>
   </section>
 
-  <div class="section-head" style="margin-top:16px"><h2 style="font-size:20px">مستني المراجعة</h2></div>
+  <div class="card card-pad" id="loginBox" style="margin-top:14px">
+    <b>تسجيل دخول صاحب المشروع</b>
+    <p class="hint" style="margin:4px 0 10px">لعرض المداخل التي تنتظر المراجعة والموافقة عليها أو رفضها.</p>
+    <form id="loginForm" style="display:grid;gap:10px;max-width:420px">
+      <label class="lbl" for="loginEmail">البريد الإلكتروني</label>
+      <input class="inp" id="loginEmail" type="email" autocomplete="username" required>
+      <label class="lbl" for="loginPass">كلمة المرور</label>
+      <input class="inp" id="loginPass" type="password" autocomplete="current-password" required>
+      <div class="cta-row"><button class="btn btn-primary btn-sm" type="submit">تسجيل الدخول</button></div>
+    </form>
+  </div>
+
+  <div class="section-head" style="margin-top:16px"><h2 style="font-size:20px">مستني المراجعة</h2>
+    <button class="btn btn-ghost btn-sm" id="signOut" type="button">خروج</button></div>
   <div id="queue"></div>
 </main>
 
@@ -54,6 +67,7 @@
   <a href="about.html"><span data-icon="info"></span> المشروع</a>
 </nav>
 
+<script src="db.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
