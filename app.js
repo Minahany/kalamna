@@ -250,7 +250,7 @@
         ? 'كل الكلمات مع بعض: كلمات موثقة الأصل، وكلمات بمعانيها من معجم تيمور.'
         : LAYERS[t].hint;
       capN = 300;
-      $('#results').innerHTML = '<div class="empty">بيتم التحميل…</div>';
+      $('#results').innerHTML = '<div class="empty">جارٍ التحميل…</div>';
       if (t === 'all') await Promise.all(Object.keys(LAYERS).map((k) => store.load(k)));
       else await store.load(t);
       await store.loadAudioIndex();
@@ -300,7 +300,7 @@
           ? ` ${arNum(totalEntries)} مدخل من مصدرين، بيمثلوا ${arNum(uniqueCount)} كلمة فريدة. فيه ${arNum(totalEntries - uniqueCount)} مكررة معمولين في نتيجة واحدة.`
           : '';
         $('#countNote').textContent = (list.length > cap
-          ? `معروض أول ${arNum(shown.length)} نتيجة بس. زوّد بـ«اعرض نتائج أكتر»، أو استخدم البحث والفلاتر توصل لأي كلمة.`
+          ? `معروض أول ${arNum(shown.length)} نتيجة فقط. زد بـ«اعرض نتائج أكثر»، أو استخدم البحث والفلاتر للوصول إلى أي كلمة.`
           : '') + dupNote;
       }
       $('#results').innerHTML = shown.length
@@ -873,7 +873,7 @@
     if ($('#origDist')) {
       $('#origDist').innerHTML = `
         <h2 class="dist-title">توزيع الأصول</h2>
-        <p class="lead" style="font-size:14px">${arNum(rowsAll.length)} كلمة عندها أصل مكتوب في المصدر (منها الـ${arNum(ev.entries.length)} اللي في الصفحة دي، والباقي من طبقة بيشاي الموثقة). وكلمات معاني تيمور مالهاش أصل معروف في المصدر، فمش محسوبة هنا.</p>
+        <p class="lead" style="font-size:14px">${arNum(rowsAll.length)} كلمة عندها أصل مكتوب في المصدر (منها الـ${arNum(ev.entries.length)} التي في هذه الصفحة، والباقي من طبقة بيشاي الموثقة). وكلمات معاني تيمور مالهاش أصل معروف في المصدر، فمش محسوبة هنا.</p>
         <div class="dist">${sorted.map(([o, n]) => `
           <div class="dist-row"><span class="dist-name">${esc(o)}</span><span class="dist-bar"><i style="width:${Math.round((n / maxN) * 100)}%"></i></span><span class="dist-n">${arNum(n)}</span></div>`).join('')}</div>`;
     }
@@ -973,7 +973,7 @@
     const ids = pool.filter((_, i) => i % step === 0).slice(0, 6);
     const total = Object.keys(idx).length;
     if (!ids.length) {
-      $('#sounds').innerHTML = '<div class="soft-box"><b>لسه مفيش تسجيلات</b><span>أول تسجيل يظهر هنا.</span><br><a class="btn btn-ghost btn-sm" style="margin-top:8px" href="add.html">سجّل كلمة</a></div>';
+      $('#sounds').innerHTML = '<div class="soft-box"><b>لا توجد تسجيلات بعد</b><span>أول تسجيل يظهر هنا.</span><br><a class="btn btn-ghost btn-sm" style="margin-top:8px" href="add.html">سجّل كلمة</a></div>';
       return;
     }
     const head = $('#soundsNote');
@@ -1011,19 +1011,19 @@
         $('#govCount').textContent = `${arNum(withWords)} محافظة فيها كلمات من المصدر`;
         $('#govWords').innerHTML = `<div class="gov-chips">${[...MAP.govs]
           .sort((a, b) => (counts[b.name] || 0) - (counts[a.name] || 0))
-          .map((g) => `<button class="gov-chip${counts[g.name] ? ' has' : ' zero'}" data-gov="${esc(g.name)}" title="${counts[g.name] ? arNum(counts[g.name]) + ' كلمة من المصدر' : 'لسه من غير كلمات من المصدر'}">${esc(g.name)}<span>${arNum(counts[g.name] || 0)}</span></button>`)
+          .map((g) => `<button class="gov-chip${counts[g.name] ? ' has' : ' zero'}" data-gov="${esc(g.name)}" title="${counts[g.name] ? arNum(counts[g.name]) + ' كلمة من المصدر' : 'لا توجد كلمات من المصدر بعد'}">${esc(g.name)}<span>${arNum(counts[g.name] || 0)}</span></button>`)
           .join('')}</div>`;
       } else {
         const list = (byGov[sel] || []).concat(draftRows(sel));
         $('#govCount').textContent = `${arNum(list.length)} كلمة`;
         $('#govWords').innerHTML = list.length
           ? list.map(placeCard).join('')
-          : `<div class="empty"><b>لسه من غير كلمات من المصدر</b>مفيش كلمة في المصادر المكتوبة بتذكر ${esc(sel)} بالاسم. لو عندك كلمة من هناك، سجّلها بصوتك.</div>
+          : `<div class="empty"><b>لا توجد كلمات من المصدر بعد</b>لا توجد كلمة في المصادر المكتوبة تذكر ${esc(sel)} بالاسم. إن كانت لديك كلمة من هناك، سجّلها بصوتك.</div>
              <a class="btn btn-primary btn-sm" href="add.html">${ICON.mic} أضف كلمة من هنا</a>`;
       }
       $$('.gov-chip', $('#govWords')).forEach((b) => b.addEventListener('click', () => { sel = b.dataset.gov; draw(); }));
       if ($('#mapExtra')) {
-        $('#mapExtra').innerHTML = `<p class="hint">النقطة الكبيرة معناها محافظة فيها كلمات من المصدر، والدائرة الصغيرة محافظة لسه من غير كلمات. المكان هنا مش تخمين: كل كلمة مربوطة بجملة من كتاب مكتوب فيها اسم المحافظة.</p>
+        $('#mapExtra').innerHTML = `<p class="hint">النقطة الكبيرة معناها محافظة فيها كلمات من المصدر، والدائرة الصغيرة محافظة لا توجد كلمات بعد. المكان هنا ليس تخمينًا: كل كلمة مربوطة بجملة من كتاب مكتوب فيها اسم المحافظة.</p>
           <p class="hint"><a href="origins.html" style="color:var(--accent);font-weight:600">شوف طبقة الأصول كاملة</a> · <a href="add.html" style="color:var(--accent);font-weight:600">أضف كلمة من محافظتك</a></p>`;
       }
     };
