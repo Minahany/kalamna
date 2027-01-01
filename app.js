@@ -218,6 +218,7 @@
     let tab = params.get('layer') || 'all';
     let conf = 'الكل';
     let origin = 'الكل';
+    let capN = 300;
     $('#q').value = q;
 
     const setTab = async (t) => {
@@ -226,6 +227,7 @@
       $('#layerHint').textContent = t === 'all'
         ? 'الطبقتين مع بعض: الأصول الموثقة ومعاني تيمور.'
         : LAYERS[t].hint;
+      capN = 300;
       $('#results').innerHTML = '<div class="empty">بيتم التحميل…</div>';
       if (t === 'all') await Promise.all(Object.keys(LAYERS).map((k) => store.load(k)));
       else await store.load(t);
@@ -248,16 +250,24 @@
           `<button class="seg" data-origin2="${esc(o)}" aria-pressed="${o === origin}">${esc(o === 'الكل' ? 'كل الأصول' : 'أصل ' + o)} ${arNum(n)}</button>`).join('');
         $$('[data-origin2]').forEach((b) => b.addEventListener('click', () => { origin = b.dataset.origin2; draw(); }));
       }
-      const cap = tab === 'taymour' ? 200 : 300;
+      const cap = capN;
+      if ($('#layerHint') && tab === 'all' && store.loaded.taymour && store.loaded.bishai) {
+        $('#layerHint').textContent = `الطبقتين مع بعض: ${arNum(store.loaded.taymour.entries.length)} معنى من تيمور + ${arNum(store.loaded.bishai.entries.length)} أصل قبطي من بيشاي.`;
+      }
       const shown = list.slice(0, cap);
       $('#count').textContent = list.length > cap
         ? `${arNum(shown.length)} من ${arNum(list.length)} مدخل`
         : `${arNum(list.length)} مدخل`;
+      if ($('#countNote')) {
+        $('#countNote').textContent = list.length > cap
+          ? `معروض أول ${arNum(shown.length)} نتيجة بس. زوّد بـ«اعرض نتائج أكتر»، أو استخدم البحث والفلاتر توصل لأي كلمة.`
+          : '';
+      }
       $('#results').innerHTML = shown.length
         ? shown.map(wordRow).join('')
         : `<div class="empty"><b>لا نتائج</b>جرّب كلمة أخرى، أو ابحث في طبقة أخرى.</div>`;
       $('#more').style.display = list.length > cap ? 'inline-flex' : 'none';
-      $('#more').onclick = () => { /* expand */ };
+      $('#more').onclick = () => { capN += 300; draw(); };
       $('#addMissing').style.display = list.length ? 'none' : 'inline-flex';
     };
 
@@ -752,15 +762,33 @@
   };
 
   const renderSounds = async () => {
-    const withAudio = [...store.drafts()].filter((w) => w.audio && w.audio.file);
     if (!$('#sounds')) return;
-    $('#sounds').innerHTML = withAudio.length
-      ? withAudio.slice(0, 6).map((w) => `
-        <a class="sound-item" href="word.html?w=${encodeURIComponent(w.id)}">
-          <span class="sound-play">${ICON.play}</span>
-          <span class="sound-txt"><b>${esc(w.word)}</b><span>${esc(placeLabel(w.place) || 'مكان غير محدد')} · ${esc(w.audio.duration || '')}</span></span>
-        </a>`).join('')
-      : `<div class="soft-box"><b>لم تُسجَّل أصوات بعد</b><span>أول تسجيل يظهر هنا. سجّل كلمة من بلدك وابدأ الشريط.</span><br><a class="btn btn-ghost btn-sm" style="margin-top:8px" href="add.html">${ICON.mic} سجّل كلمة</a></div>`;
+    let idx = {};
+    try { idx = await fetch('audio/index.json').then((r) => r.json()); } catch { idx = {}; }
+    const all = Object.keys(idx);
+    const nice = all.filter((id) => id.replace(/^[a-z]+-/, '').length >= 3);
+    const pool = nice.length >= 6 ? nice : all;
+    const step = Math.max(1, Math.floor(pool.length / 6));
+    const ids = pool.filter((_, i) => i % step === 0).slice(0, 6);
+    const total = Object.keys(idx).length;
+    if (!ids.length) {
+      $('#sounds').innerHTML = '<div class="soft-box"><b>لسه مفيش تسجيلات</b><span>أول تسجيل يظهر هنا.</span><br><a class="btn btn-ghost btn-sm" style="margin-top:8px" href="add.html">سجّل كلمة</a></div>';
+      return;
+    }
+    const head = $('#soundsNote');
+    if (head) head.textContent = `${arNum(total)} كلمة فيها تسجيل آلي لحد الآن.`;
+    $('#sounds').innerHTML = ids.map((id) => {
+      const word = id.replace(/^[a-z]+-/, '');
+      return `<button class="sound-item" type="button" data-snd="${esc('audio/' + encodeURIComponent(idx[id]))}" data-word="${esc(id)}">
+        <span class="sound-play">${ICON.play}</span>
+        <span class="sound-txt"><b>${esc(word)}</b><span>تسجيل آلي</span></span>
+      </button>`;
+    }).join('');
+    $$('[data-snd]', $('#sounds')).forEach((b) => b.addEventListener('click', () => {
+      const a = new Audio(b.dataset.snd);
+      a.play();
+      location.href = `word.html?w=${encodeURIComponent(b.dataset.word)}`;
+    }));
   };
 
   const renderMapPage = async () => {

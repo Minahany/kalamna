@@ -462,3 +462,7 @@ html[data-theme="dark"] .player .pl-btn { color: #0E1715; }
 .btn-sm { min-height: 40px; }
 #randomBtn { flex: 1 1 100%; }
 .cta-row .btn-ghost { flex: 1 1 calc(50% - 5px); }
+
+.hero-alt { margin-top: 10px; font-size: 13.5px; color: var(--muted); }
+.hero-alt a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.sound-item { text-align: right; width: 100%; border: 1px solid var(--line); background: var(--card); border-radius: 12px; padding: 10px 12px; display: flex; align-items: center; gap: 10px; cursor: pointer; }
