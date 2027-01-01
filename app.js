@@ -216,6 +216,7 @@
     let q = params.get('q') || '';
     let tab = params.get('layer') || 'all';
     let conf = 'الكل';
+    let origin = 'الكل';
     $('#q').value = q;
 
     const setTab = async (t) => {
@@ -237,6 +238,15 @@
       const nq = normalize(q);
       if (nq) list = list.filter((w) => normalize(`${w.word} ${w.meaning} ${w.coptic}`).includes(nq));
       if (conf !== 'الكل') list = list.filter((w) => w.confidence === conf);
+      if (origin !== 'الكل') list = list.filter((w) => (String(w.origin || '').trim() || 'غير معروف') === origin);
+      if ($('#originFilters')) {
+        const oc = {};
+        store.entries(keys).forEach((w) => { const o = String(w.origin || '').trim() || 'غير معروف'; oc[o] = (oc[o] || 0) + 1; });
+        const opts = [['الكل', store.entries(keys).length]].concat(Object.entries(oc).sort((a, b) => b[1] - a[1]));
+        $('#originFilters').innerHTML = opts.map(([o, n]) =>
+          `<button class="seg" data-origin2="${esc(o)}" aria-pressed="${o === origin}">${esc(o === 'الكل' ? 'كل الأصول' : 'أصل ' + o)} ${arNum(n)}</button>`).join('');
+        $$('[data-origin2]').forEach((b) => b.addEventListener('click', () => { origin = b.dataset.origin2; draw(); }));
+      }
       const cap = tab === 'taymour' ? 200 : 300;
       const shown = list.slice(0, cap);
       $('#count').textContent = list.length > cap
@@ -641,6 +651,29 @@
     $('#searchbar').addEventListener('submit', (e) => { e.preventDefault(); q = $('#q').value; draw(); });
     paint();
     draw();
+
+    const [bishai, ev] = await Promise.all([store.load('bishai'), store.loadEveryday()]);
+    const rowsAll = [...bishai.entries, ...ev.entries];
+    const oc = {};
+    rowsAll.forEach((r) => { const o = String(r.origin || '').trim() || 'غير معروف'; oc[o] = (oc[o] || 0) + 1; });
+    const sorted = Object.entries(oc).sort((a, b) => b[1] - a[1]);
+    const maxN = sorted.length ? sorted[0][1] : 1;
+    if ($('#origDist')) {
+      $('#origDist').innerHTML = `
+        <h2 class="dist-title">توزيع الأصول</h2>
+        <p class="lead" style="font-size:14px">${arNum(rowsAll.length)} كلمة عندها أصل مكتوب في المصدر. وكلمات معاني تيمور مالهاش أصل معروف في المصدر، فمش محسوبة هنا.</p>
+        <div class="dist">${sorted.map(([o, n]) => `
+          <div class="dist-row"><span class="dist-name">${esc(o)}</span><span class="dist-bar"><i style="width:${Math.round((n / maxN) * 100)}%"></i></span><span class="dist-n">${arNum(n)}</span></div>`).join('')}</div>`;
+    }
+    if ($('#origMap')) {
+      await loadMap();
+      const counts = await govCounts();
+      const withWords = MAP.govs.filter((g) => counts[g.name]).length;
+      const totalPlaces = Object.values(counts).reduce((a, b) => a + b, 0);
+      $('#origMap').innerHTML = `<div class="mapbox">${mapMarkup(counts, null)}</div>
+        <p class="hint">${arNum(totalPlaces)} كلمة موزّعة على ${arNum(withWords)} محافظة، كلها من نص المصدر نفسه. <a href="map.html" style="color:var(--accent);font-weight:600">افتح الخريطة كاملة</a></p>`;
+      bindMap($('#origMap'), (g) => { location.href = 'map.html?g=' + encodeURIComponent(g); });
+    }
   };
 
   const renderHomeOrigins = async () => {
@@ -664,14 +697,28 @@
     return MAP;
   };
   const placeLabel = (p) => (p && typeof p === 'object' ? (p.label || '') : (p || ''));
-  const govCounts = () => {
+  const PLACES = { rows: null };
+  const loadPlaces = async () => {
+    if (PLACES.rows) return PLACES.rows;
+    try { PLACES.rows = (await fetch('places.json').then((r) => r.json())).places || []; }
+    catch { PLACES.rows = []; }
+    return PLACES.rows;
+  };
+  const govCounts = async () => {
     const c = {};
-    [...store.drafts(), ...store.entries(Object.keys(LAYERS))].forEach((w) => {
+    (await loadPlaces()).forEach((r) => { c[r.gov] = (c[r.gov] || 0) + 1; });
+    store.drafts().forEach((w) => {
       const p = placeLabel(w.place);
       if (p) c[p] = (c[p] || 0) + 1;
     });
     return c;
   };
+  const placeCard = (r) => `
+    <article class="place-card">
+      <a class="place-word" href="word.html?w=${encodeURIComponent(r.id)}">${esc(r.word)}</a>
+      <p class="place-evidence">«${esc(r.evidence)}»</p>
+      <div class="place-src">${esc(r.gov)} · ${esc(r.file === 'taymour.json' ? 'تيمور' : r.file === 'bishai.json' ? 'بيشاي ١٩٦٤' : 'باداوي وهندس ١٩٨٦')}${r.locator ? ' · ' + esc(r.locator) : ''}</div>
+    </article>`;
   const mapMarkup = (counts, selected) => `
     <svg class="eg-map" viewBox="0 0 ${MAP.svg.w} ${MAP.svg.h}" role="img" aria-label="خريطة مصر">
       <path d="${MAP.svg.path}" class="eg-land"></path>
@@ -694,7 +741,7 @@
 
   const renderHomeMap = async () => {
     await loadMap();
-    const counts = govCounts();
+    const counts = await govCounts();
     const total = Object.values(counts).reduce((a, b) => a + b, 0);
     $('#mapbox').innerHTML = mapMarkup(counts, null);
     $('#mapnote').textContent = total
@@ -717,25 +764,33 @@
 
   const renderMapPage = async () => {
     await loadMap();
-    const counts = govCounts();
+    const rows = await loadPlaces();
+    const counts = await govCounts();
+    const byGov = {};
+    rows.forEach((r) => { (byGov[r.gov] = byGov[r.gov] || []).push(r); });
     let sel = new URLSearchParams(location.search).get('g') || '';
-    const all = [...store.drafts(), ...store.entries(Object.keys(LAYERS))];
+    const draftRows = (gov) => store.drafts()
+      .filter((w) => placeLabel(w.place) === gov)
+      .map((w) => ({ id: w.id, word: w.word, gov, evidence: w.meaning || '', file: 'draft', locator: '' }));
     const draw = () => {
       $('#mapbox').innerHTML = mapMarkup(counts, sel);
       bindMap($('#mapbox'), (g) => { sel = g; draw(); });
-      const list = all.filter((w) => placeLabel(w.place) === sel);
-      $('#govTitle').textContent = sel || 'اختر محافظة';
       const withWords = MAP.govs.filter((g) => counts[g.name]).length;
-      $('#govCount').textContent = sel ? `${arNum(list.length)} كلمة` : `${arNum(withWords)} محافظة فيها كلمات`;
-      $('#govWords').innerHTML = !sel
-        ? `<div class="gov-chips">${[...MAP.govs]
-            .sort((a, b) => (counts[b.name] || 0) - (counts[a.name] || 0))
-            .map((g) => `<button class="gov-chip${counts[g.name] ? ' has' : ''}" data-gov="${esc(g.name)}">${esc(g.name)}${counts[g.name] ? `<span>${arNum(counts[g.name])}</span>` : ''}</button>`)
-            .join('')}</div>`
-        : (list.length
-          ? list.map(wordRow).join('')
-          : `<div class="empty"><b>لا توجد كلمات مسجَّلة من ${esc(sel)} بعد</b>إن كانت لديك كلمة من هناك، سجّلها بصوتك.</div>
-             <a class="btn btn-primary btn-sm" href="add.html">${ICON.mic} أضف كلمة من ${esc(sel)}</a>`);
+      $('#govTitle').textContent = sel || 'اختر محافظة';
+      if (!sel) {
+        $('#govCount').textContent = `${arNum(withWords)} محافظة فيها كلمات من المصدر`;
+        $('#govWords').innerHTML = `<div class="gov-chips">${[...MAP.govs]
+          .sort((a, b) => (counts[b.name] || 0) - (counts[a.name] || 0))
+          .map((g) => `<button class="gov-chip${counts[g.name] ? ' has' : ''}" data-gov="${esc(g.name)}">${esc(g.name)}${counts[g.name] ? `<span>${arNum(counts[g.name])}</span>` : ''}</button>`)
+          .join('')}</div>`;
+      } else {
+        const list = (byGov[sel] || []).concat(draftRows(sel));
+        $('#govCount').textContent = `${arNum(list.length)} كلمة`;
+        $('#govWords').innerHTML = list.length
+          ? list.map(placeCard).join('')
+          : `<div class="empty"><b>لسه من غير كلمات من المصدر</b>مفيش كلمة في المصادر المكتوبة بتذكر ${esc(sel)} بالاسم. لو عندك كلمة من هناك، سجّلها بصوتك.</div>
+             <a class="btn btn-primary btn-sm" href="add.html">${ICON.mic} أضف كلمة من هنا</a>`;
+      }
       $$('.gov-chip', $('#govWords')).forEach((b) => b.addEventListener('click', () => { sel = b.dataset.gov; draw(); }));
     };
     draw();
