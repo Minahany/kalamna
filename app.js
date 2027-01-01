@@ -240,7 +240,7 @@
     let tab = params.get('layer') || 'all';
     let conf = 'الكل';
     let origin = 'الكل';
-    let capN = 300;
+    let capN = 50;
     $('#q').value = q;
 
     const setTab = async (t) => {
@@ -249,7 +249,7 @@
       $('#layerHint').textContent = t === 'all'
         ? 'كل الكلمات مع بعض: كلمات موثقة الأصل، وكلمات بمعانيها من معجم تيمور.'
         : LAYERS[t].hint;
-      capN = 300;
+      capN = 50;
       $('#results').innerHTML = '<div class="empty">جارٍ التحميل…</div>';
       if (t === 'all') await Promise.all(Object.keys(LAYERS).map((k) => store.load(k)));
       else await store.load(t);
@@ -307,7 +307,7 @@
         ? shown.map(wordRow).join('')
         : `<div class="empty"><b>لا نتائج</b>جرّب كلمة أخرى، أو ابحث في طبقة أخرى.</div>`;
       $('#more').style.display = list.length > cap ? 'inline-flex' : 'none';
-      $('#more').onclick = () => { capN += 300; draw(); };
+      $('#more').onclick = () => { capN += 100; draw(); };
       $('#addMissing').style.display = list.length ? 'none' : 'inline-flex';
     };
 
