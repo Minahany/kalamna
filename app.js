@@ -40,6 +40,7 @@
     mic: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0013 0M12 18v3"/></svg>',
     share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M8 8l4-4 4 4"/><path d="M5 14v5a1 1 0 001 1h12a1 1 0 001-1v-5"/></svg>',
     check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>',
+    origins: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5-8 4.5-8-4.5z"/><path d="M4 12l8 4.5 8-4.5"/><path d="M4 16.5L12 21l8-4.5"/></svg>',
     sound: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.2L12 5.6v12.8L7.2 14.5H4z"/><path d="M16 9.2a4 4 0 010 5.6M18.6 6.6a7.6 7.6 0 010 10.8"/></svg>',
   };
 
@@ -426,7 +427,7 @@
         ? `${playerMarkup({ audio: { file: recSrc, speaker: isMachine ? 'تسجيل آلي' : (w.audio?.speaker || 'تسجيل من أهل الكلمة') } })}${isMachine ? '<p class="tts-note" style="margin-top:8px">تسجيل آلي، وليس صوتًا بشريًا.</p>' : ''}`
         : `<div class="soft-box"><b>لا يوجد تسجيل لهذه الكلمة بعد</b><span>التسجيلات تأتي من أشخاص يقولون الكلمة في مكانها.</span></div>${ttsBox(w)}`}
       <div class="cta-row" style="margin-top:10px">
-        <a class="btn btn-primary btn-sm" href="add.html?w=${encodeURIComponent(w.id)}">${ICON.mic} سجّل صوتك لهذه الكلمة</a>
+        <a class="btn btn-primary btn-sm" href="add.html?w=${encodeURIComponent(w.id)}">${ICON.mic} ${recSrc ? 'سجّل نطقك انت كمان' : 'سجّل صوتك لهذه الكلمة'}</a>
         <button class="btn btn-ghost btn-sm" id="shareBtn">${ICON.share} شارك الكلمة</button>
       </div>
 
@@ -661,7 +662,7 @@
     if ($('#origDist')) {
       $('#origDist').innerHTML = `
         <h2 class="dist-title">توزيع الأصول</h2>
-        <p class="lead" style="font-size:14px">${arNum(rowsAll.length)} كلمة عندها أصل مكتوب في المصدر. وكلمات معاني تيمور مالهاش أصل معروف في المصدر، فمش محسوبة هنا.</p>
+        <p class="lead" style="font-size:14px">${arNum(rowsAll.length)} كلمة عندها أصل مكتوب في المصدر (منها الـ${arNum(ev.entries.length)} اللي في الصفحة دي، والباقي من طبقة بيشاي الموثقة). وكلمات معاني تيمور مالهاش أصل معروف في المصدر، فمش محسوبة هنا.</p>
         <div class="dist">${sorted.map(([o, n]) => `
           <div class="dist-row"><span class="dist-name">${esc(o)}</span><span class="dist-bar"><i style="width:${Math.round((n / maxN) * 100)}%"></i></span><span class="dist-n">${arNum(n)}</span></div>`).join('')}</div>`;
     }

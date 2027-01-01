@@ -209,7 +209,7 @@ html[data-theme="dark"] .btn-primary { color: #0E1715; }
 
 /* ---------- صفحة الكلمة ---------- */
 .word-head { padding: 18px 0 6px; }
-.word-big { font-size: 52px; line-height: 1.15; letter-spacing: -.5px; }
+.word-big { font-size: 64px; line-height: 1.15; letter-spacing: -.5px; }
 .word-pron { font-family: "Noto Kufi Arabic", sans-serif; font-size: 13px; color: var(--muted); margin-top: 2px; }
 .audio-panel {
   display: flex; align-items: center; gap: 14px; margin-top: 16px;
@@ -301,18 +301,18 @@ textarea.inp { min-height: 84px; resize: vertical; line-height: 1.7; }
 /* ---------- الشريط السفلي ---------- */
 .tabbar {
   position: fixed; inset-inline: 0; bottom: 0; z-index: 50;
-  display: grid; grid-template-columns: repeat(5, 1fr);
+  display: grid; grid-template-columns: repeat(6, 1fr);
   background: color-mix(in srgb, var(--bg) 92%, transparent);
   backdrop-filter: blur(12px) saturate(1.2);
   border-top: 1px solid var(--line);
   padding: 6px 6px calc(6px + env(safe-area-inset-bottom));
 }
 .tabbar a {
-  display: grid; place-items: center; gap: 3px; padding: 6px 2px;
-  font-family: "Noto Kufi Arabic", sans-serif; font-size: 10.5px; color: var(--muted);
+  display: grid; place-items: center; gap: 3px; padding: 6px 1px; min-width: 0;
+  font-family: "Noto Kufi Arabic", sans-serif; font-size: 9.6px; color: var(--muted); white-space: nowrap;
   border-radius: 10px;
 }
-.tabbar a svg { width: 21px; height: 21px; }
+.tabbar a svg { width: 19px; height: 19px; }
 .tabbar a[aria-current="page"] { color: var(--ink); }
 .tabbar a[aria-current="page"] svg { stroke-width: 2.1; }
 
@@ -456,3 +456,9 @@ html[data-theme="dark"] .player .pl-btn { color: #0E1715; }
 .place-evidence { font-size: 13.5px; line-height: 1.85; color: var(--ink-2, var(--ink)); margin-top: 6px; }
 .place-src { font-size: 12px; color: var(--muted); margin-top: 6px; }
 .mapbox { margin-top: 10px; }
+
+.flabel { display:block; font-size:12px; color: var(--muted); margin: 10px 0 2px; }
+.seg { min-height: 42px; }
+.btn-sm { min-height: 40px; }
+#randomBtn { flex: 1 1 100%; }
+.cta-row .btn-ghost { flex: 1 1 calc(50% - 5px); }
