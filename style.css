@@ -100,7 +100,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .section-head h2 { font-size: 23px; }
 .section-head .more { font-size: 13.5px; color: var(--accent); font-weight: 600; white-space: nowrap; }
 .eyebrow {
-  font-family: "Noto Kufi Arabic", sans-serif; font-size: 11.5px; letter-spacing: .5px;
+  font-family: "Noto Sans Arabic", sans-serif; font-size: 11.5px; letter-spacing: .5px;
   color: var(--gold); font-weight: 600; display: block; margin-bottom: 6px;
 }
 .lead { color: var(--muted); font-size: 15.5px; }
@@ -160,7 +160,7 @@ html[data-theme="dark"] .btn-primary { color: #0E1715; }
 .wotd-top {
   display: flex; align-items: center; justify-content: space-between;
   padding: 11px 16px; border-bottom: 1px dashed var(--line);
-  font-family: "Noto Kufi Arabic", sans-serif; font-size: 12px; color: var(--muted);
+  font-family: "Noto Sans Arabic", sans-serif; font-size: 12px; color: var(--muted);
 }
 .wotd-body { padding: 12px 18px 14px; }
 .wotd-head { display: flex; align-items: baseline; gap: 10px 14px; flex-wrap: wrap; }
@@ -172,7 +172,7 @@ html[data-theme="dark"] .btn-primary { color: #0E1715; }
 /* شرائح */
 .chips { display: flex; gap: 7px; flex-wrap: wrap; }
 .chip {
-  font-family: "Noto Kufi Arabic", sans-serif; font-size: 11.5px;
+  font-family: "Noto Sans Arabic", sans-serif; font-size: 11.5px;
   padding: 5px 10px; border-radius: 999px;
   background: var(--bg-2); border: 1px solid var(--line); color: var(--muted);
   white-space: nowrap;
@@ -212,7 +212,7 @@ html[data-theme="dark"] .btn-primary { color: #0E1715; }
 /* ---------- صفحة الكلمة ---------- */
 .word-head { padding: 18px 0 6px; }
 .word-big { font-size: 64px; line-height: 1.15; letter-spacing: -.5px; }
-.word-pron { font-family: "Noto Kufi Arabic", sans-serif; font-size: 13px; color: var(--muted); margin-top: 2px; }
+.word-pron { font-family: "Noto Sans Arabic", sans-serif; font-size: 13px; color: var(--muted); margin-top: 2px; }
 .audio-panel {
   display: flex; align-items: center; gap: 14px; margin-top: 16px;
   padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--r);
@@ -234,7 +234,7 @@ html[data-theme="dark"] .audio-panel .play { color: #0E1715; }
 
 .field { padding: 14px 0; border-bottom: 1px solid var(--line); }
 .field:last-child { border-bottom: 0; }
-.field h3 { font-family: "Noto Kufi Arabic", sans-serif; font-size: 12px; letter-spacing: .3px; color: var(--muted); font-weight: 600; margin-bottom: 5px; }
+.field h3 { font-family: "Noto Sans Arabic", sans-serif; font-size: 12px; letter-spacing: .3px; color: var(--muted); font-weight: 600; margin-bottom: 5px; }
 .field p { font-size: 16px; }
 .quote { font-size: 17px; color: var(--ink); border-inline-start: 3px solid var(--gold); padding-inline-start: 12px; font-family: "Noto Naskh Arabic", serif; }
 .src-box { background: var(--bg-2); border: 1px dashed var(--line); border-radius: var(--r-sm); padding: 12px 14px; font-size: 14px; }
@@ -248,7 +248,7 @@ html[data-theme="dark"] .audio-panel .play { color: #0E1715; }
   display: flex; align-items: center; justify-content: center; gap: 8px;
 }
 .vote button[aria-pressed="true"] { border-color: var(--ink); background: color-mix(in srgb, var(--ink) 9%, var(--surface)); }
-.vote .n { font-family: "Noto Kufi Arabic", sans-serif; font-size: 12px; color: var(--muted); }
+.vote .n { font-family: "Noto Sans Arabic", sans-serif; font-size: 12px; color: var(--muted); }
 .vote button svg { width: 18px; height: 18px; flex: none; }
 
 /* ---------- المعجم ---------- */
@@ -256,7 +256,7 @@ html[data-theme="dark"] .audio-panel .play { color: #0E1715; }
 .filter-row { display: flex; flex-wrap: wrap; gap: 8px; padding-bottom: 2px; }
 .filter-row::-webkit-scrollbar { display: none; }
 .seg {
-  font-family: "Noto Kufi Arabic", sans-serif; font-size: 12.5px;
+  font-family: "Noto Sans Arabic", sans-serif; font-size: 12.5px;
   padding: 8px 13px; border-radius: 999px; border: 1px solid var(--line);
   background: var(--surface); color: var(--muted); cursor: pointer; white-space: nowrap;
 }
@@ -268,7 +268,7 @@ html[data-theme="dark"] .seg[aria-pressed="true"] { color: #0E1715; }
 
 /* ---------- النموذج ---------- */
 .form-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 14px; }
-label.lbl { display: block; font-family: "Noto Kufi Arabic", sans-serif; font-size: 12.5px; color: var(--muted); margin-bottom: 6px; }
+label.lbl { display: block; font-family: "Noto Sans Arabic", sans-serif; font-size: 12.5px; color: var(--muted); margin-bottom: 6px; }
 label.lbl .req { color: var(--accent); }
 .inp, select.inp, textarea.inp {
   width: 100%; padding: 12px 14px; border-radius: var(--r-sm);
@@ -284,7 +284,7 @@ textarea.inp { min-height: 84px; resize: vertical; line-height: 1.7; }
 .rec-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--accent); flex: none; }
 .rec-dot.live { animation: pulse 1.1s infinite; }
 @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .35; transform: scale(.82); } }
-.timer { font-family: "Noto Kufi Arabic", sans-serif; font-size: 15px; color: var(--ink); font-variant-numeric: tabular-nums; direction: ltr; unicode-bidi: isolate; }
+.timer { font-family: "Noto Sans Arabic", sans-serif; font-size: 15px; color: var(--ink); font-variant-numeric: tabular-nums; direction: ltr; unicode-bidi: isolate; }
 .note { font-size: 13px; color: var(--muted); background: var(--bg-2); border-radius: var(--r-sm); padding: 11px 13px; }
 .draft-item { display: flex; align-items: center; gap: 12px; padding: 11px 14px; border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--surface); }
 .draft-item .w { font-family: "Noto Naskh Arabic", serif; font-weight: 700; font-size: 20px; color: var(--ink); }
@@ -311,7 +311,7 @@ textarea.inp { min-height: 84px; resize: vertical; line-height: 1.7; }
 }
 .tabbar a {
   display: grid; place-items: center; gap: 3px; padding: 6px 1px; min-width: 0;
-  font-family: "Noto Kufi Arabic", sans-serif; font-size: 9.6px; color: var(--muted); white-space: nowrap;
+  font-family: "Noto Sans Arabic", sans-serif; font-size: 9.6px; color: var(--muted); white-space: nowrap;
   border-radius: 10px;
 }
 .tabbar a svg { width: 19px; height: 19px; }
@@ -367,7 +367,7 @@ html[data-theme="dark"] .toast { color: #0E1715; }
 .orig-list { display: grid; gap: 10px; }
 .orig-card { border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--surface); padding: 13px 15px; display: grid; gap: 5px; }
 .orig-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-.orig-word { font-family: "Noto Kufi Arabic", "Noto Sans Arabic", sans-serif; font-size: 19px; font-weight: 600; color: var(--ink); }
+.orig-word { font-family: "Noto Sans Arabic", "Noto Sans Arabic", sans-serif; font-size: 19px; font-weight: 600; color: var(--ink); }
 .orig-meaning { font-size: 14.5px; color: var(--ink); }
 .orig-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 12px; color: var(--muted); }
 .orig-form { font-family: "Noto Sans Arabic", sans-serif; background: var(--bg-2); border-radius: 6px; padding: 1px 7px; font-size: 12.5px; color: var(--ink); }
@@ -430,7 +430,7 @@ html[data-theme="dark"] .player .pl-btn { color: #0E1715; }
 /* ---------- شرائح المحافظات ---------- */
 .gov-chips { display: flex; flex-wrap: wrap; gap: 7px; }
 .gov-chip {
-  font-family: "Noto Kufi Arabic", sans-serif; font-size: 12.5px;
+  font-family: "Noto Sans Arabic", sans-serif; font-size: 12.5px;
   padding: 7px 11px; border-radius: 999px; border: 1px solid var(--line);
   background: var(--surface); color: var(--muted); cursor: pointer;
   display: inline-flex; align-items: center; gap: 6px;
