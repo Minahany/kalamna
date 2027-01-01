@@ -26,7 +26,7 @@
   <section class="hero" style="padding-bottom:0">
     <span class="eyebrow">أضف كلمة</span>
     <h1 style="font-size:27px">كلمة من بلدك، بصوتك.</h1>
-    <p class="lead">الحقول المعلّمة بـ <span style="color:var(--accent)">*</span> مطلوبة، ومن غيرها الكلمة متتقبلش. الأصل مش تخمين: لو مش عارفه، اختار «غير معروف».</p>
+    <p class="lead">الحقول المعلَّمة بـ <span style="color:var(--accent)">*</span> مطلوبة، ولا تُقبل الكلمة بدونها. الأصل ليس تخمينًا: إن لم تعرفه، اختر «غير معروف».</p>
   </section>
 
   <form id="addForm" class="form-grid" novalidate>
@@ -39,7 +39,7 @@
     <div>
       <label class="lbl" for="fPron">النطق بالتشكيل</label>
       <input class="inp" id="fPron" name="pronunciation" placeholder="مثال: شَلُّوط" autocomplete="off">
-      <p class="hint">الضبط بيفرق: «قِلّة» مش «قِلَّة».</p>
+      <p class="hint">الضبط يفرق: «قِلّة» ليست «قِلَّة».</p>
     </div>
 
     <div>
@@ -49,13 +49,13 @@
 
     <div>
       <label class="lbl" for="fExample">جملة مثال <span class="req">*</span></label>
-      <textarea class="inp" id="fExample" name="example" placeholder="اكتبها زي ما بتتقال في الكلام" required></textarea>
+      <textarea class="inp" id="fExample" name="example" placeholder="اكتبها كما تُقال في الكلام" required></textarea>
     </div>
 
     <div>
       <label class="lbl" for="fPlace">المكان <span class="req">*</span></label>
       <select class="inp" id="fPlace" name="place" required>
-        <option value="">اختار المكان</option>
+        <option value="">اختر المكان</option>
         <option>كل مصر</option>
         <option>القاهرة</option><option>الجيزة</option><option>الإسكندرية</option>
         <option>الدقهلية</option><option>الشرقية</option><option>القليوبية</option>
@@ -73,7 +73,7 @@
     <div>
       <label class="lbl" for="fOrigin">الأصل <span class="req">*</span></label>
       <select class="inp" id="fOrigin" name="origin" required>
-        <option value="">اختار الأصل</option>
+        <option value="">اختر الأصل</option>
         <option>قبطي</option>
         <option>مصري قديم</option>
         <option>عربي</option>
@@ -86,7 +86,7 @@
     <div>
       <label class="lbl" for="fConf">درجة الثقة في الأصل <span class="req">*</span></label>
       <select class="inp" id="fConf" name="confidence" required>
-        <option value="">اختار الدرجة</option>
+        <option value="">اختر الدرجة</option>
         <option>مؤكد</option>
         <option>مرجّح</option>
         <option>محل خلاف</option>
@@ -97,7 +97,7 @@
 
     <div>
       <label class="lbl" for="fSourceBook">المصدر: اسم الكتاب <span class="req">*</span></label>
-      <input class="inp" id="fSourceBook" name="sourceBook" placeholder="مثال: الموسوعة القبطية" required>
+      <input class="inp" id="fSourceBook" name="sourceBook" placeholder="مثال: معجم تيمور الكبير" required>
     </div>
 
     <div>
@@ -111,18 +111,18 @@
       <div class="recorder">
         <span class="rec-dot" id="recDot"></span>
         <div style="flex:1">
-          <b id="recState" style="display:block;font-size:14px">مفيش تسجيل</b>
+          <b id="recState" style="display:block;font-size:14px">لا يوجد تسجيل</b>
           <span class="hint">حتى ٣٠ ثانية، قول الكلمة وجملة فيها.</span>
         </div>
-        <span class="timer" id="timer">٠:٠٠</span>
+        <span class="timer" id="timer" dir="ltr">0:00</span>
         <button type="button" class="btn btn-primary btn-sm" id="recBtn">ابدأ التسجيل</button>
       </div>
-      <audio id="preview" controls style="display:none;width:100%;margin-top:10px"></audio>
+      <div id="previewBox" style="margin-top:10px"></div>
     </div>
 
     <div>
       <label class="lbl" for="fSpeaker">اسم المتحدث</label>
-      <input class="inp" id="fSpeaker" name="speaker" placeholder="مثال: عم سيد" autocomplete="off">
+      <input class="inp" id="fSpeaker" name="speaker" placeholder="مثال: سيد عبد الله" autocomplete="off">
     </div>
 
     <div>
@@ -131,20 +131,21 @@
     </div>
 
     <div class="note">
-      كل كلمة بتتحفظ هنا بتظهر بعلامة «بانتظار المراجعة» لحد ما مراجع بشري يشوف الأصل والمصدر. الكلمة اللي من غير مصدر مش هتتنشر.
+      كل كلمة تُحفظ هنا تظهر بعلامة «بانتظار المراجعة» حتى يراجع إنسان الأصل والمصدر. والكلمة بلا مصدر لا تُنشر.
     </div>
 
     <button class="btn btn-primary" type="submit" style="width:100%;padding:14px">احفظ الكلمة</button>
   </form>
 
   <section class="section">
-    <div class="section-head"><h2 style="font-size:20px">اللي ضفته</h2><a class="more" href="lexicon.html">شوفها في المعجم ←</a></div>
+    <div class="section-head"><h2 style="font-size:20px">ما أضفته</h2><a class="more" href="lexicon.html">شاهدها في المعجم ←</a></div>
     <div class="word-list" id="drafts"></div>
   </section>
+  <p style="text-align:center;margin:18px 0"><a class="btn btn-ghost btn-sm" href="review.html">لوحة المراجعة (نموذج)</a></p>
 </main>
 
 <footer class="footer wrap">
-  <p>الكلمات اللي بتضيفها بتتحفظ على جهازك في النسخة دي، وبتظهر في المعجم على طول.</p>
+  <p>الكلمات التي تضيفها تُحفظ على جهازك في هذه النسخة، وتظهر في المعجم فورًا.</p>
   <div class="fl">
     <a href="about.html">عن المشروع</a>
     <a href="about.html#sources">المصادر</a>
@@ -154,7 +155,7 @@
 <nav class="tabbar" aria-label="التنقل">
   <a href="index.html"><span data-icon="home"></span> الرئيسية</a>
   <a href="lexicon.html"><span data-icon="book"></span> المعجم</a>
-  <a href="months.html"><span data-icon="calendar"></span> الشهور</a>
+  <a href="map.html"><span data-icon="pin"></span> الخريطة</a>
   <a href="add.html" aria-current="page"><span data-icon="plus"></span> أضف كلمة</a>
   <a href="about.html"><span data-icon="info"></span> عن المشروع</a>
 </nav>

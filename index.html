@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>كلامنا — أرشيف الكلام المصري</title>
-<meta name="description" content="كلامنا: معجم مصري حيّ. كل كلمة بمعناها، وبمكانها، وبصوت اللي بيقولها، وبمصدر أصلها.">
+<meta name="description" content="كلامنا: معجم مصري حيّ. كل كلمة بمعناها، وبمكانها، وبصوت من يقولها، وبمصدر أصلها.">
 <meta name="theme-color" content="#FBF6EA">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -27,11 +27,11 @@
   <section class="hero">
     <span class="eyebrow">أرشيف حيّ للكلام المصري</span>
     <h1>كل كلمة مصرية، لها صوت ومكان.</h1>
-    <p class="lead">كلامنا بيتغيّر بسرعة، وكلمات كتير بتختفي. هنا بنحفظ الكلمة بمعناها، وبمكانها، وبصوت اللي بيقولها.</p>
+    <p class="lead">الكلام يتغيّر سريعًا، وكلمات كثيرة تختفي. هنا نحفظ الكلمة بمعناها، وبمكانها، وبصوت من يقولها.</p>
 
     <form class="searchbar" id="searchbar" role="search">
       <span data-icon="search"></span>
-      <input id="q" type="search" name="q" placeholder="دوّر على كلمة أو معنى" aria-label="ابحث في المعجم" autocomplete="off">
+      <input id="q" type="search" name="q" placeholder="ابحث عن كلمة أو معنى" aria-label="ابحث في المعجم" autocomplete="off">
     </form>
 
     <div class="cta-row">
@@ -43,6 +43,25 @@
 
   <section class="section">
     <div id="wotd"></div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2>الكلمة على الخريطة</h2>
+      <a class="more" href="map.html">افتح الخريطة ←</a>
+    </div>
+    <div class="map-card">
+      <div id="mapbox"></div>
+    </div>
+    <p class="hint" id="mapnote" style="margin-top:8px"></p>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2>آخر الأصوات</h2>
+      <a class="more" href="add.html">سجّل صوتك ←</a>
+    </div>
+    <div class="sounds" id="sounds"></div>
   </section>
 
   <section class="section">
@@ -61,8 +80,8 @@
   <section class="section">
     <a class="card card-pad" href="months.html" style="display:block">
       <span class="eyebrow">قسم منفصل</span>
-      <h2 style="font-size:22px">الشهور القبطية</h2>
-      <p class="lead" style="margin-top:4px">اثنا عشر شهرًا بنستخدم أسماءها لحد اليوم، وأصل كل اسم.</p>
+      <h2 style="font-size:22px">شهور السنة المصرية</h2>
+      <p class="lead" style="margin-top:4px">اثنا عشر شهرًا نستخدم أسماءها حتى اليوم، وأصل كل اسم مصري قديم.</p>
       <span class="more" style="display:inline-block;margin-top:8px;color:var(--accent);font-weight:600">افتح القسم ←</span>
     </a>
   </section>
@@ -70,16 +89,16 @@
   <section class="section">
     <div class="section-head">
       <h2>أشهر الكلمات وأصلها</h2>
-      <a class="more" href="origins.html">القايمة كلها ←</a>
+      <a class="more" href="origins.html">القائمة كلها ←</a>
     </div>
-    <p class="lead" style="margin:-4px 0 12px">قسم جانبي: كلمات بنقولها كل يوم، وأصل كل واحدة، ومصدره.</p>
+    <p class="lead" style="margin:-4px 0 12px">قسم جانبي: كلمات نقولها كل يوم، وأصل كل واحدة، ومصدره.</p>
     <div class="orig-list" id="everyday"></div>
   </section>
 
   <section class="section">
     <div class="card card-pad" style="text-align:center">
-      <h2 style="font-size:22px">عندك كلمة من بلدك؟</h2>
-      <p class="lead" style="margin-top:6px">سجّلها بصوتك، وحدّد مكانها، ولو تعرف أصلها اكتب مصدره.</p>
+      <h2 style="font-size:22px">هل لديك كلمة من بلدك؟</h2>
+      <p class="lead" style="margin-top:6px">سجّلها بصوتك، وحدّد مكانها، وإن كنت تعرف أصلها فاكتب مصدره.</p>
       <a class="btn btn-accent" href="add.html" style="margin-top:12px"><span data-icon="mic"></span> ابدأ التسجيل</a>
     </div>
   </section>
@@ -99,7 +118,7 @@
 <nav class="tabbar" aria-label="التنقل">
   <a href="index.html" aria-current="page"><span data-icon="home"></span> الرئيسية</a>
   <a href="lexicon.html"><span data-icon="book"></span> المعجم</a>
-  <a href="months.html"><span data-icon="calendar"></span> الشهور</a>
+  <a href="map.html"><span data-icon="pin"></span> الخريطة</a>
   <a href="add.html"><span data-icon="plus"></span> أضف كلمة</a>
   <a href="about.html"><span data-icon="info"></span> عن المشروع</a>
 </nav>

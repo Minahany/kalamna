@@ -42,7 +42,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 534,
-   "note": "B&H: طربيزة / ترابيزة، وأصلها الإغريقي trapezi",
+   "note": "باداوي وهندس: طربيزة أو ترابيزة، وأصلها الإغريقي trapezi.",
    "disputed": false,
    "merged": false
   },
@@ -75,7 +75,7 @@
   {
    "id": "o-004-فانوس",
    "word": "فانوس",
-   "meaning": "فانوس (فوانيس رمضان)",
+   "meaning": "فانوس (مصباح زجاجي)",
    "origin": "يوناني",
    "originForm": "phanos",
    "confidence": "عالية",
@@ -120,7 +120,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 424,
-   "note": "B&H يكتب الوسم Gk (يوناني)، لا إيطالي",
+   "note": "باداوي وهندس يوسمانها يونانية، لا إيطالية.",
    "disputed": true,
    "merged": false
   },
@@ -133,7 +133,7 @@
    "confidence": "متوسطة",
    "sourceId": "badawi1986",
    "page": 749,
-   "note": "B&H: <perh Gr kastano> وفي نفس المدخل معنى تاني: stopper",
+   "note": "باداوي وهندس: أصل يوناني محتمل (kastano)، وفي المدخل نفسه معنى آخر هو السدادة.",
    "disputed": false,
    "merged": false
   },
@@ -146,7 +146,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 821,
-   "note": "B&H: <Gr mastikha> ومعناها عنده chewing gum",
+   "note": "باداوي وهندس: أصل يوناني (mastikha)، والمعنى عندهما: علكة.",
    "disputed": false,
    "merged": false
   },
@@ -172,7 +172,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 73,
-   "note": "B&H يوسمها <Copt> بدون صيغة أصل | بيشاي 1964 ص 40 كمان بيسندها: *ⲡⲓⲥⲁⲣⲱ = ⲡⲓⲥ «يطبخ» + ⲁⲣⲱ «فول»",
+   "note": "باداوي وهندس يوسمانها قبطية دون ذكر الصيغة، ويؤيدهما بيشاي ١٩٦٤ ص ٤٠: ⲡⲓⲥⲁⲣⲱ من ⲡⲓⲥ «يطبخ» وⲁⲣⲱ «فول».",
    "disputed": false,
    "merged": true
   },
@@ -185,7 +185,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 65,
-   "note": "بيشاي 1964 ص 40 كمان بيسندها: ⲃⲉⲣⲥⲓⲙ",
+   "note": "ويؤيدها بيشاي ١٩٦٤ ص ٤٠: ⲃⲉⲣⲥⲓⲙ.",
    "disputed": false,
    "merged": true
   },
@@ -198,7 +198,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 136,
-   "note": "بيشاي 1964 ص 46 كمان بيسندها: ⲉⲙⲥⲁϩ «التمساح»",
+   "note": "ويؤيدها بيشاي ١٩٦٤ ص ٤٦: ⲉⲙⲥⲁϩ بمعنى التمساح.",
    "disputed": false,
    "merged": true
   },
@@ -211,7 +211,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 487,
-   "note": "بيشاي 1964 ص 45 كمان بيسندها: ϣⲱⲛⲉ (تنطق shewne)",
+   "note": "ويؤيدها بيشاي ١٩٦٤ ص ٤٥: ϣⲱⲛⲉ، وتُنطق شِوْنِه.",
    "disputed": false,
    "merged": true
   },
@@ -237,7 +237,7 @@
    "confidence": "متوسطة",
    "sourceId": "badawi1986",
    "page": 835,
-   "note": "B&H: <perh Copt> — احتمال",
+   "note": "باداوي وهندس: احتمال قبطي.",
    "disputed": false,
    "merged": false
   },
@@ -276,7 +276,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 159,
-   "note": "B&H يكتبها gizme",
+   "note": "باداوي وهندس يكتبانها gizme.",
    "disputed": false,
    "merged": false
   },
@@ -393,7 +393,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 767,
-   "note": "الأصل teneke = صفيح، والكلمة اتخصصت على كنكة القهوة",
+   "note": "الأصل teneke بمعنى صفيح، ثم خُصَّت الكلمة بكنكة القهوة.",
    "disputed": false,
    "merged": false
   },
@@ -406,7 +406,7 @@
    "confidence": "متوسطة",
    "sourceId": "badawi1986",
    "page": 655,
-   "note": "B&H: «prob T fistan from It؛ قارن إنجليزي fustian» — أي تركي باحتمال، وأصله الأبعد إيطالي",
+   "note": "باداوي وهندس: أصل تركي محتمل (fistan) عن الإيطالية، مع مقارنة بالإنجليزية fustian.",
    "disputed": true,
    "merged": false
   },
@@ -419,7 +419,7 @@
    "confidence": "منخفضة",
    "sourceId": "badawi1986",
    "page": 75,
-   "note": "المدخل موجود في B&H (busiagi = postman) لكن مافيش وسم لغة مقروء في الـOCR؛ الأصل التركي مش من B&H",
+   "note": "المدخل موجود عند باداوي وهندس (busiagi بمعنى ساعي البريد)، لكن وسم اللغة غير مقروء في النص الممسوح ضوئيًا، والأصل التركي ليس منهما.",
    "disputed": false,
    "merged": false
   },
@@ -445,7 +445,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 672,
-   "note": "B&H: <T fenar from Gr> — تركي دخل من اليوناني",
+   "note": "باداوي وهندس: أصل تركي (fenar) دخل من اليونانية.",
    "disputed": false,
    "merged": false
   },
@@ -497,7 +497,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 59,
-   "note": "B&H يكتب الكلمة biringaa/bidingaan",
+   "note": "باداوي وهندس يكتبان الكلمة biringaa أو bidingaan.",
    "disputed": false,
    "merged": false
   },
@@ -627,7 +627,7 @@
    "confidence": "متوسطة",
    "sourceId": "badawi1986",
    "page": 100,
-   "note": "B&H: <perh It balcone>، وعند مدخل تاني <perh Fr balcon> — المصدر نفسه بيقدّم احتمالين",
+   "note": "باداوي وهندس: احتمال إيطالي (balcone)، وفي مدخل آخر احتمال فرنسي (balcon). المصدر نفسه يقدّم احتمالين.",
    "disputed": true,
    "merged": false
   },
@@ -718,7 +718,7 @@
    "confidence": "متوسطة",
    "sourceId": "badawi1986",
    "page": 53,
-   "note": "B&H: <perh It pigiama>",
+   "note": "باداوي وهندس: احتمال إيطالي (pigiama).",
    "disputed": false,
    "merged": false
   },
@@ -731,7 +731,7 @@
    "confidence": "متوسطة",
    "sourceId": "badawi1986",
    "page": 106,
-   "note": "B&H: <perh It benzina>",
+   "note": "باداوي وهندس: احتمال إيطالي (benzina).",
    "disputed": false,
    "merged": false
   },
@@ -913,7 +913,7 @@
    "confidence": "متوسطة",
    "sourceId": "badawi1986",
    "page": 135,
-   "note": "B&H: <perh Fr> — مصدر اللغة مش قاطع عنده",
+   "note": "باداوي وهندس: احتمال فرنسي، دون قطع.",
    "disputed": true,
    "merged": false
   },
@@ -1225,7 +1225,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 733,
-   "note": "B&H: <Fr cabinet> بمعنى lavatory",
+   "note": "باداوي وهندس: أصل فرنسي (cabinet) بمعنى دورة المياه.",
    "disputed": false,
    "merged": false
   },
@@ -1386,19 +1386,6 @@
    "merged": false
   },
   {
-   "id": "o-105-خاخام",
-   "word": "خاخام",
-   "meaning": "حاخام (رئيس الحاخامات)",
-   "origin": "عبري",
-   "originForm": "ḥaxam",
-   "confidence": "عالية",
-   "sourceId": "badawi1986",
-   "page": 193,
-   "note": "",
-   "disputed": false,
-   "merged": false
-  },
-  {
    "id": "o-106-يوبيل",
    "word": "يوبيل",
    "meaning": "يوبيل (اليوبيل الفضي)",
@@ -1420,7 +1407,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 721,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1433,7 +1420,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 419,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1446,7 +1433,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 801,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1459,7 +1446,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 678,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1472,7 +1459,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 104,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1485,7 +1472,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 80,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1498,7 +1485,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 271,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1511,7 +1498,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 158,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1524,7 +1511,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 578,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1537,7 +1524,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 334,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1550,7 +1537,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 431,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1563,7 +1550,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 730,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1576,7 +1563,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 840,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1589,7 +1576,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 61,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1602,7 +1589,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 179,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1615,7 +1602,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 268,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1628,7 +1615,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 825,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1641,7 +1628,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 763,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1654,7 +1641,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 130,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1667,7 +1654,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 148,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1680,7 +1667,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 779,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1693,7 +1680,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 842,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1706,7 +1693,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 227,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1719,7 +1706,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 408,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1732,7 +1719,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 321,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1745,7 +1732,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 450,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1758,7 +1745,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 399,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1771,7 +1758,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 399,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1784,7 +1771,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 242,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1797,7 +1784,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 134,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1810,7 +1797,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 623,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1823,7 +1810,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 134,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1836,7 +1823,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 716,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1849,7 +1836,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 734,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1862,7 +1849,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 794,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1875,7 +1862,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 933,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1888,7 +1875,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 285,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1901,7 +1888,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 19,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1914,7 +1901,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 213,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1927,7 +1914,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 773,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -1940,7 +1927,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 955,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -3123,7 +3110,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 475,
-   "note": "B&H يكتب الوسم fefo'f (نطق çekiç) — وده اللي كان ناقص في القايمة الأولى",
+   "note": "باداوي وهندس يذكران الوسم بنطق çekiç، وكان ناقصًا في القائمة الأولى.",
    "disputed": false,
    "merged": false
   },
@@ -3136,7 +3123,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 43,
-   "note": "B&H: <T oda>، والجمع ?uwa4 — وده اللي كان ناقص في القايمة الأولى",
+   "note": "باداوي وهندس: أصل تركي (oda)، وكان ناقصًا في القائمة الأولى.",
    "disputed": false,
    "merged": false
   },
@@ -3780,39 +3767,39 @@
   {
    "id": "o-289-آ",
    "word": "آ",
-   "meaning": "أيوه / نعم",
+   "meaning": "نعم",
    "origin": "قبطي",
    "originForm": "ⲁⲁ",
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 39,
-   "note": "القبطي ٢ (الألف) اتشال فطال الحرف",
+   "note": "حُذفت الألف القبطية (٢)، فطال الحرف.",
    "disputed": false,
    "merged": false
   },
   {
    "id": "o-290-آل",
    "word": "آل",
-   "meaning": "لعبة حصى (عن صبحي)",
+   "meaning": "لعبة حصى",
    "origin": "قبطي",
    "originForm": "ⲁⲗ",
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 40,
-   "note": "",
+   "note": "المعنى منقول عن جرجي صبحي بك ١٩٥٠.",
    "disputed": false,
    "merged": false
   },
   {
    "id": "o-291-باج",
    "word": "باج",
-   "meaning": "الجزء اللي بيفضل من الأرض للبرسيم أو الفول",
+   "meaning": "الجزء الذي يبقى من الأرض للبرسيم أو الفول",
    "origin": "قبطي",
    "originForm": "ⲡⲱϣⲉ / ⲡⲱⲕⲉ / ⲡⲁⲕⲉ «شِقفة»",
    "confidence": "متوسطة",
    "sourceId": "badawi1986",
    "page": 40,
-   "note": "بيشاي قال possibly",
+   "note": "بيشاي يرجّح ذلك دون جزم.",
    "disputed": false,
    "merged": false
   },
@@ -3838,7 +3825,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 40,
-   "note": "دخل الأول صعيدي وبعدين القاهرة خدتها بقرير",
+   "note": "دخلت أولًا في الصعيد، ثم أخذت القاهرة صيغة «بقرير».",
    "disputed": false,
    "merged": false
   },
@@ -3910,13 +3897,13 @@
   {
    "id": "o-299-بشكة",
    "word": "بشكة",
-   "meaning": "جزء من المحراث / حده (عن فيتشيخل وصبحي)",
+   "meaning": "جزء من المحراث / حده",
    "origin": "قبطي",
    "originForm": "ⲡⲓϣⲱ (بأداة التعريف) «مقبض المحراث»",
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 41,
-   "note": "",
+   "note": "المعنى منقول عن فيتشل ١٩٨٣ وجرجي صبحي بك ١٩٥٠.",
    "disputed": false,
    "merged": false
   },
@@ -3955,20 +3942,20 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 41,
-   "note": "بيشاي أكّد إنها مش عربية",
+   "note": "أكّد بيشاي أنها ليست عربية.",
    "disputed": false,
    "merged": false
   },
   {
    "id": "o-303-بوش",
    "word": "بوش",
-   "meaning": "عصيدة (عن فيتشيخل)",
+   "meaning": "عصيدة",
    "origin": "قبطي",
    "originForm": "ⲡⲟⲟⲩϣ (S) / ⲡⲱⲟⲩϣ (B) «عصيدة»",
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 41,
-   "note": "",
+   "note": "المعنى منقول عن فيتشل ١٩٨٣.",
    "disputed": false,
    "merged": false
   },
@@ -4001,13 +3988,13 @@
   {
    "id": "o-306-فلت",
    "word": "فلت",
-   "meaning": "المقعدة/الفخذ (عن صبحي)",
+   "meaning": "المقعدة/الفخذ",
    "origin": "قبطي",
    "originForm": "ⲫⲗⲁⲧ «فخذ، ورك»",
    "confidence": "متوسطة",
    "sourceId": "badawi1986",
    "page": 41,
-   "note": "بيشاي قال إن أصلها القبطي غير مؤكد",
+   "note": "بيشاي قال إن أصلها القبطي غير مؤكد المعنى منقول عن جرجي صبحي بك ١٩٥٠.",
    "disputed": false,
    "merged": false
   },
@@ -4020,7 +4007,7 @@
    "confidence": "متوسطة",
    "sourceId": "badawi1986",
    "page": 41,
-   "note": "ممكن تكون مقلوبة من rafraf العربي",
+   "note": "قد تكون مقلوبة عن rafraf العربية.",
    "disputed": false,
    "merged": false
   },
@@ -4072,7 +4059,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 41,
-   "note": "شال صيغة الصعيدي منها",
+   "note": "استُبعدت منه صيغة الصعيد.",
    "disputed": false,
    "merged": false
   },
@@ -4105,26 +4092,26 @@
   {
    "id": "o-314-همّس-/-همّس",
    "word": "همّس / همّس",
-   "meaning": "يقعد (عن فيتشيخل)",
+   "meaning": "يقعد",
    "origin": "قبطي",
    "originForm": "ϩⲙⲟⲟⲥ «يقعد، يسكن، يفضل»",
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 42,
-   "note": "",
+   "note": "المعنى منقول عن فيتشل ١٩٨٣.",
    "disputed": false,
    "merged": false
   },
   {
    "id": "o-315-هوجل",
    "word": "هوجل",
-   "meaning": "مرساة / أنجر (عن صبحي)",
+   "meaning": "مرساة / أنجر",
    "origin": "قبطي",
    "originForm": "ϩⲁⲧϣⲁⲗ",
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 42,
-   "note": "",
+   "note": "المعنى منقول عن جرجي صبحي بك ١٩٥٠.",
    "disputed": false,
    "merged": false
   },
@@ -4144,13 +4131,13 @@
   {
    "id": "o-317-هيبة",
    "word": "هيبة",
-   "meaning": "طير (أبو قردان/الطير النيلي) (عن صبحي)",
+   "meaning": "طير (أبو قردان/الطير النيلي)",
    "origin": "قبطي",
    "originForm": "ϩⲏⲃⲁ «طير أبو منجل»",
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 42,
-   "note": "",
+   "note": "المعنى منقول عن جرجي صبحي بك ١٩٥٠.",
    "disputed": false,
    "merged": false
   },
@@ -4163,7 +4150,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 42,
-   "note": "بيشاي: اتحولت لـ honye وبعدين hnayye على وزن تصغير عربي",
+   "note": "بيشاي: تحولت إلى honye ثم hnayye على وزن تصغير عربي.",
    "disputed": false,
    "merged": false
   },
@@ -4183,13 +4170,13 @@
   {
    "id": "o-320-حندوس",
    "word": "حندوس",
-   "meaning": "دحّوس / عظاية (عن صبحي)",
+   "meaning": "دحّوس / عظاية",
    "origin": "قبطي",
    "originForm": "ϩⲁⲛⲧⲟⲩⲥ",
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 42,
-   "note": "",
+   "note": "المعنى منقول عن جرجي صبحي بك ١٩٥٠.",
    "disputed": false,
    "merged": false
   },
@@ -4215,7 +4202,7 @@
    "confidence": "متوسطة",
    "sourceId": "badawi1986",
    "page": 42,
-   "note": "بيشاي وصف صيغة «إدّي» بالأمر إنها مشكلة لأنها مش على وزن عربي معروف",
+   "note": "وصف بيشاي صيغة «إدّي» في الأمر بأنها مشكلة، لأنها ليست على وزن عربي معروف.",
    "disputed": false,
    "merged": false
   },
@@ -4241,7 +4228,7 @@
    "confidence": "منخفضة",
    "sourceId": "badawi1986",
    "page": 43,
-   "note": "بيشاي نفسه مش حاسم: ممكن قبطي وممكن فارسي، وقال إنه ميّال للقبطي",
+   "note": "بيشاي نفسه غير حاسم: قد تكون قبطية وقد تكون فارسية، ومال إلى القبطية.",
    "disputed": false,
    "merged": false
   },
@@ -4287,7 +4274,7 @@
   {
    "id": "o-328-كاس",
    "word": "كاس",
-   "meaning": "نحس / وجع (بتقوله الستات في المأتم)",
+   "meaning": "نحس أو وجع، تقولها النساء في المآتم.",
    "origin": "قبطي",
    "originForm": "ⲕⲏⲥ، صفة لـ«دفن أو جثة»",
    "confidence": "متوسطة",
@@ -4306,7 +4293,7 @@
    "confidence": "متوسطة",
    "sourceId": "badawi1986",
    "page": 43,
-   "note": "بيشاي: نقل القبطي ϩ كـ خ نادر جدًا وده بيلقي شك",
+   "note": "بيشاي: نقل القبطي ϩ إلى خ نادر جدًا، وهذا موضع شك.",
    "disputed": false,
    "merged": false
   },
@@ -4358,7 +4345,7 @@
    "confidence": "منخفضة",
    "sourceId": "badawi1986",
    "page": 43,
-   "note": "بيشاي: الصيغة القبطية مش مدوّنة كلمة واحدة، والتطور ممكن",
+   "note": "بيشاي: الصيغة القبطية غير مدوّنة كلمة واحدة، والتطور محتمل.",
    "disputed": false,
    "merged": false
   },
@@ -4397,33 +4384,33 @@
    "confidence": "منخفضة",
    "sourceId": "badawi1986",
    "page": 43,
-   "note": "بيشاي قال perhaps",
+   "note": "بيشاي يرجّح ذلك دون جزم.",
    "disputed": false,
    "merged": false
   },
   {
    "id": "o-337-مناو",
    "word": "مناو",
-   "meaning": "هُناك (عن صبحي)",
+   "meaning": "هُناك",
    "origin": "قبطي",
    "originForm": "ⲙⲁⲩ «هناك»",
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 44,
-   "note": "",
+   "note": "المعنى منقول عن جرجي صبحي بك ١٩٥٠.",
    "disputed": false,
    "merged": false
   },
   {
    "id": "o-338-مناي",
    "word": "مناي",
-   "meaning": "هُنا (عن صبحي)",
+   "meaning": "هُنا",
    "origin": "قبطي",
    "originForm": "ⲙⲁⲓ «هنا»",
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 44,
-   "note": "",
+   "note": "المعنى منقول عن جرجي صبحي بك ١٩٥٠.",
    "disputed": false,
    "merged": false
   },
@@ -4443,13 +4430,13 @@
   {
    "id": "o-340-ناف",
    "word": "ناف",
-   "meaning": "نِير المحراث (عن صبحي)",
+   "meaning": "نِير المحراث",
    "origin": "قبطي",
    "originForm": "ⲛⲁϩⲃ «نير»",
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 44,
-   "note": "",
+   "note": "المعنى منقول عن جرجي صبحي بك ١٩٥٠.",
    "disputed": false,
    "merged": false
   },
@@ -4482,13 +4469,13 @@
   {
    "id": "o-343-نش",
    "word": "نش",
-   "meaning": "كبير (عن صبحي)",
+   "meaning": "كبير",
    "origin": "قبطي",
    "originForm": "ⲛⲟϭ «عظيم/كبير»",
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 44,
-   "note": "",
+   "note": "المعنى منقول عن جرجي صبحي بك ١٩٥٠.",
    "disputed": false,
    "merged": false
   },
@@ -4501,7 +4488,7 @@
    "confidence": "متوسطة",
    "sourceId": "badawi1986",
    "page": 44,
-   "note": "معنى القبطي مش معروف بالظبط",
+   "note": "معنى الأصل القبطي غير محدد بدقة.",
    "disputed": false,
    "merged": false
   },
@@ -4521,13 +4508,13 @@
   {
    "id": "o-346-رمريم",
    "word": "رمريم",
-   "meaning": "سمك صغير (عن صبحي)",
+   "meaning": "سمك صغير",
    "origin": "قبطي",
    "originForm": "يمكن ⲣⲁⲙⲉ «سمك بلطي» (كرام)",
    "confidence": "منخفضة",
    "sourceId": "badawi1986",
    "page": 44,
-   "note": "بيشاي قال possibly",
+   "note": "بيشاي قال possibly المعنى منقول عن جرجي صبحي بك ١٩٥٠.",
    "disputed": false,
    "merged": false
   },
@@ -4618,7 +4605,7 @@
    "confidence": "متوسطة",
    "sourceId": "badawi1986",
    "page": 44,
-   "note": "مدخل إحالة عند بيشاي، مش شرح مستقل",
+   "note": "مدخل إحالة عند بيشاي، لا شرحًا مستقلًا.",
    "disputed": false,
    "merged": false
   },
@@ -4631,7 +4618,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 45,
-   "note": "أصل الكلمة القبطية نفسها لسه مش معروف",
+   "note": "أصل الكلمة القبطية نفسها غير معروف بعد.",
    "disputed": false,
    "merged": false
   },
@@ -4677,13 +4664,13 @@
   {
    "id": "o-358-شلجل",
    "word": "شلجل",
-   "meaning": "جرس (عن فيتشيخل)",
+   "meaning": "جرس",
    "origin": "قبطي",
    "originForm": "ϣⲗⲟⲕⲗⲉ «جرس»",
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 45,
-   "note": "",
+   "note": "المعنى منقول عن فيتشل ١٩٨٣.",
    "disputed": false,
    "merged": false
   },
@@ -4716,13 +4703,13 @@
   {
    "id": "o-361-شنتيان",
    "word": "شنتيان",
-   "meaning": "لباس داخلي واسع (عن صبحي)",
+   "meaning": "لباس داخلي واسع",
    "origin": "قبطي",
    "originForm": "ϣⲉⲛⲧⲱ «لباس كتان»",
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 45,
-   "note": "",
+   "note": "المعنى منقول عن جرجي صبحي بك ١٩٥٠.",
    "disputed": false,
    "merged": false
   },
@@ -4826,7 +4813,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 46,
-   "note": "مش شهر توت",
+   "note": "ليس شهر توت.",
    "disputed": false,
    "merged": false
   },
@@ -4859,13 +4846,13 @@
   {
    "id": "o-372-طحمة",
    "word": "طحمة",
-   "meaning": "عزومة / دعوة (عن صبحي)",
+   "meaning": "عزومة / دعوة",
    "origin": "قبطي",
    "originForm": "ⲧⲱϩⲙ «يدعو»",
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 46,
-   "note": "",
+   "note": "المعنى منقول عن جرجي صبحي بك ١٩٥٠.",
    "disputed": false,
    "merged": false
   },
@@ -4878,7 +4865,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 46,
-   "note": "منها كلمة adobe الإنجليزية عن at-ṭūba. مش شهر طوبة",
+   "note": "منها كلمة adobe الإنجليزية عن at-ṭūba، وليست شهر طوبة.",
    "disputed": false,
    "merged": false
   },
@@ -4937,13 +4924,13 @@
   {
    "id": "o-378-ورشور",
    "word": "ورشور",
-   "meaning": "منشار خشب (عن صبحي)",
+   "meaning": "منشار خشب",
    "origin": "قبطي",
    "originForm": "ⲃⲁϣⲟⲩⲣ «منشار»",
    "confidence": "متوسطة",
    "sourceId": "badawi1986",
    "page": 46,
-   "note": "بيشاي: ممكن القبطي نفسه مقترض من سامي",
+   "note": "بيشاي: ممكن القبطي نفسه مقترض من سامي المعنى منقول عن جرجي صبحي بك ١٩٥٠.",
    "disputed": false,
    "merged": false
   },
@@ -5008,7 +4995,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 669,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5021,7 +5008,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 765,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5034,7 +5021,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 347,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5047,7 +5034,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 745,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5060,7 +5047,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 765,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5073,7 +5060,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 909,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5086,7 +5073,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 744,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5099,7 +5086,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 136,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5112,7 +5099,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 355,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5125,7 +5112,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 422,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5138,7 +5125,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 767,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5151,7 +5138,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 565,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5164,7 +5151,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 824,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5177,7 +5164,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 346,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5190,7 +5177,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 498,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5203,7 +5190,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 787,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5216,7 +5203,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 303,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5229,7 +5216,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 403,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5242,7 +5229,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 498,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5255,7 +5242,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 315,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5268,7 +5255,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 93,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5281,7 +5268,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 433,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5294,7 +5281,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 62,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5307,7 +5294,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 717,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5320,7 +5307,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 850,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5333,7 +5320,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 474,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5346,7 +5333,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 819,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5359,7 +5346,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 269,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5372,7 +5359,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 42,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5385,7 +5372,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 843,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5398,7 +5385,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 414,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5411,7 +5398,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 299,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5424,7 +5411,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 91,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5437,7 +5424,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 653,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5450,7 +5437,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 450,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5463,7 +5450,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 158,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5476,7 +5463,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 888,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5489,7 +5476,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 600,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5502,7 +5489,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 425,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5515,7 +5502,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 530,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5528,7 +5515,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 532,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5541,7 +5528,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 649,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5554,7 +5541,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 110,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5567,7 +5554,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 489,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5580,7 +5567,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 955,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5593,7 +5580,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 495,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5606,7 +5593,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 734,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5619,7 +5606,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 312,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5632,7 +5619,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 326,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5645,7 +5632,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 668,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5658,7 +5645,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 181,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5671,7 +5658,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 946,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5684,7 +5671,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 276,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5697,7 +5684,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 713,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5710,7 +5697,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 839,
-   "note": "B&H ما بيسِمش الكلمة كاقتراض — ده معناه إنها عربية عنده",
+   "note": "باداوي وهندس لا يضعان الكلمة في باب الاقتراض، أي أنها عربية عندهما.",
    "disputed": false,
    "merged": false
   },
@@ -5723,7 +5710,7 @@
    "confidence": "عالية",
    "sourceId": "badawi1986",
    "page": 495,
-   "note": "B&H يذكر <cf It sapone> للمقارنة فقط، مش كأصل",
+   "note": "باداوي وهندس يذكران أصلًا إيطاليًا (sapone) للمقارنة، لا كأصل للكلمة.",
    "disputed": false,
    "merged": false
   },

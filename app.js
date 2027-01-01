@@ -34,6 +34,7 @@
     plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>',
     home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5L12 4l8 6.5V20a1 1 0 01-1 1h-4v-6H9v6H5a1 1 0 01-1-1z"/></svg>',
     book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.6C10.5 5.2 8.6 4.5 6 4.5H3v13h3c2.6 0 4.5.7 6 2 1.5-1.3 3.4-2 6-2h3v-13h-3c-2.6 0-4.5.7-6 2z"/><path d="M12 6.6v12.9"/></svg>',
+    pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c4-4.2 6.5-7.6 6.5-10.6a6.5 6.5 0 10-13 0C5.5 13.4 8 16.8 12 21z"/><circle cx="12" cy="10.3" r="2.5"/></svg>',
     calendar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>',
     info: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 8.2v.1"/></svg>',
     mic: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0013 0M12 18v3"/></svg>',
@@ -158,7 +159,7 @@
         <div class="wotd-top"><span>كلمة اليوم</span><span>من الطبقة الموثقة</span></div>
         <div class="wotd-body">
           <div class="wotd-word">${esc(day.word)}</div>
-          <div class="wotd-where">${day.place ? esc(day.place) : 'المكان لسه مش مسجّل'}</div>
+          <div class="wotd-where">${day.place ? esc(day.place) : 'المكان غير مسجَّل بعد'}</div>
           ${day.coptic ? `<div class="coptic-line"><span class="cp-tag">بالقبطية</span>${copticInline(day)}</div>` : ''}
           <p class="wotd-meaning">${esc(day.meaning)}</p>
           <div class="chips" style="margin-top:10px">${confChip(day.confidence)}<span class="chip">بيشاي ١٩٦٤، ${esc(day.locator)}</span></div>
@@ -192,13 +193,15 @@
       });
     }
     if ($('#everyday')) await renderHomeOrigins();
+    if ($('#mapbox')) await renderHomeMap();
+    if ($('#sounds')) await renderSounds();
   };
 
   /* ---------- المعجم ---------- */
   const renderLexicon = async () => {
     const params = new URLSearchParams(location.search);
     let q = params.get('q') || '';
-    let tab = params.get('layer') || (params.get('all') === '1' ? 'all' : 'bishai');
+    let tab = params.get('layer') || 'all';
     let conf = 'الكل';
     $('#q').value = q;
 
@@ -228,7 +231,7 @@
         : `${arNum(list.length)} مدخل`;
       $('#results').innerHTML = shown.length
         ? shown.map(wordRow).join('')
-        : `<div class="empty"><b>مفيش نتائج</b>جرّب كلمة تانية، أو دوّر في طبقة تانية.</div>`;
+        : `<div class="empty"><b>لا نتائج</b>جرّب كلمة أخرى، أو ابحث في طبقة أخرى.</div>`;
       $('#more').style.display = list.length > cap ? 'inline-flex' : 'none';
       $('#more').onclick = () => { /* expand */ };
       $('#addMissing').style.display = list.length ? 'none' : 'inline-flex';
@@ -246,13 +249,60 @@
   };
 
   /* ---------- صفحة الكلمة ---------- */
+  /* ---------- مشغّل صوت بسيط بألوان الموقع ---------- */
+  const bars = (n = 34) => Array.from({ length: n }, (_, i) => `<i style="height:${5 + ((i * 29) % 15)}px"></i>`).join('');
+  const playerMarkup = (w) => `
+    <div class="player" data-src="${esc(w.audio.file)}">
+      <button class="pl-btn" aria-label="تشغيل التسجيل">${ICON.play}</button>
+      <div class="pl-info">
+        <div class="pl-top"><b>${esc(w.audio.speaker || 'تسجيل من أهل الكلمة')}</b><span class="pl-time" dir="ltr">0:00</span></div>
+        <div class="pl-wave">${bars()}</div>
+      </div>
+    </div>`;
+  const fmt = (t) => {
+    if (!isFinite(t) || t < 0) t = 0;
+    const m = Math.floor(t / 60), sec = Math.floor(t % 60);
+    return m + ':' + String(sec).padStart(2, '0');
+  };
+  const bindPlayers = (root) => {
+    $$('.player', root).forEach((box) => {
+      if (box.dataset.bound) return;
+      box.dataset.bound = '1';
+      const audio = new Audio(box.dataset.src);
+      box._audio = audio;
+      const btn = $('.pl-btn', box);
+      const time = $('.pl-time', box);
+      const list = $$('.pl-wave i', box);
+      const paint = () => {
+        const d = audio.duration || 0;
+        const p = d ? audio.currentTime / d : 0;
+        list.forEach((b, i) => b.classList.toggle('on', p > 0 && i / list.length < p));
+        time.textContent = fmt(audio.currentTime);
+      };
+      btn.addEventListener('click', () => {
+        if (audio.paused) {
+          $$('.player', root).forEach((other) => {
+            if (other === box || !other._audio) return;
+            other._audio.pause();
+            other.classList.remove('playing');
+            const ob = $('.pl-btn', other); if (ob) ob.innerHTML = ICON.play;
+          });
+          audio.play(); box.classList.add('playing'); btn.innerHTML = ICON.pause;
+        } else { audio.pause(); box.classList.remove('playing'); btn.innerHTML = ICON.play; }
+      });
+      audio.addEventListener('timeupdate', paint);
+      audio.addEventListener('loadedmetadata', paint);
+      audio.addEventListener('ended', () => { box.classList.remove('playing'); btn.innerHTML = ICON.play; audio.currentTime = 0; paint(); });
+    });
+  };
+
   const renderWord = async () => {
     const id = new URLSearchParams(location.search).get('w');
     const k = id ? { b: 'bishai', t: 'taymour', m: 'mark', n: 'nadian' }[id[0]] : null;
     if (k) { try { await store.load(k); } catch { /* ignore */ } }
     const w = store.find(id);
     if (!w) {
-      $('#word').innerHTML = `<div class="empty"><b>الكلمة مش موجودة</b>يمكن الرابط قديم أو الكلمة اتشالت.<br><br><a class="btn btn-ghost btn-sm" href="lexicon.html">ارجع للمعجم</a></div>`;
+      $('#word').innerHTML = `<div class="empty"><b>الكلمة غير موجودة</b>قد يكون الرابط قديمًا أو الكلمة حُذفت.<br><br><a class="btn btn-ghost btn-sm" href="lexicon.html">ارجع للمعجم</a></div>`;
       return;
     }
     document.title = `${w.word} — كلامنا`;
@@ -275,23 +325,18 @@
         </div>
       </div>
 
-      <div class="audio-panel">
-        <button class="play" id="playBtn" ${hasAudio ? '' : 'disabled'} aria-label="تشغيل التسجيل">${ICON.play}</button>
-        <div class="info">
-          <b>${hasAudio ? 'تسجيل من أهل الكلمة' : 'لسه مفيش تسجيل للكلمة دي'}</b>
-          <span>${hasAudio ? `${esc(w.audio.speaker || '')} · ${esc(w.audio.duration || '')}` : 'التسجيلات بتيجي من ناس بتتكلم الكلمة دي في مكانها'}</span>
-          <div class="wave">${Array.from({ length: 42 }, (_, i) => `<i style="height:${6 + ((i * 37) % 18)}px"></i>`).join('')}</div>
-        </div>
-      </div>
+      ${hasAudio
+        ? playerMarkup(w)
+        : `<div class="soft-box"><b>لا يوجد تسجيل لهذه الكلمة بعد</b><span>التسجيلات تأتي من أشخاص يقولون الكلمة في مكانها.</span></div>`}
       <div class="cta-row" style="margin-top:10px">
-        <a class="btn btn-primary btn-sm" href="add.html?w=${encodeURIComponent(w.id)}">${ICON.mic} سجّل صوتك للكلمة دي</a>
+        <a class="btn btn-primary btn-sm" href="add.html?w=${encodeURIComponent(w.id)}">${ICON.mic} سجّل صوتك لهذه الكلمة</a>
         <button class="btn btn-ghost btn-sm" id="shareBtn">${ICON.share} شارك الكلمة</button>
       </div>
 
       <div class="field"><h3>المكان</h3>
-        ${w.place
-          ? `<p>${esc(w.place)}</p>`
-          : `<div class="soft-box"><b>لسه مفيش مكان مسجّل للكلمة دي</b><span>المكان جزء من الكلمة. لو بتقولها في بلدك، سجّلها وحدّد محافظتك.</span><br><a class="btn btn-ghost btn-sm" style="margin-top:8px" href="add.html?w=${encodeURIComponent(w.id)}">${ICON.plus} حدّد المكان</a></div>`}
+        ${placeLabel(w.place)
+          ? `<p>${esc(placeLabel(w.place))}</p>`
+          : `<div class="soft-box"><b>لم يُسجَّل مكان لهذه الكلمة بعد</b><span>المكان جزء من الكلمة. إن كنت تقولها في بلدك، سجّلها وحدّد محافظتك.</span><br><a class="btn btn-ghost btn-sm" style="margin-top:8px" href="add.html?w=${encodeURIComponent(w.id)}">${ICON.plus} حدّد المكان</a></div>`}
       </div>
       ${w.coptic ? `<div class="field"><h3>بالقبطية</h3>
         <div class="coptic-forms">${copticForms(w).map((f) => `
@@ -303,52 +348,47 @@
       <div class="field"><h3>كما تُقال</h3>
         ${w.example
           ? `<p class="quote">«${esc(w.example)}»</p>`
-          : `<div class="soft-box"><b>لسه مفيش جملة مسجّلة للكلمة دي</b><span>الجملة بتيجي من حد بيقولها في مكانه، مش من كتاب.</span><br><a class="btn btn-ghost btn-sm" style="margin-top:8px" href="add.html?w=${encodeURIComponent(w.id)}">${ICON.plus} أضف جملة</a></div>`}
+          : `<div class="soft-box"><b>لم تُسجَّل جملة لهذه الكلمة بعد</b><span>الجملة تأتي من إنسان يقولها في مكانها، لا من كتاب.</span><br><a class="btn btn-ghost btn-sm" style="margin-top:8px" href="add.html?w=${encodeURIComponent(w.id)}">${ICON.plus} أضف جملة</a></div>`}
       </div>
       <div class="field">
-        <h3>سمعتها قبل كده؟</h3>
-        <p style="font-size:14px;color:var(--muted)">تصويتك مش مصدر، لكنه بيورّينا الكلمة حيّة ولا لأ.</p>
+        <h3>هل سمعتها من قبل؟</h3>
+        <p style="font-size:14px;color:var(--muted)">تصويتك ليس مصدرًا، لكنه يبيّن إن كانت الكلمة حيّة.</p>
         <div class="vote" style="margin-top:10px">
           <button id="vHeard" aria-pressed="${myVote === 'heard'}">${ICON.check} سمعتها <span class="n">${arNum(heard)}</span></button>
-          <button id="vNot" aria-pressed="${myVote === 'notHeard'}">لأ، أول مرة <span class="n">${arNum(notHeard)}</span></button>
+          <button id="vNot" aria-pressed="${myVote === 'notHeard'}">لا، أول مرة <span class="n">${arNum(notHeard)}</span></button>
         </div>
       </div>
 
       <div class="field">
         <h3>معلومة جانبية: الأصل</h3>
         <p>${w.layerKey === 'taymour'
-            ? 'غير معروف — تيمور بيشرح المعنى، مش الأصل.'
+            ? 'غير معروف، تيمور يشرح المعنى لا الأصل.'
             : `${esc(w.origin)} · <span style="color:var(--muted)">درجة الثقة: ${esc(w.confidence)}</span>`}</p>
         ${w.note ? `<div class="note-box" style="margin-top:8px">${esc(w.note)}</div>` : ''}
-        <div class="src-box" style="margin-top:8px">
-          المصدر: <b>${esc(src.author || w.originDetail || '')}</b>${src.title ? `، ${esc(src.title)}` : ''}${w.locator ? ` — ${esc(w.locator)}` : ''}
-          ${src.url ? `<br><a href="${esc(src.url)}" target="_blank" rel="noopener">افتح المصدر</a>` : ''}
-        </div>
+        ${(src.author || w.originDetail)
+          ? `<div class="src-box" style="margin-top:8px">
+              المصدر: <b>${esc(src.author || w.originDetail)}</b>${src.title ? `، ${esc(src.title)}` : ''}${w.locator ? ` — ${esc(w.locator)}` : ''}
+              ${src.url ? `<br><a href="${esc(src.url)}" target="_blank" rel="noopener">افتح المصدر</a>` : ''}
+            </div>`
+          : `<div class="soft-box" style="margin-top:8px"><b>هذا المدخل من مساهم، لا من مصدر مكتوب</b><span>الأصل ليس تخمينًا: إن كان معك كتاب أو بحث، اكتب اسمه ورقم الصفحة.</span></div>`}
         ${(w.disagreements || []).map((d) => `<div class="warn-box" style="margin-top:8px"><b>محل خلاف:</b> ${esc(d.note)}</div>`).join('')}
       </div>
 
       ${same.length ? `<hr class="hr"><div class="section-head"><h2 style="font-size:20px">كلمات قريبة</h2></div><div class="word-list">${same.map(wordRow).join('')}</div>` : ''}
       <p style="font-size:12.5px;color:var(--muted);margin-top:22px">${w.addedAt ? `أُضيفت ${arDate(w.addedAt)} · ` : ''}المساهم: ${esc(w.contributor || 'فريق كلامنا')}</p>`;
 
-    if (hasAudio) {
-      const audio = new Audio(w.audio.file);
-      const btn = $('#playBtn');
-      btn.addEventListener('click', () => {
-        if (audio.paused) { audio.play(); btn.innerHTML = ICON.pause; } else { audio.pause(); btn.innerHTML = ICON.play; }
-      });
-      audio.addEventListener('ended', () => { btn.innerHTML = ICON.play; });
-    }
+    bindPlayers($('#word'));
     $('#shareBtn').addEventListener('click', async () => {
       const url = location.href;
       if (navigator.share) { try { await navigator.share({ title: w.word, url }); return; } catch {} }
       try { await navigator.clipboard.writeText(url); toast('اتنسخ لينك الكلمة'); }
-      catch { toast('اللينك: ' + url); }
+      catch { toast('الرابط: ' + url); }
     });
     const setVote = (v) => {
       const all = votes();
       if (all[w.id] === v) delete all[w.id]; else all[w.id] = v;
       localStorage.setItem(VOTE_KEY, JSON.stringify(all));
-      renderWord(); toast('اتسجل تصويتك');
+      renderWord(); toast('سُجِّل تصويتك');
     };
     $('#vHeard').addEventListener('click', () => setVote('heard'));
     $('#vNot').addEventListener('click', () => setVote('notHeard'));
@@ -361,12 +401,12 @@
     if (pre) { const w = store.find(pre); if (w) $('#fWord').value = w.word; }
 
     let recorder = null, chunks = [], audioData = null, seconds = 0, timer = null;
-    const paint = () => { $('#timer').textContent = `٠:${String(seconds).padStart(2, '0')}`; };
+    const paint = () => { $('#timer').textContent = fmt(seconds); };
     paint();
 
     $('#recBtn').addEventListener('click', async () => {
       if (recorder && recorder.state === 'recording') { recorder.stop(); return; }
-      if (!navigator.mediaDevices?.getUserMedia) { toast('المتصفح ده مش بيدعم التسجيل'); return; }
+      if (!navigator.mediaDevices?.getUserMedia) { toast('هذا المتصفح لا يدعم التسجيل'); return; }
       try {
         const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
         recorder = new MediaRecorder(stream);
@@ -376,27 +416,31 @@
           clearInterval(timer);
           const blob = new Blob(chunks, { type: chunks[0]?.type || 'audio/webm' });
           const fr = new FileReader();
-          fr.onload = () => { audioData = fr.result; $('#preview').src = audioData; $('#preview').style.display = 'block'; };
+          fr.onload = () => {
+            audioData = fr.result;
+            $('#previewBox').innerHTML = playerMarkup({ audio: { file: audioData, speaker: 'تسجيلك' } });
+            bindPlayers($('#previewBox'));
+          };
           fr.readAsDataURL(blob);
-          $('#recState').textContent = `اتسجل ${seconds} ثانية`;
-          $('#recBtn').textContent = 'سجّل تاني';
+          $('#recState').textContent = `سُجِّل ${seconds} ثانية`;
+          $('#recBtn').textContent = 'سجّل مرة أخرى';
           $('#recDot').classList.remove('live');
           stream.getTracks().forEach((t) => t.stop());
         };
         seconds = 0; paint();
         $('#recDot').classList.add('live');
-        $('#recState').textContent = 'بيتسجل…';
-        $('#recBtn').textContent = 'وقّف التسجيل';
+        $('#recState').textContent = 'جارٍ التسجيل…';
+        $('#recBtn').textContent = 'أوقف التسجيل';
         timer = setInterval(() => { seconds = Math.min(seconds + 1, 30); paint(); if (seconds >= 30) recorder.stop(); }, 1000);
         recorder.start();
-      } catch { toast('محتاج إذن الميكروفون من المتصفح'); }
+      } catch { toast('يجب السماح باستخدام الميكروفون'); }
     });
 
     $('#addForm').addEventListener('submit', (e) => {
       e.preventDefault();
       const data = Object.fromEntries(new FormData(e.target).entries());
       const required = ['word', 'meaning', 'example', 'origin', 'confidence', 'sourceBook', 'sourceLocator', 'place'];
-      if (required.some((k) => !String(data[k] || '').trim())) { toast('كمّل الحقول المطلوبة'); return; }
+      if (required.some((k) => !String(data[k] || '').trim())) { toast('أكمل الحقول المطلوبة'); return; }
       const draft = {
         id: 'd-' + Date.now().toString(36),
         word: data.word.trim(),
@@ -420,11 +464,11 @@
       };
       const d = store.drafts(); d.unshift(draft); store.setDrafts(d);
       e.target.reset(); audioData = null;
-      $('#preview').style.display = 'none';
-      $('#recState').textContent = 'مفيش تسجيل';
+      $('#previewBox').innerHTML = '';
+      $('#recState').textContent = 'لا يوجد تسجيل';
       $('#recBtn').textContent = 'ابدأ التسجيل';
       drawDrafts();
-      toast('اتحفظت، وهتظهر في المعجم بعلامة «بانتظار المراجعة»');
+      toast('حُفظت، وستظهر في المعجم بعلامة «بانتظار المراجعة»');
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
 
@@ -435,7 +479,7 @@
             <span style="min-width:0;flex:1"><span style="display:block;font-size:13px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(x.meaning)}</span>
             <span class="chip chip-mid" style="margin-top:4px">${esc(x.reviewStatus)}</span></span>
             <a class="btn btn-ghost btn-sm" href="word.html?w=${encodeURIComponent(x.id)}">اعرضها</a></div>`).join('')
-        : `<p class="note">لسه مضفتش كلمة. أي كلمة بتضيفها بتتحفظ على جهازك وبتظهر بعلامة «بانتظار المراجعة» لحد ما مراجع بشري يشوفها.</p>`;
+        : `<p class="note">لم تُضِف كلمة بعد. أي كلمة تضيفها تُحفظ على جهازك وتظهر بعلامة «بانتظار المراجعة» حتى يراجعها مراجع بشري.</p>`;
     };
     drawDrafts();
   };
@@ -456,7 +500,7 @@
   const renderMonths = () => {
     $('#months').innerHTML = store.months.map((m) => `
       <div class="month-card">
-        <div class="row1"><span class="nm">${esc(m.name)}</span><span class="cop" dir="ltr">${esc(m.coptic)}</span></div>
+        <div class="row1"><span class="nm">${esc(m.name)}</span></div>
         <div class="org">${esc(m.origin)}</div>
         <a href="${esc(m.url)}" target="_blank" rel="noopener">المصدر: ${esc(m.locator)}</a>
       </div>`).join('');
@@ -503,7 +547,7 @@
         : `أصل ${origin}: ${arNum(counts[origin])} كلمة.`;
       $('#ocards').innerHTML = out.length
         ? out.map(origCard).join('')
-        : `<div class="empty"><b>مفيش نتائج</b>جرّب أصل تاني أو كلمة تانية.</div>`;
+        : `<div class="empty"><b>لا نتائج</b>جرّب أصلًا آخر أو كلمة أخرى.</div>`;
     };
     $('#q').addEventListener('input', (e) => { q = e.target.value; draw(); });
     $('#searchbar').addEventListener('submit', (e) => { e.preventDefault(); q = $('#q').value; draw(); });
@@ -520,6 +564,136 @@
     $('#everyday').innerHTML = picks.map(origCard).join('');
   };
 
+  /* ---------- الخريطة ---------- */
+  const MAP = { svg: null, govs: [] };
+  const loadMap = async () => {
+    if (MAP.svg) return MAP;
+    const [m, g] = await Promise.all([
+      fetch('egy-map.json').then((r) => r.json()),
+      fetch('gov.json').then((r) => r.json()),
+    ]);
+    MAP.svg = m; MAP.govs = g.govs;
+    return MAP;
+  };
+  const placeLabel = (p) => (p && typeof p === 'object' ? (p.label || '') : (p || ''));
+  const govCounts = () => {
+    const c = {};
+    [...store.drafts(), ...store.entries(Object.keys(LAYERS))].forEach((w) => {
+      const p = placeLabel(w.place);
+      if (p) c[p] = (c[p] || 0) + 1;
+    });
+    return c;
+  };
+  const mapMarkup = (counts, selected) => `
+    <svg class="eg-map" viewBox="0 0 ${MAP.svg.w} ${MAP.svg.h}" role="img" aria-label="خريطة مصر">
+      <path d="${MAP.svg.path}" class="eg-land"></path>
+      ${MAP.govs.map((g) => {
+        const n = counts[g.name] || 0;
+        const r = n ? Math.min(4 + Math.sqrt(n) * 1.6, 11) : 3;
+        return `<g class="gov-dot${selected === g.name ? ' on' : ''}" data-gov="${esc(g.name)}" tabindex="0" role="button" aria-label="${esc(g.name)}: ${n} كلمة">
+          <circle cx="${g.x}" cy="${g.y}" r="${r + 5}" class="gov-hit"></circle>
+          <circle cx="${g.x}" cy="${g.y}" r="${r}" class="gov-c${n ? ' has' : ''}"></circle>
+        </g>`;
+      }).join('')}
+    </svg>`;
+
+  const bindMap = (root, onPick) => {
+    $$('.gov-dot', root).forEach((el) => {
+      el.addEventListener('click', () => onPick(el.dataset.gov));
+      el.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onPick(el.dataset.gov); } });
+    });
+  };
+
+  const renderHomeMap = async () => {
+    await loadMap();
+    const counts = govCounts();
+    const total = Object.values(counts).reduce((a, b) => a + b, 0);
+    $('#mapbox').innerHTML = mapMarkup(counts, null);
+    $('#mapnote').textContent = total
+      ? `${arNum(total)} كلمة مربوطة بمكانها حتى الآن.`
+      : 'لا توجد كلمة مربوطة بمكانها بعد. أول ما يسجّل أحد كلمة من بلده، ستظهر نقطة على محافظته.';
+    bindMap($('#mapbox'), (g) => { location.href = `map.html?g=${encodeURIComponent(g)}`; });
+  };
+
+  const renderSounds = async () => {
+    const withAudio = [...store.drafts()].filter((w) => w.audio && w.audio.file);
+    if (!$('#sounds')) return;
+    $('#sounds').innerHTML = withAudio.length
+      ? withAudio.slice(0, 6).map((w) => `
+        <a class="sound-item" href="word.html?w=${encodeURIComponent(w.id)}">
+          <span class="sound-play">${ICON.play}</span>
+          <span class="sound-txt"><b>${esc(w.word)}</b><span>${esc(placeLabel(w.place) || 'مكان غير محدد')} · ${esc(w.audio.duration || '')}</span></span>
+        </a>`).join('')
+      : `<div class="soft-box"><b>لم تُسجَّل أصوات بعد</b><span>أول تسجيل يظهر هنا. سجّل كلمة من بلدك وابدأ الشريط.</span><br><a class="btn btn-ghost btn-sm" style="margin-top:8px" href="add.html">${ICON.mic} سجّل كلمة</a></div>`;
+  };
+
+  const renderMapPage = async () => {
+    await loadMap();
+    const counts = govCounts();
+    let sel = new URLSearchParams(location.search).get('g') || '';
+    const all = [...store.drafts(), ...store.entries(Object.keys(LAYERS))];
+    const draw = () => {
+      $('#mapbox').innerHTML = mapMarkup(counts, sel);
+      bindMap($('#mapbox'), (g) => { sel = g; draw(); });
+      const list = all.filter((w) => placeLabel(w.place) === sel);
+      $('#govTitle').textContent = sel || 'اختر محافظة';
+      const withWords = MAP.govs.filter((g) => counts[g.name]).length;
+      $('#govCount').textContent = sel ? `${arNum(list.length)} كلمة` : `${arNum(withWords)} محافظة فيها كلمات`;
+      $('#govWords').innerHTML = !sel
+        ? `<div class="gov-chips">${[...MAP.govs]
+            .sort((a, b) => (counts[b.name] || 0) - (counts[a.name] || 0))
+            .map((g) => `<button class="gov-chip${counts[g.name] ? ' has' : ''}" data-gov="${esc(g.name)}">${esc(g.name)}${counts[g.name] ? `<span>${arNum(counts[g.name])}</span>` : ''}</button>`)
+            .join('')}</div>`
+        : (list.length
+          ? list.map(wordRow).join('')
+          : `<div class="empty"><b>لا توجد كلمات مسجَّلة من ${esc(sel)} بعد</b>إن كانت لديك كلمة من هناك، سجّلها بصوتك.</div>
+             <a class="btn btn-primary btn-sm" href="add.html">${ICON.mic} أضف كلمة من ${esc(sel)}</a>`);
+      $$('.gov-chip', $('#govWords')).forEach((b) => b.addEventListener('click', () => { sel = b.dataset.gov; draw(); }));
+    };
+    draw();
+  };
+
+  /* ---------- طابور المراجعة ---------- */
+  const renderReview = () => {
+    const role = localStorage.getItem('kalamna:role') || 'مراجع';
+    $('#roleNow').textContent = role;
+    $$('[data-role]').forEach((b) => b.addEventListener('click', () => {
+      localStorage.setItem('kalamna:role', b.dataset.role);
+      $('#roleNow').textContent = b.dataset.role;
+      draw();
+    }));
+    const draw = () => {
+      const d = store.drafts();
+      $('#queue').innerHTML = d.length
+        ? d.map((w) => `
+          <div class="card card-pad" style="margin-bottom:10px">
+            <div class="orig-top"><span class="orig-word">${esc(w.word)}</span>
+              <span class="chip ${w.reviewStatus === 'منشورة' ? 'chip-ok' : w.reviewStatus === 'مرفوضة' ? 'chip-bad' : 'chip-mid'}">${esc(w.reviewStatus)}</span></div>
+            <p class="orig-meaning">${esc(w.meaning)}</p>
+            <div class="orig-meta"><span>${esc(placeLabel(w.place) || 'مكان غير محدد')}</span><span>${esc(w.contributor || 'مساهم')}</span></div>
+            ${w.audio && w.audio.file ? playerMarkup(w) : '<div class="soft-box" style="margin-top:8px"><b>لا يوجد تسجيل صوتي</b><span>المدخل وصل من غير صوت.</span></div>'}
+            <div class="cta-row" style="margin-top:10px">
+              <button class="btn btn-primary btn-sm" data-ok="${esc(w.id)}">اقبل</button>
+              <button class="btn btn-ghost btn-sm" data-no="${esc(w.id)}">ارفض</button>
+              <a class="btn btn-ghost btn-sm" href="word.html?w=${encodeURIComponent(w.id)}">اعرض</a>
+            </div>
+          </div>`).join('')
+        : '<div class="empty"><b>الطابور فارغ</b>لا توجد مداخل تنتظر المراجعة.</div>';
+      bindPlayers($('#queue'));
+      $$('[data-ok]').forEach((b) => b.addEventListener('click', () => setStatus(b.dataset.ok, 'منشورة')));
+      $$('[data-no]').forEach((b) => b.addEventListener('click', () => {
+        const reason = prompt('سبب الرفض (يُرسل إلى المساهم):');
+        if (reason === null) return;
+        setStatus(b.dataset.no, 'مرفوضة', reason);
+      }));
+    };
+    const setStatus = (id, status, reason) => {
+      const d = store.drafts().map((x) => (x.id === id ? { ...x, reviewStatus: status, reviewNote: reason || '' } : x));
+      store.setDrafts(d); draw();
+    };
+    draw();
+  };
+
   /* ---------- الإقلاع ---------- */
   const boot = async () => {
     initTheme();
@@ -533,6 +707,8 @@
     if (page === 'about') renderAbout();
     if (page === 'months') renderMonths();
     if (page === 'origins') await renderOrigins();
+    if (page === 'map') await renderMapPage();
+    if (page === 'review') renderReview();
     if (new URLSearchParams(location.search).has('measure')) {
       setTimeout(() => { document.title = 'H' + document.documentElement.scrollHeight; }, 700);
     }
