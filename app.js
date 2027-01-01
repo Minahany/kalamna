@@ -267,7 +267,7 @@
         ? 'كل الكلمات مع بعض: كلمات موثقة الأصل، وكلمات بمعانيها من معجم تيمور.'
         : LAYERS[t].hint;
       capN = 50;
-      $('#results').innerHTML = '<div class="empty">جارٍ التحميل…</div>';
+      $('#results').innerHTML = '<div class="sk-row"></div><div class="sk-row"></div><div class="sk-row"></div><div class="sk-row"></div><div class="sk-row"></div>';
       if (window.KalamnaDB && !store.dbRows) {
         try {
           const rows = await window.KalamnaDB.approved(300);
@@ -1144,7 +1144,13 @@
     initTheme();
     $$('[data-icon]').forEach((el) => { el.innerHTML = ICON[el.dataset.icon] || ''; });
     const page = document.body.dataset.page;
-    try { await loadCommon(); } catch { toast('تعذّر تحميل البيانات'); return; }
+    try { await loadCommon(); } catch {
+      const host = document.querySelector('main');
+      if (host) host.innerHTML = '<div class="load-error"><b>تعذّر تحميل بيانات الموقع</b><span>قد يكون الاتصال ضعيفًا أو انقطع. أعد المحاولة.</span><br><br><button class="btn btn-primary btn-sm" id="retryBoot" type="button">حاول مرة أخرى</button></div>';
+      const r = document.getElementById('retryBoot');
+      if (r) r.addEventListener('click', () => location.reload());
+      return;
+    }
     if (page === 'home') await renderHome();
     mountHomeSearch();
     if (page === 'lexicon') await renderLexicon();
