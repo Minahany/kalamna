@@ -437,7 +437,7 @@
     wrap.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;padding:16px;z-index:9999';
     let extra = '';
     if (kind === 'place') extra = `<label class="lbl">المحافظة</label><select class="inp" id="qGov">${GOV_LIST.map((g) => `<option>${g}</option>`).join('')}</select>`;
-    else if (kind === 'sentence') extra = `<label class="lbl">الجملة كما تُقال</label><textarea class="inp" id="qSent" rows="3" placeholder="اكتبها زي ما بتتقال"></textarea>`;
+    else if (kind === 'sentence') extra = `<label class="lbl">الجملة كما تُقال</label><textarea class="inp" id="qSent" rows="3" placeholder="اكتبها كما تُقال"></textarea>`;
     else extra = `<label class="lbl">اسم المتحدث (اختياري)</label><input class="inp" id="qSpeaker" placeholder="مثال: سيد عبد الله"><div style="display:flex;gap:8px;align-items:center;margin-top:12px"><button type="button" class="btn btn-sm" id="qRec">${ICON.mic} ابدأ التسجيل</button><span class="hint" id="qState">لا يوجد تسجيل</span></div>`;
     wrap.innerHTML = `<div class="card" style="max-width:430px;width:100%;padding:18px">
       <div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><b style="font-size:19px">${titles[kind]}</b><button type="button" class="btn-sm" id="qClose" aria-label="إغلاق">✕</button></div>
@@ -494,7 +494,7 @@
         if (window.KalamnaDB) {
           await window.KalamnaDB.addWord({ word, meaning: base.meaning, example: base.example || null, governorate: kind === 'place' ? base.place.label : null, source: 'مساهمة من صفحة الكلمة' });
         }
-      } catch { /* القاعدة مش متاحة: المساهمة محفوظة على الجهاز */ }
+      } catch { /* القاعدة غير متاحة: المساهمة محفوظة على الجهاز */ }
       msg.textContent = 'تم الحفظ. شكرًا لمساهمتك.';
       setTimeout(closeQuick, 1200);
     });
@@ -666,7 +666,7 @@
         ? `${playerMarkup({ audio: { file: recSrc, speaker: isMachine ? 'تسجيل آلي' : (w.audio?.speaker || 'تسجيل من أهل الكلمة') } })}${isMachine ? '<p class="tts-note" style="margin-top:8px">تسجيل آلي، وليس صوتًا بشريًا.</p>' : ''}`
         : `<div class="soft-box"><b>لا يوجد تسجيل لهذه الكلمة بعد</b><span>التسجيلات تأتي من أشخاص يقولون الكلمة في مكانها.</span></div>${ttsBox(w)}`}
       <div class="cta-row" style="margin-top:10px">
-        <button type="button" class="btn btn-primary btn-sm" data-quick="record" data-id="${esc(w.id)}">${ICON.mic} ${recSrc ? 'سجّل نطقك انت كمان' : 'سجّل صوتك لهذه الكلمة'}</button>
+        <button type="button" class="btn btn-primary btn-sm" data-quick="record" data-id="${esc(w.id)}">${ICON.mic} ${recSrc ? 'سجّل نطقك أنت أيضًا' : 'سجّل صوتك لهذه الكلمة'}</button>
         <button class="btn btn-ghost btn-sm" id="shareBtn">${ICON.share} شارك الكلمة</button>
       </div>
 
@@ -955,7 +955,7 @@
     if ($('#origDist')) {
       $('#origDist').innerHTML = `
         <h2 class="dist-title">توزيع الأصول</h2>
-        <p class="lead" style="font-size:14px">${arNum(rowsAll.length)} كلمة عندها أصل مكتوب في المصدر (منها الـ${arNum(ev.entries.length)} التي في هذه الصفحة، والباقي من طبقة بيشاي الموثقة). وكلمات معاني تيمور مالهاش أصل معروف في المصدر، فمش محسوبة هنا.</p>
+        <p class="lead" style="font-size:14px">${arNum(rowsAll.length)} كلمة لها أصل مكتوب في المصدر (منها الـ${arNum(ev.entries.length)} التي في هذه الصفحة، والباقي من طبقة بيشاي الموثقة). وكلمات معاني تيمور ليس لها أصل معروف في المصدر، فلا تُحتسب هنا.</p>
         <div class="dist">${sorted.map(([o, n]) => `
           <div class="dist-row"><span class="dist-name">${esc(o)}</span><span class="dist-bar"><i style="width:${Math.round((n / maxN) * 100)}%"></i></span><span class="dist-n">${arNum(n)}</span></div>`).join('')}</div>`;
     }
