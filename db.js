@@ -32,7 +32,7 @@
 
   const DB = {
     url: URL,
-    /* الكلمات الموافق عليها بس (سياسة RLS على القاعدة تمنع غير كده) */
+    /* الكلمات الموافق عليها فقط (سياسة RLS على القاعدة تمنع غير ذلك) */
     async approved(limit) {
       const res = await req('words?status=eq.approved&select=*&order=created_at.desc&limit=' + (limit || 200));
       return res.json();
