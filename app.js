@@ -577,7 +577,7 @@
       $('#recState').textContent = 'لا يوجد تسجيل';
       $('#recBtn').textContent = 'ابدأ التسجيل';
       drawDrafts();
-      toast('حُفظت، وستظهر في المعجم بعلامة «بانتظار المراجعة»');
+      toast('حُفظت على جهازك، وهتظهر في المعجم عندك بعلامة «بانتظار المراجعة»');
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
 
@@ -737,7 +737,7 @@
         const n = counts[g.name] || 0;
         const r = n ? Math.min(4 + Math.sqrt(n) * 1.6, 11) : 3;
         return `<g class="gov-dot${selected === g.name ? ' on' : ''}" data-gov="${esc(g.name)}" tabindex="0" role="button" aria-label="${esc(g.name)}: ${n} كلمة">
-          <circle cx="${g.x}" cy="${g.y}" r="${r + 5}" class="gov-hit"></circle>
+          <circle cx="${g.x}" cy="${g.y}" r="${r + 10}" class="gov-hit"></circle>
           <circle cx="${g.x}" cy="${g.y}" r="${r}" class="gov-c${n ? ' has' : ''}"></circle>
         </g>`;
       }).join('')}
@@ -821,6 +821,10 @@
              <a class="btn btn-primary btn-sm" href="add.html">${ICON.mic} أضف كلمة من هنا</a>`;
       }
       $$('.gov-chip', $('#govWords')).forEach((b) => b.addEventListener('click', () => { sel = b.dataset.gov; draw(); }));
+      if (!sel && $('#mapExtra')) {
+        $('#mapExtra').innerHTML = `<p class="hint">النقطة الكبيرة معناها محافظة فيها كلمات من المصدر، والدائرة الصغيرة محافظة لسه من غير كلمات. المكان هنا مش تخمين: كل كلمة مربوطة بجملة من كتاب مكتوب فيها اسم المحافظة.</p>
+          <p class="hint"><a href="origins.html" style="color:var(--accent);font-weight:600">شوف طبقة الأصول كاملة</a> · <a href="add.html" style="color:var(--accent);font-weight:600">أضف كلمة من محافظتك</a></p>`;
+      } else if ($('#mapExtra')) { $('#mapExtra').innerHTML = ''; }
     };
     draw();
   };
