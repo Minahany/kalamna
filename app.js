@@ -154,7 +154,7 @@
 
   const confClass = (c) => (c === 'مؤكد' ? 'chip-ok' : c === 'مرجّح' ? 'chip-mid' : 'chip-bad');
   const confChip = (c) => `<span class="chip ${confClass(c)}">${esc(c)}</span>`;
-  const layerChip = (k) => `<span class="chip">${esc(LAYERS[k]?.label || 'مضاف')}</span>`;
+  const layerChip = (k) => `<span class="chip">${esc(k === 'db' ? 'مساهمة معتمدة' : (LAYERS[k]?.label || 'مضاف'))}</span>`;
 
   let AUDIO_IDS = {};
   const audioMark = (id) => (AUDIO_IDS[id]
