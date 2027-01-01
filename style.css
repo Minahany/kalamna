@@ -493,3 +493,15 @@ html[data-theme="dark"] .player .pl-btn { color: #0E1715; }
 .load-error { border: 1px solid var(--line); border-radius: var(--r-sm); padding: 18px; background: var(--surface); text-align: center; }
 .load-error b { display: block; margin-bottom: 6px; }
 @media (prefers-reduced-motion: reduce) { .sk-row, .sk-line { animation: none; } }
+
+/* سطر الخطاف */
+.hook { font-family: "Noto Naskh Arabic", serif; font-size: 19px; line-height: 1.6; color: var(--ink);
+  margin: 10px 0 14px; font-weight: 600; }
+@media (max-width: 520px) { .hook { font-size: 16.5px; } }
+
+/* ظهور الكروت بالسكرول */
+.reveal { opacity: 0; transform: translateY(12px); transition: opacity .4s ease, transform .4s ease; }
+.reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+
+.credit { font-family: "Noto Sans Arabic", sans-serif; font-size: 12.5px; color: var(--muted); margin-top: 6px; }
