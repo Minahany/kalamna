@@ -31,6 +31,31 @@
   };
 
   const arNum = (n) => Number(n).toLocaleString('ar-EG');
+
+  /* ظهور الكروت بالسكرول */
+  let REVEAL_IO = null;
+  const REVEAL_SEL = '.word-item, .orig-card, .sound-item, .month-card';
+  const applyReveal = () => {
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) return;
+    if (!REVEAL_IO) {
+      REVEAL_IO = new IntersectionObserver((entries) => {
+        entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); REVEAL_IO.unobserve(e.target); } });
+      }, { rootMargin: '0px 0px -40px 0px', threshold: 0.05 });
+    }
+    document.querySelectorAll(REVEAL_SEL).forEach((el, i) => {
+      if (el.classList.contains('reveal')) return;
+      el.classList.add('reveal');
+      el.style.transitionDelay = Math.min(i, 8) * 30 + 'ms';
+      REVEAL_IO.observe(el);
+    });
+  };
+  const watchReveal = () => {
+    let t = null;
+    const mo = new MutationObserver(() => { clearTimeout(t); t = setTimeout(applyReveal, 120); });
+    mo.observe(document.body, { childList: true, subtree: true });
+    applyReveal();
+  };
   const esc = (s = '') => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
   const arDate = (iso) => {
@@ -1167,6 +1192,7 @@
   /* ---------- الإقلاع ---------- */
   const boot = async () => {
     initTheme();
+    watchReveal();
     $$('[data-icon]').forEach((el) => { el.innerHTML = ICON[el.dataset.icon] || ''; });
     const page = document.body.dataset.page;
     try { await loadCommon(); } catch {
