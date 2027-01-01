@@ -166,31 +166,5 @@
 
 <script src="app.js"></script>
 <script src="db.js"></script>
-<script>
-document.addEventListener('DOMContentLoaded', () => {
-  const f = document.getElementById('addForm');
-  if (!f || !window.KalamnaDB) return;
-  f.addEventListener('submit', () => {
-    const v = (id) => ((document.getElementById(id) || {}).value || '').trim();
-    const payload = {
-      word: v('fWord'),
-      pron: v('fPron'),
-      meaning: v('fMeaning'),
-      example: v('fExample'),
-      governorate: v('fPlace'),
-      origin: v('fOrigin'),
-      confidence: v('fConf'),
-      source: [v('fSourceBook'), v('fSourceLocator')].filter(Boolean).join(' — ')
-    };
-    const note = document.getElementById('dbNote');
-    if (!payload.word) return;
-    window.KalamnaDB.addWord(payload).then(() => {
-      if (note) note.textContent = 'وصلت للمراجعة.';
-    }).catch(() => {
-      if (note) note.textContent = 'لم تصل للمراجعة الآن (يمكن الاتصال وقع). الكلمة محفوظة على جهازك مؤقتًا، ويمكنك المحاولة مرة أخرى.';
-    });
-  });
-});
-</script>
 </body>
 </html>
