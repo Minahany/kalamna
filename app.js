@@ -79,6 +79,7 @@
   const LAYERS = {
     bishai: { file: 'bishai.json', label: 'بيشاي ١٩٦٤', short: 'موثّق', hint: 'الطبقة الموثوقة: ٩٨ كلمة قبطية قبلها الباحث.' },
     taymour: { file: 'taymour.json', label: 'تيمور', short: 'معاني', hint: 'معاني الكلمات من معجم تيمور. الأصل هنا غير معروف في الغالب.' },
+    everyday: { file: 'everyday.json', label: 'أشهر الكلمات', short: 'أصل', hint: 'كلمات شائعة موثّقة الأصل من باداوي وهندس.' },
   };
 
   const store = {
@@ -110,7 +111,7 @@
     },
     find(id) {
       if (!id) return null;
-      const k = { b: 'bishai', t: 'taymour' }[id[0]];
+      const k = { b: 'bishai', t: 'taymour', o: 'everyday' }[id[0]];
       if (k && this.loaded[k]) {
         const hit = this.loaded[k].entries.find((e) => e.id === id);
         if (hit) return { ...hit, layerKey: k };
@@ -567,9 +568,12 @@
 
   const renderWord = async () => {
     const id = new URLSearchParams(location.search).get('w');
-    const k = id ? { b: 'bishai', t: 'taymour', m: 'mark', n: 'nadian' }[id[0]] : null;
+    const k = id ? { b: 'bishai', t: 'taymour', o: 'everyday', m: 'mark', n: 'nadian' }[id[0]] : null;
     if (k) { try { await store.load(k); } catch { /* ignore */ } }
-    const w = store.find(id);
+    let w = store.find(id);
+    if (w && w.layerKey === 'everyday') {
+      w = { ...w, locator: w.page ? ('ص ' + w.page) : '', originDetail: w.originForm ? ('الأصل: ' + w.originForm) : '', meaning: w.meaning || w.note || '' };
+    }
     if (!w) {
       $('#word').innerHTML = `<div class="empty"><b>الكلمة غير موجودة</b>قد يكون الرابط قديمًا أو الكلمة حُذفت.<br><br><a class="btn btn-ghost btn-sm" href="lexicon.html">ارجع للمعجم</a></div>`;
       return;
