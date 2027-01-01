@@ -479,3 +479,15 @@ html[data-theme="dark"] .player .pl-btn { color: #0E1715; }
 @media (min-width: 1200px) {
   :root { --max: 1080px; }
 }
+
+/* هيكل تحميل */
+.sk-row { height: 62px; border-radius: 12px; margin-bottom: 10px;
+  background: linear-gradient(90deg, var(--bg-2) 25%, color-mix(in srgb, var(--bg-2) 60%, var(--surface)) 37%, var(--bg-2) 63%);
+  background-size: 400% 100%; animation: sk-shine 1.4s ease-in-out infinite; }
+.sk-line { height: 14px; border-radius: 8px; margin: 8px 0; width: 70%;
+  background: var(--bg-2); animation: sk-pulse 1.4s ease-in-out infinite; }
+@keyframes sk-shine { 0% { background-position: 100% 0; } 100% { background-position: 0 0; } }
+@keyframes sk-pulse { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+.load-error { border: 1px solid var(--line); border-radius: var(--r-sm); padding: 18px; background: var(--surface); text-align: center; }
+.load-error b { display: block; margin-bottom: 6px; }
+@media (prefers-reduced-motion: reduce) { .sk-row, .sk-line { animation: none; } }
