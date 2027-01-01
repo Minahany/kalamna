@@ -821,10 +821,10 @@
              <a class="btn btn-primary btn-sm" href="add.html">${ICON.mic} أضف كلمة من هنا</a>`;
       }
       $$('.gov-chip', $('#govWords')).forEach((b) => b.addEventListener('click', () => { sel = b.dataset.gov; draw(); }));
-      if (!sel && $('#mapExtra')) {
+      if ($('#mapExtra')) {
         $('#mapExtra').innerHTML = `<p class="hint">النقطة الكبيرة معناها محافظة فيها كلمات من المصدر، والدائرة الصغيرة محافظة لسه من غير كلمات. المكان هنا مش تخمين: كل كلمة مربوطة بجملة من كتاب مكتوب فيها اسم المحافظة.</p>
           <p class="hint"><a href="origins.html" style="color:var(--accent);font-weight:600">شوف طبقة الأصول كاملة</a> · <a href="add.html" style="color:var(--accent);font-weight:600">أضف كلمة من محافظتك</a></p>`;
-      } else if ($('#mapExtra')) { $('#mapExtra').innerHTML = ''; }
+      }
     };
     draw();
   };
