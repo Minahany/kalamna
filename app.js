@@ -860,7 +860,7 @@
       $('#recState').textContent = 'لا يوجد تسجيل';
       $('#recBtn').textContent = 'ابدأ التسجيل';
       drawDrafts();
-      toast('حُفظت على جهازك، وهتظهر في المعجم عندك بعلامة «بانتظار المراجعة»');
+      toast('حُفظت الكلمة، وتظهر بعلامة «بانتظار المراجعة» حتى يراجعها صاحب المشروع.');
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
 
@@ -871,7 +871,7 @@
             <span style="min-width:0;flex:1"><span style="display:block;font-size:13px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(x.meaning)}</span>
             <span class="chip chip-mid" style="margin-top:4px">${esc(x.reviewStatus)}</span></span>
             <a class="btn btn-ghost btn-sm" href="word.html?w=${encodeURIComponent(x.id)}">اعرضها</a></div>`).join('')
-        : `<p class="note">لم تُضِف كلمة بعد. أي كلمة تضيفها تُحفظ على جهازك وتظهر بعلامة «بانتظار المراجعة» حتى يراجعها مراجع بشري.</p>`;
+        : `<p class="note">لم تُضِف كلمة بعد. أي كلمة تضيفها تُحفظ وتصل إلى المراجعة بعلامة «بانتظار المراجعة» حتى يراجعها صاحب المشروع.</p>`;
     };
     drawDrafts();
   };
