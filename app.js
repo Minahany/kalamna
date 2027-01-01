@@ -123,6 +123,12 @@
     everyday: { file: 'everyday.json', label: 'أشهر الكلمات', short: 'أصل', hint: 'كلمات شائعة موثّقة الأصل من باداوي وهندس.' },
   };
 
+  const dbRowFrom = (r) => ({
+    id: 'db-' + r.id, word: r.word, meaning: r.meaning || '', coptic: '', example: r.example || '',
+    layerKey: 'db', origin: r.origin || '', confidence: r.confidence || '', sourceId: 'db',
+    locator: r.source || '', place: r.governorate || '', addedByDb: true
+  });
+
   const store = {
     loaded: {}, sources: [], months: [],
     drafts() { try { return JSON.parse(localStorage.getItem(DRAFT_KEY) || '[]'); } catch { return []; } },
@@ -158,6 +164,8 @@
         const hit = this.loaded[k].entries.find((e) => e.id === id);
         if (hit) return { ...hit, layerKey: k };
       }
+      const db = (this.dbRows || []).find((x) => x.id === id);
+      if (db) return db;
       const d = this.drafts().find((x) => x.id === id);
       return d ? { ...d, layerKey: 'draft' } : null;
     },
@@ -195,7 +203,7 @@
 
   const confClass = (c) => (c === 'مؤكد' ? 'chip-ok' : c === 'مرجّح' ? 'chip-mid' : 'chip-bad');
   const confChip = (c) => `<span class="chip ${confClass(c)}">${esc(c)}</span>`;
-  const layerChip = (k) => `<span class="chip">${esc(k === 'db' ? 'مساهمة معتمدة' : (LAYERS[k]?.label || 'مضاف'))}</span>`;
+  const layerChip = (k) => `<span class="chip">${esc(k === 'db' ? 'مساهمة معتمدة' : k === 'draft' ? 'مسودة على جهازك' : (LAYERS[k]?.label || 'مضاف'))}</span>`;
 
   let AUDIO_IDS = {};
   const audioMark = (id) => (AUDIO_IDS[id]
@@ -224,7 +232,8 @@
         <span class="m" style="display:block">${esc(w.meaning)}</span>
         <span class="meta">
           ${layerChip(w.layerKey)}
-          ${w.layerKey === 'taymour' ? '' : confChip(w.confidence)}
+          ${w.layerKey === 'draft' ? '<span class="chip chip-mid">لم تُنشر</span>' : ''}
+          ${w.layerKey === 'taymour' || !w.confidence ? '' : confChip(w.confidence)}
           ${w.dupSources && w.dupSources.length > 1 ? '<span class="chip chip-mid">من مصدرين</span>' : ''}
         </span>
       </span>
@@ -312,11 +321,7 @@
       if (window.KalamnaDB && !store.dbRows) {
         try {
           const rows = await window.KalamnaDB.approved(300);
-          store.dbRows = (rows || []).map((r) => ({
-            id: 'db-' + r.id, word: r.word, meaning: r.meaning || '', coptic: '', example: r.example || '',
-            layerKey: 'db', origin: r.origin || '', confidence: r.confidence || '', sourceId: 'db',
-            locator: r.source || '', place: r.governorate || '', addedByDb: true
-          }));
+          store.dbRows = (rows || []).map(dbRowFrom);
         } catch (e) { store.dbRows = []; }
       }
       if (t === 'all') await Promise.all(Object.keys(LAYERS).filter((k) => k !== 'everyday').map((k) => store.load(k)));
@@ -632,6 +637,10 @@
     const id = new URLSearchParams(location.search).get('w');
     const k = id ? { b: 'bishai', t: 'taymour', o: 'everyday', m: 'mark', n: 'nadian' }[id[0]] : null;
     if (k) { try { await store.load(k); } catch { /* ignore */ } }
+    if (id && id.indexOf('db-') === 0 && !store.dbRows && window.KalamnaDB) {
+      try { store.dbRows = ((await window.KalamnaDB.approved(300)) || []).map(dbRowFrom); }
+      catch { store.dbRows = []; }
+    }
     let w = store.find(id);
     if (w && w.layerKey === 'everyday') {
       w = { ...w, locator: w.page ? ('ص ' + w.page) : '', originDetail: w.originForm ? ('الأصل: ' + w.originForm) : '', meaning: w.meaning || w.note || '' };
@@ -657,7 +666,7 @@
         <h1 class="word-big">${esc(w.word)}</h1>
         ${w.pronunciation && /[A-Za-z]/.test(w.pronunciation) ? `<div class="word-pron">${esc(w.pronunciation)}</div>` : ''}
         <div class="chips" style="margin-top:12px">
-          ${w.layerKey === 'draft' ? `<span class="chip chip-mid">بانتظار المراجعة</span>` : confChip(w.confidence)}
+          ${w.layerKey === 'draft' ? `<span class="chip chip-mid">بانتظار المراجعة</span>` : (w.confidence ? confChip(w.confidence) : '')}
           ${w.layerKey === 'taymour' ? '<span class="chip">طبقة المعاني</span>' : `<span class="chip chip-ink">${esc(w.origin || 'قبطي')}</span>`}
         </div>
       </div>
