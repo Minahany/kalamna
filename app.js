@@ -1009,7 +1009,7 @@
       return;
     }
     const head = $('#soundsNote');
-    if (head) head.textContent = `${arNum(total)} كلمة فيها تسجيل مسجّل. الباقي في المعجم بيتقرا بنطق آلي من جهازك، ومش تسجيل بشري.`;
+    if (head) head.textContent = `${arNum(total)} كلمة لها تسجيل صوتي. هذه التسجيلات مولّدة بصوت آلي، وليست أصوات متحدثين حقيقيين. والكلمات التي لا تسجيل لها تُقرأ بنطق آلي من جهازك عند الضغط على زر السماع.`;
     $('#sounds').innerHTML = ids.map((id) => {
       const word = id.replace(/^[a-z]+-/, '');
       return `<button class="sound-item" type="button" data-snd="${esc(/^https?:/i.test(idx[id]) ? idx[id] : 'audio/' + encodeURIComponent(idx[id]))}" data-word="${esc(id)}">
