@@ -946,16 +946,21 @@
     paint();
     draw();
 
-    const [bishai, ev] = await Promise.all([store.load('bishai'), store.loadEveryday()]);
-    const rowsAll = [...bishai.entries, ...ev.entries];
-    const oc = {};
-    rowsAll.forEach((r) => { const o = String(r.origin || '').trim() || 'غير معروف'; oc[o] = (oc[o] || 0) + 1; });
-    const sorted = Object.entries(oc).sort((a, b) => b[1] - a[1]);
+    const bishai = await store.load('bishai');
+    const bishaiCounts = {};
+    bishai.entries.forEach((e) => { const o = String(e.origin || '').trim() || 'غير معروف'; bishaiCounts[o] = (bishaiCounts[o] || 0) + 1; });
+    const bishaiOrigins = Object.keys(bishaiCounts);
+    const bishaiN = bishai.entries.length;
+    const totalAll = list.length + bishaiN;
+    const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
     const maxN = sorted.length ? sorted[0][1] : 1;
+    const bishaiLine = bishaiOrigins.length === 1
+      ? `وكلمات بيشاي كلها من أصل واحد هو ${esc(bishaiOrigins[0])}، فيصير ${esc(bishaiOrigins[0])} في الموقع كله ${arNum((counts[bishaiOrigins[0]] || 0) + bishaiCounts[bishaiOrigins[0]])} كلمة.`
+      : `وتتوزّع كلمات بيشاي على ${arNum(bishaiOrigins.length)} أصلًا.`;
     if ($('#origDist')) {
       $('#origDist').innerHTML = `
-        <h2 class="dist-title">توزيع الأصول</h2>
-        <p class="lead" style="font-size:14px">${arNum(rowsAll.length)} كلمة لها أصل مكتوب في المصدر (منها الـ${arNum(ev.entries.length)} التي في هذه الصفحة، والباقي من طبقة بيشاي الموثقة). وكلمات معاني تيمور ليس لها أصل معروف في المصدر، فلا تُحتسب هنا.</p>
+        <h2 class="dist-title">توزيع الأصول في هذا القسم</h2>
+        <p class="lead" style="font-size:14px">${arNum(list.length)} كلمة في هذا القسم، موزّعة على ${arNum(sorted.length)} أصلًا، والأرقام نفسها التي في المرشّحات فوق. وفي الموقع كله ${arNum(totalAll)} كلمة لها أصل مكتوب في المصدر: ${arNum(list.length)} هنا + ${arNum(bishaiN)} من طبقة بيشاي الموثقة. ${bishaiLine} وكلمات معاني تيمور ليس لها أصل معروف في المصدر، فلا تُحتسب هنا.</p>
         <div class="dist">${sorted.map(([o, n]) => `
           <div class="dist-row"><span class="dist-name">${esc(o)}</span><span class="dist-bar"><i style="width:${Math.round((n / maxN) * 100)}%"></i></span><span class="dist-n">${arNum(n)}</span></div>`).join('')}</div>`;
     }
