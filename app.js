@@ -14,6 +14,22 @@
     .replace(/ؤ/g, 'و').replace(/ئ/g, 'ي')
     .replace(/[^\p{L}\p{N} ]/gu, ' ').replace(/\s+/g, ' ').trim();
 
+  /* مسافة تعديل واحدة: يقبل خطأ حرف واحد في الكلمة */
+  const nearOne = (a, b) => {
+    if (a === b) return true;
+    const la = a.length, lb = b.length;
+    if (Math.abs(la - lb) > 1) return false;
+    let i = 0, j = 0, edits = 0;
+    while (i < la && j < lb) {
+      if (a[i] === b[j]) { i++; j++; continue; }
+      if (++edits > 1) return false;
+      if (la > lb) i++;
+      else if (lb > la) j++;
+      else { i++; j++; }
+    }
+    return edits + (la - i) + (lb - j) <= 1;
+  };
+
   const arNum = (n) => Number(n).toLocaleString('ar-EG');
   const esc = (s = '') => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
@@ -289,6 +305,7 @@
       let list = store.entries(keys);
       if (tab === 'bishai' || tab === 'all') list = [...(store.dbRows || []), ...store.drafts(), ...list];
       const nq = normalize(q);
+      store.nearNote = '';
       if (nq) {
         const score = (w) => {
           const word = normalize(w.word || '');
@@ -297,9 +314,17 @@
           if (word.includes(nq)) return 2;
           return 3;
         };
-        list = list
+        const pool = list;
+        list = pool
           .filter((w) => normalize(`${w.word} ${w.meaning} ${w.coptic}`).includes(nq))
           .sort((a, b) => score(a) - score(b));
+        if (!list.length && nq.length >= 3) {
+          list = pool.filter((w) => {
+            const word = normalize(w.word || '');
+            return nearOne(word, nq) || (word.length > nq.length && nearOne(word.slice(0, nq.length + 1), nq));
+          }).slice(0, 30);
+          if (list.length) store.nearNote = 'لا توجد نتائج مطابقة تمامًا. هذه أقرب الكلمات كتابةً.';
+        }
       }
       if (conf !== 'الكل') list = list.filter((w) => w.confidence === conf);
       if (origin !== 'الكل') list = list.filter((w) => (String(w.origin || '').trim() || 'غير معروف') === origin);
@@ -327,7 +352,7 @@
         const dupNote = totalEntries > uniqueCount
           ? ` ${arNum(totalEntries)} مدخل من مصدرين، تمثل ${arNum(uniqueCount)} كلمة فريدة. فيه ${arNum(totalEntries - uniqueCount)} مكررة معمولين في نتيجة واحدة.`
           : '';
-        $('#countNote').textContent = (list.length > cap
+        $('#countNote').textContent = (store.nearNote ? store.nearNote + ' ' : '') + (list.length > cap
           ? `معروض أول ${arNum(shown.length)} نتيجة فقط. زد بـ«اعرض نتائج أكثر»، أو استخدم البحث والفلاتر للوصول إلى أي كلمة.`
           : '') + dupNote;
       }
