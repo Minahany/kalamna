@@ -828,7 +828,7 @@
       } catch { toast('يجب السماح باستخدام الميكروفون'); }
     });
 
-    $('#addForm').addEventListener('submit', (e) => {
+    $('#addForm').addEventListener('submit', async (e) => {
       e.preventDefault();
       const data = Object.fromEntries(new FormData(e.target).entries());
       const required = ['word', 'meaning', 'example', 'origin', 'confidence', 'sourceBook', 'sourceLocator', 'place'];
@@ -854,13 +854,34 @@
         reviewStatus: 'بانتظار المراجعة',
         votes: { heard: 0, notHeard: 0 },
       };
+      const payload = {
+        word: draft.word,
+        pron: draft.pronunciation || null,
+        meaning: draft.meaning,
+        example: draft.example,
+        governorate: data.place.trim(),
+        origin: draft.origin,
+        confidence: draft.confidence,
+        source: draft.originDetail,
+      };
+      let sent = false;
+      try {
+        if (window.KalamnaDB) { await window.KalamnaDB.addWord(payload); sent = true; }
+      } catch { sent = false; }
       const d = store.drafts(); d.unshift(draft); store.setDrafts(d);
       e.target.reset(); audioData = null;
       $('#previewBox').innerHTML = '';
       $('#recState').textContent = 'لا يوجد تسجيل';
       $('#recBtn').textContent = 'ابدأ التسجيل';
       drawDrafts();
-      toast('حُفظت الكلمة، وتظهر بعلامة «بانتظار المراجعة» حتى يراجعها صاحب المشروع.');
+      const note = document.getElementById('dbNote');
+      if (sent) {
+        if (note) note.textContent = 'وصلت الكلمة إلى طابور المراجعة بعلامة «بانتظار المراجعة».';
+        toast('وصلت الكلمة إلى طابور المراجعة، وتظهر بعلامة «بانتظار المراجعة» حتى يراجعها صاحب المشروع.');
+      } else {
+        if (note) note.textContent = 'لم تصل للمراجعة الآن (يمكن الاتصال وقع). الكلمة محفوظة على جهازك مؤقتًا، ويمكنك المحاولة مرة أخرى.';
+        toast('لم تصل للمراجعة الآن (يمكن الاتصال وقع). الكلمة محفوظة على جهازك مؤقتًا.');
+      }
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
 
