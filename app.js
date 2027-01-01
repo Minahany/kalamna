@@ -1050,44 +1050,80 @@
     draw();
   };
 
-  /* ---------- طابور المراجعة ---------- */
+  /* ---------- طابور المراجعة (قاعدة البيانات) ---------- */
   const renderReview = () => {
-    const role = localStorage.getItem('kalamna:role') || 'مراجع';
-    $('#roleNow').textContent = role;
-    $$('[data-role]').forEach((b) => b.addEventListener('click', () => {
-      localStorage.setItem('kalamna:role', b.dataset.role);
-      $('#roleNow').textContent = b.dataset.role;
+    const DB = window.KalamnaDB;
+    const loginBox = $('#loginBox');
+    const queue = $('#queue');
+    const statusLine = $('#reviewStatus');
+
+    const setMsg = (t, kind) => {
+      if (!statusLine) return;
+      statusLine.textContent = t || '';
+      statusLine.className = 'hint' + (kind === 'bad' ? ' rev-bad' : '');
+    };
+
+    const card = (w) => `
+      <div class="card card-pad" style="margin-bottom:10px">
+        <div class="orig-top"><span class="orig-word">${esc(w.word)}</span>
+          <span class="chip chip-mid">بانتظار المراجعة</span></div>
+        ${w.meaning ? `<p class="orig-meaning">${esc(w.meaning)}</p>` : ''}
+        ${w.example ? `<p class="hint">${esc(w.example)}</p>` : ''}
+        <div class="orig-meta">
+          <span>${esc(w.governorate || 'مكان غير محدد')}</span>
+          <span>${esc(w.origin || 'أصل غير مذكور')}</span>
+          ${w.source ? `<span>${esc(w.source)}</span>` : ''}
+        </div>
+        <div class="cta-row" style="margin-top:10px">
+          <button class="btn btn-primary btn-sm" data-ok="${w.id}">اقبل</button>
+          <button class="btn btn-ghost btn-sm" data-no="${w.id}">ارفض</button>
+        </div>
+      </div>`;
+
+    const act = async (id, status, btn) => {
+      if (btn) { btn.disabled = true; btn.textContent = 'جارٍ…'; }
+      try { await DB.setStatus(id, status); setMsg(status === 'approved' ? 'تم القبول، وستظهر الكلمة في المعجم.' : 'تم الرفض.'); }
+      catch (e) { setMsg('تعذّر تحديث الحالة. حاول مرة أخرى.', 'bad'); }
       draw();
-    }));
-    const draw = () => {
-      const d = store.drafts();
-      $('#queue').innerHTML = d.length
-        ? d.map((w) => `
-          <div class="card card-pad" style="margin-bottom:10px">
-            <div class="orig-top"><span class="orig-word">${esc(w.word)}</span>
-              <span class="chip ${w.reviewStatus === 'منشورة' ? 'chip-ok' : w.reviewStatus === 'مرفوضة' ? 'chip-bad' : 'chip-mid'}">${esc(w.reviewStatus)}</span></div>
-            <p class="orig-meaning">${esc(w.meaning)}</p>
-            <div class="orig-meta"><span>${esc(placeLabel(w.place) || 'مكان غير محدد')}</span><span>${esc(w.contributor || 'مساهم')}</span></div>
-            ${w.audio && w.audio.file ? playerMarkup(w) : '<div class="soft-box" style="margin-top:8px"><b>لا يوجد تسجيل صوتي</b><span>المدخل وصل من غير صوت.</span></div>'}
-            <div class="cta-row" style="margin-top:10px">
-              <button class="btn btn-primary btn-sm" data-ok="${esc(w.id)}">اقبل</button>
-              <button class="btn btn-ghost btn-sm" data-no="${esc(w.id)}">ارفض</button>
-              <a class="btn btn-ghost btn-sm" href="word.html?w=${encodeURIComponent(w.id)}">اعرض</a>
-            </div>
-          </div>`).join('')
-        : '<div class="empty"><b>الطابور فارغ</b>لا توجد مداخل تنتظر المراجعة.</div>';
-      bindPlayers($('#queue'));
-      $$('[data-ok]').forEach((b) => b.addEventListener('click', () => setStatus(b.dataset.ok, 'منشورة')));
-      $$('[data-no]').forEach((b) => b.addEventListener('click', () => {
-        const reason = prompt('سبب الرفض (يُرسل إلى المساهم):');
-        if (reason === null) return;
-        setStatus(b.dataset.no, 'مرفوضة', reason);
-      }));
     };
-    const setStatus = (id, status, reason) => {
-      const d = store.drafts().map((x) => (x.id === id ? { ...x, reviewStatus: status, reviewNote: reason || '' } : x));
-      store.setDrafts(d); draw();
+
+    const draw = async () => {
+      if (!DB) { setMsg('تعذّر تحميل وحدة قاعدة البيانات.', 'bad'); return; }
+      const sess = DB.session && DB.session();
+      if (loginBox) loginBox.style.display = sess ? 'none' : '';
+      if (!sess) {
+        queue.innerHTML = '<div class="empty"><b>يلزم تسجيل الدخول</b>سجّل الدخول بحساب صاحب المشروع لعرض المداخل التي تنتظر المراجعة.</div>';
+        return;
+      }
+      queue.innerHTML = '<div class="empty">جارٍ تحميل الطابور…</div>';
+      try {
+        const rows = await DB.pending(100);
+        setMsg(rows.length ? `${arNum(rows.length)} مدخلًا في انتظار المراجعة.` : 'لا توجد مداخل في انتظار المراجعة.');
+        queue.innerHTML = rows.length ? rows.map(card).join('')
+          : '<div class="empty"><b>الطابور فارغ</b>لا توجد مداخل تنتظر المراجعة.</div>';
+        $$('[data-ok]', queue).forEach((b) => b.addEventListener('click', () => act(b.dataset.ok, 'approved', b)));
+        $$('[data-no]', queue).forEach((b) => b.addEventListener('click', () => act(b.dataset.no, 'rejected', b)));
+      } catch (e) {
+        setMsg('تعذّر تحميل الطابور. تحقّق من الاتصال وحاول مرة أخرى.', 'bad');
+        queue.innerHTML = '<div class="empty"><b>لم يصل الطابور</b>حدث خطأ أثناء القراءة من قاعدة البيانات.<br><br><button class="btn btn-ghost btn-sm" id="retry">حاول مرة أخرى</button></div>';
+        const r = $('#retry'); if (r) r.addEventListener('click', draw);
+      }
     };
+
+    if (loginBox) {
+      const form = $('#loginForm');
+      if (form) form.addEventListener('submit', async (ev) => {
+        ev.preventDefault();
+        const email = ($('#loginEmail') || {}).value || '';
+        const pass = ($('#loginPass') || {}).value || '';
+        setMsg('جارٍ تسجيل الدخول…');
+        try { await DB.signIn(email.trim(), pass); setMsg(''); draw(); }
+        catch (e) { setMsg('تعذّر تسجيل الدخول: تأكد من البريد وكلمة المرور.', 'bad'); }
+      });
+      const out = $('#signOut');
+      if (out) out.addEventListener('click', () => { DB.signOut(); setMsg(''); draw(); });
+    }
+
     draw();
   };
 
