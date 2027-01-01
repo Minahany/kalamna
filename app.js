@@ -110,6 +110,18 @@
       this.ev = await fetch('everyday.json').then((r) => r.json());
       return this.ev;
     },
+    audioIdx: null,
+    async loadAudioIndex() {
+      if (this.audioIdx) return this.audioIdx;
+      try { this.audioIdx = await fetch('audio/index.json').then((r) => r.json()); }
+      catch { this.audioIdx = {}; }
+      return this.audioIdx;
+    },
+    async recorded(id) {
+      const idx = await this.loadAudioIndex();
+      const f = idx && idx[id];
+      return f ? 'audio/' + encodeURIComponent(f) : null;
+    },
     source(id) { return this.sources.find((s) => s.id === id); },
     all() { return [...this.drafts(), ...this.entries(Object.keys(LAYERS))]; },
   };
@@ -269,31 +281,43 @@
     $$('.player', root).forEach((box) => {
       if (box.dataset.bound) return;
       box.dataset.bound = '1';
-      const audio = new Audio(box.dataset.src);
-      box._audio = audio;
       const btn = $('.pl-btn', box);
       const time = $('.pl-time', box);
       const list = $$('.pl-wave i', box);
+      let audio = null;
       const paint = () => {
-        const d = audio.duration || 0;
+        const d = (audio && audio.duration) || 0;
         const p = d ? audio.currentTime / d : 0;
         list.forEach((b, i) => b.classList.toggle('on', p > 0 && i / list.length < p));
-        time.textContent = fmt(audio.currentTime);
+        time.textContent = fmt(audio ? audio.currentTime : 0);
+      };
+      const ensure = () => {
+        if (audio) return audio;
+        audio = new Audio(box.dataset.src);
+        audio.preload = 'none';
+        box._audio = audio;
+        audio.addEventListener('timeupdate', paint);
+        audio.addEventListener('loadedmetadata', paint);
+        audio.addEventListener('ended', () => {
+          box.classList.remove('playing');
+          btn.innerHTML = ICON.play;
+          audio.currentTime = 0;
+          paint();
+        });
+        return audio;
       };
       btn.addEventListener('click', () => {
-        if (audio.paused) {
+        const a = ensure();
+        if (a.paused) {
           $$('.player', root).forEach((other) => {
             if (other === box || !other._audio) return;
             other._audio.pause();
             other.classList.remove('playing');
             const ob = $('.pl-btn', other); if (ob) ob.innerHTML = ICON.play;
           });
-          audio.play(); box.classList.add('playing'); btn.innerHTML = ICON.pause;
-        } else { audio.pause(); box.classList.remove('playing'); btn.innerHTML = ICON.play; }
+          a.play(); box.classList.add('playing'); btn.innerHTML = ICON.pause;
+        } else { a.pause(); box.classList.remove('playing'); btn.innerHTML = ICON.play; }
       });
-      audio.addEventListener('timeupdate', paint);
-      audio.addEventListener('loadedmetadata', paint);
-      audio.addEventListener('ended', () => { box.classList.remove('playing'); btn.innerHTML = ICON.play; audio.currentTime = 0; paint(); });
     });
   };
 
@@ -371,7 +395,9 @@
     const myVote = votes()[w.id] || null;
     const heard = (w.votes?.heard || 0) + (myVote === 'heard' ? 1 : 0);
     const notHeard = (w.votes?.notHeard || 0) + (myVote === 'notHeard' ? 1 : 0);
-    const hasAudio = Boolean(w.audio?.file);
+    const ownAudio = w.audio?.file || null;
+    const recSrc = ownAudio || await store.recorded(w.id);
+    const isMachine = Boolean(recSrc) && !ownAudio;
     const same = (store.loaded[w.layerKey]?.entries || []).filter((x) => x.id !== w.id).slice(0, 4)
       .map((x) => ({ ...x, layerKey: w.layerKey }));
 
@@ -386,8 +412,8 @@
         </div>
       </div>
 
-      ${hasAudio
-        ? playerMarkup(w)
+      ${recSrc
+        ? `${playerMarkup({ audio: { file: recSrc, speaker: isMachine ? 'تسجيل آلي' : (w.audio?.speaker || 'تسجيل من أهل الكلمة') } })}${isMachine ? '<p class="tts-note" style="margin-top:8px">تسجيل آلي، وليس صوتًا بشريًا.</p>' : ''}`
         : `<div class="soft-box"><b>لا يوجد تسجيل لهذه الكلمة بعد</b><span>التسجيلات تأتي من أشخاص يقولون الكلمة في مكانها.</span></div>${ttsBox(w)}`}
       <div class="cta-row" style="margin-top:10px">
         <a class="btn btn-primary btn-sm" href="add.html?w=${encodeURIComponent(w.id)}">${ICON.mic} سجّل صوتك لهذه الكلمة</a>
