@@ -267,6 +267,16 @@
         : LAYERS[t].hint;
       capN = 50;
       $('#results').innerHTML = '<div class="empty">جارٍ التحميل…</div>';
+      if (window.KalamnaDB && !store.dbRows) {
+        try {
+          const rows = await window.KalamnaDB.approved(300);
+          store.dbRows = (rows || []).map((r) => ({
+            id: 'db-' + r.id, word: r.word, meaning: r.meaning || '', coptic: '', example: r.example || '',
+            layerKey: 'db', origin: r.origin || '', confidence: r.confidence || '', sourceId: 'db',
+            locator: r.source || '', place: r.governorate || '', addedByDb: true
+          }));
+        } catch (e) { store.dbRows = []; }
+      }
       if (t === 'all') await Promise.all(Object.keys(LAYERS).map((k) => store.load(k)));
       else await store.load(t);
       await store.loadAudioIndex();
@@ -276,7 +286,7 @@
     const draw = () => {
       const keys = tab === 'all' ? Object.keys(LAYERS) : [tab];
       let list = store.entries(keys);
-      if (tab === 'bishai' || tab === 'all') list = [...store.drafts(), ...list];
+      if (tab === 'bishai' || tab === 'all') list = [...(store.dbRows || []), ...store.drafts(), ...list];
       const nq = normalize(q);
       if (nq) {
         const score = (w) => {
