@@ -24,8 +24,10 @@
     <span class="eyebrow">أضف كلمة</span>
     <h1 style="font-size:27px">كلمة من بلدك، بصوتك.</h1>
     <p class="lead">الحقول المعلَّمة بـ <span style="color:var(--accent)">*</span> مطلوبة، ولا تُقبل الكلمة بدونها. الأصل ليس تخمينًا: إن لم تعرفه، اختر «غير معروف».</p>
-    <div class="soft-box" style="margin-top:12px"><b>تُحفظ الكلمة على جهازك، وتُرسل للمراجعة أيضًا</b><span>ما تضيفه يُحفظ في متصفحك، ويصل أيضًا إلى صاحب المشروع بعلامة «بانتظار المراجعة». ولا يظهر للزوار الآخرين قبل أن يراجعها بنفسه، ولا يوجد وعد بأن تُنشر.</span><span id="dbNote" style="display:block;margin-top:6px;font-size:13px"></span></div>
+    <div class="soft-box" style="margin-top:12px"><b>تُحفظ الكلمة وتصل إلى المراجعة</b><span>ما تضيفه يصل إلى صاحب المشروع بعلامة «بانتظار المراجعة»، ولا يظهر للزوار قبل أن يراجعها بنفسه. ولا يوجد وعد بأن تُنشر.</span><span id="dbNote" style="display:block;margin-top:6px;font-size:13px"></span></div>
   </section>
+
+  <p class="hint" style="margin:16px 0 6px;font-size:14px">لا يحتاج حسابًا. الكلمة تُراجع قبل النشر.</p>
 
   <form id="addForm" class="form-grid" novalidate>
 
@@ -185,7 +187,7 @@ document.addEventListener('DOMContentLoaded', () => {
     window.KalamnaDB.addWord(payload).then(() => {
       if (note) note.textContent = 'وصلت للمراجعة.';
     }).catch(() => {
-      if (note) note.textContent = 'تعذّر إرسالها للمراجعة دلوقتي (يمكن النت وقع). الكلمة محفوظة على جهازك.';
+      if (note) note.textContent = 'لم تصل للمراجعة الآن (يمكن الاتصال وقع). الكلمة محفوظة على جهازك مؤقتًا، ويمكنك المحاولة مرة أخرى.';
     });
   });
 });
