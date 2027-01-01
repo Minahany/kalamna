@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فحص القاعدة | كلامنا</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <h1 style="font-size:24px">فحص الاتصال بقاعدة البيانات</h1>
+  <p class="lead">صفحة تشخيص داخلية. بترفع كلمة تجريبية بحالة pending، وبتقرأ الكلمات الموافق عليها، وبتتأكد إن الرجوع لملفات JSON شغال.</p>
+  <pre id="out" style="white-space:pre-wrap;background:var(--bg-2);padding:14px;border-radius:12px;min-height:200px;font-size:13px"></pre>
+  <p><a href="index.html" style="color:var(--accent)">رجوع للرئيسية</a></p>
+</main>
+<script src="db.js"></script>
+<script>
+(async () => {
+  const out = document.getElementById('out');
+  const log = (m) => { out.textContent += m + '\n'; };
+  log('1) الملف اتحمّل: ' + (window.KalamnaDB ? 'أيوه' : 'لأ'));
+  try {
+    const rows = await window.KalamnaDB.approved(5);
+    log('2) قراءة الموافق عليه: نجحت، عدد الصفوف ' + rows.length);
+  } catch (e) {
+    log('2) قراءة الموافق عليه: فشلت — ' + e.message);
+  }
+  try {
+    await window.KalamnaDB.addWord({ word: 'كلمة فحص', governorate: 'الإسكندرية', source: 'فحص تقني' });
+    log('3) إضافة كلمة pending: نجحت');
+  } catch (e) {
+    log('3) إضافة كلمة pending: فشلت — ' + e.message);
+  }
+  try {
+    const r = await fetch('taymour.json');
+    const j = await r.json();
+    log('4) الرجوع لملف JSON المحلي: شغال، عدد المداخل ' + (Array.isArray(j) ? j.length : Object.keys(j).length));
+  } catch (e) {
+    log('4) الرجوع لملف JSON المحلي: فشل — ' + e.message);
+  }
+  log('خلص الفحص.');
+})();
+</script>
+</body>
+</html>
