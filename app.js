@@ -207,9 +207,11 @@
       <div class="card wotd">
         <div class="wotd-top"><span>كلمة اليوم</span><span>من الطبقة الموثقة</span></div>
         <div class="wotd-body">
-          <div class="wotd-word">${esc(day.word)}</div>
-          <div class="wotd-where">${day.place ? esc(day.place) : 'المكان غير مسجَّل بعد'}</div>
-          ${day.coptic ? `<div class="coptic-line"><span class="cp-tag">بالقبطية</span>${copticInline(day)}</div>` : ''}
+          <div class="wotd-head">
+            <span class="wotd-word">${esc(day.word)}</span>
+            ${day.coptic ? `<span class="coptic-line"><span class="cp-tag">بالقبطية</span>${copticInline(day)}</span>` : ''}
+            <span class="wotd-where">${day.place ? esc(day.place) : 'المكان غير مسجَّل بعد'}</span>
+          </div>
           <p class="wotd-meaning">${esc(day.meaning)}</p>
           <div class="chips" style="margin-top:10px">${confChip(day.confidence)}<span class="chip">بيشاي ١٩٦٤، ${esc(day.locator)}</span></div>
           <div class="wotd-foot">
