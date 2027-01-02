@@ -515,7 +515,9 @@
           });
         }
       } catch { /* القاعدة غير متاحة: المساهمة محفوظة على الجهاز */ }
-      msg.textContent = 'تم الحفظ. شكرًا لمساهمتك.';
+      msg.textContent = kind === 'record'
+        ? 'تم حفظ الكلمة. الصوت بقي على جهازك، ولم يُرسل إلى الخادم.'
+        : 'تم حفظ الكلمة. تظهر في المعجم بعد المراجعة.';
       setTimeout(closeQuick, 1200);
     });
   };
@@ -696,11 +698,12 @@
 
       ${recSrc
         ? `${playerMarkup({ audio: { file: recSrc, speaker: isMachine ? 'تسجيل آلي' : (w.audio?.speaker || 'تسجيل من أهل الكلمة') } })}${isMachine ? '<p class="tts-note" style="margin-top:8px">تسجيل آلي، وليس صوتًا بشريًا.</p>' : ''}`
-        : `<div class="soft-box"><b>لا يوجد تسجيل لهذه الكلمة بعد</b><span>التسجيلات تأتي من أشخاص يقولون الكلمة في مكانها.</span></div>${ttsBox(w)}`}
+        : `<div class="soft-box"><b>لا يوجد تسجيل لهذه الكلمة بعد</b><span>التسجيلات الموجودة حاليًا مولّدة بصوت آلي، وليست أصوات متحدثين حقيقيين.</span></div>${ttsBox(w)}`}
       <div class="cta-row" style="margin-top:10px">
         <button type="button" class="btn btn-primary btn-sm" data-quick="record" data-id="${esc(w.id)}">${ICON.mic} ${recSrc ? 'سجّل نطقك أنت أيضًا' : 'سجّل صوتك لهذه الكلمة'}</button>
         <button class="btn btn-ghost btn-sm" id="shareBtn">${ICON.share} شارك الكلمة</button>
       </div>
+      <p class="hint" style="margin-top:8px">التسجيل الصوتي يُحفظ في متصفحك فقط في هذه النسخة، ولا يُرسل إلى الخادم بعد.</p>
 
       <div class="field"><h3>المكان</h3>
         ${placeLabel(w.place)
