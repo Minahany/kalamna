@@ -509,6 +509,8 @@
             meaning: realMeaning,
             example: base.example || null,
             governorate: kind === 'place' ? base.place.label : null,
+            origin: entry && entry.origin ? entry.origin : null,
+            confidence: entry && entry.confidence ? entry.confidence : null,
             source: 'مساهمة: ' + typeLabel + (cite ? ' — ' + cite : '')
           });
         }
@@ -688,7 +690,7 @@
         ${w.pronunciation && /[A-Za-z]/.test(w.pronunciation) ? `<div class="word-pron">${esc(w.pronunciation)}</div>` : ''}
         <div class="chips" style="margin-top:12px">
           ${w.layerKey === 'draft' ? `<span class="chip chip-mid">بانتظار المراجعة</span>` : (w.confidence ? confChip(w.confidence) : '')}
-          ${w.layerKey === 'taymour' ? '<span class="chip">طبقة المعاني</span>' : `<span class="chip chip-ink">${esc(w.origin || 'قبطي')}</span>`}
+          ${w.layerKey === 'taymour' ? '<span class="chip">طبقة المعاني</span>' : `<span class="chip chip-ink">${esc(w.origin || (w.layerKey === 'db' || w.layerKey === 'draft' ? 'أصل غير مذكور' : 'قبطي'))}</span>`}
         </div>
       </div>
 
