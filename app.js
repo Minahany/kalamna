@@ -481,23 +481,36 @@
     }
     wrap.querySelector('#qSave').addEventListener('click', async () => {
       const now = new Date().toISOString().slice(0, 10);
+      const typeLabel = kind === 'place' ? 'مكان الكلمة' : kind === 'sentence' ? 'جملة مثال' : 'تسجيل صوتي';
+      const entry = store.all().find((x) => normalize(x.word) === normalize(word)) || null;
+      const cite = entry ? (srcName(entry.sourceId) + (entry.locator ? '، ' + entry.locator : (entry.page ? '، ص ' + entry.page : ''))) : '';
+      const realMeaning = entry && entry.meaning ? entry.meaning : null;
       const base = { id: 'q-' + Date.now().toString(36), word, meaning: '', example: '', coptic: '', layerKey: 'draft', origin: '', confidence: '', sourceId: 'quick', originDetail: '', locator: '', disagreements: [], contributor: 'مساهم', addedAt: now, reviewStatus: 'بانتظار المراجعة', votes: { heard: 0, notHeard: 0 } };
       if (kind === 'place') {
         base.place = { label: wrap.querySelector('#qGov').value };
-        base.meaning = 'مساهمة: مكان الكلمة';
+        base.meaning = realMeaning || ('مساهمة: ' + typeLabel);
+        base.contribution = typeLabel;
       } else if (kind === 'sentence') {
         base.example = (wrap.querySelector('#qSent').value || '').trim();
         if (!base.example) { msg.textContent = 'اكتب الجملة الأول.'; return; }
-        base.meaning = 'مساهمة: جملة مثال';
+        base.meaning = realMeaning || ('مساهمة: ' + typeLabel);
+        base.contribution = typeLabel;
       } else {
         if (!blob) { msg.textContent = 'سجّل الصوت الأول.'; return; }
         base.audio = { file: blob, duration: secs + ' ثانية', speaker: (wrap.querySelector('#qSpeaker').value || '').trim() || null };
-        base.meaning = 'مساهمة: تسجيل صوتي';
+        base.meaning = realMeaning || ('مساهمة: ' + typeLabel);
+        base.contribution = typeLabel;
       }
       const d = store.drafts(); d.unshift(base); store.setDrafts(d);
       try {
         if (window.KalamnaDB) {
-          await window.KalamnaDB.addWord({ word, meaning: base.meaning, example: base.example || null, governorate: kind === 'place' ? base.place.label : null, source: 'مساهمة من صفحة الكلمة' });
+          await window.KalamnaDB.addWord({
+            word,
+            meaning: realMeaning,
+            example: base.example || null,
+            governorate: kind === 'place' ? base.place.label : null,
+            source: 'مساهمة: ' + typeLabel + (cite ? ' — ' + cite : '')
+          });
         }
       } catch { /* القاعدة غير متاحة: المساهمة محفوظة على الجهاز */ }
       msg.textContent = 'تم الحفظ. شكرًا لمساهمتك.';
@@ -642,6 +655,14 @@
       catch { store.dbRows = []; }
     }
     let w = store.find(id);
+    if (w && !w.place) {
+      try {
+        const rows = await loadPlaces();
+        const n = normalize(w.word);
+        const pr = rows.find((r) => r.id === w.id) || rows.find((r) => normalize(r.word) === n);
+        if (pr) w = { ...w, place: { label: pr.gov }, placeSrc: { file: pr.file, locator: pr.locator } };
+      } catch { /* لا مكان من المصدر */ }
+    }
     if (w && w.layerKey === 'everyday') {
       w = { ...w, locator: w.page ? ('ص ' + w.page) : '', originDetail: w.originForm ? ('الأصل: ' + w.originForm) : '', meaning: w.meaning || w.note || '' };
     }
@@ -681,7 +702,7 @@
 
       <div class="field"><h3>المكان</h3>
         ${placeLabel(w.place)
-          ? `<p>${esc(placeLabel(w.place))}</p>`
+          ? `<p>${esc(placeLabel(w.place))}</p>${w.placeSrc ? `<p class="hint">من المصدر: ${esc(placeSrcLabel(w.placeSrc))}</p>` : ''}`
           : `<div class="soft-box"><b>لم يُسجَّل مكان لهذه الكلمة بعد</b><span>المكان جزء من الكلمة. إن كنت تقولها في بلدك، سجّلها وحدّد محافظتك.</span><br><button type="button" class="btn btn-ghost btn-sm" style="margin-top:8px" data-quick="place" data-id="${esc(w.id)}">${ICON.plus} حدّد المكان</button></div>`}
       </div>
       ${w.coptic ? `<div class="field"><h3>بالقبطية</h3>
@@ -1026,6 +1047,12 @@
     return MAP;
   };
   const placeLabel = (p) => (p && typeof p === 'object' ? (p.label || '') : (p || ''));
+  const srcName = (k) => (k === 'taymour' ? 'معجم تيمور الكبير' : k === 'bishai' ? 'بيشاي ١٩٦٤' : k === 'everyday' ? 'باداوي وهندس ١٩٨٦' : '');
+  const fileToSrc = (f) => (!f ? 'everyday' : f.indexOf('taymour') === 0 ? 'taymour' : f.indexOf('bishai') === 0 ? 'bishai' : 'everyday');
+  const placeSrcLabel = (p) => {
+    const name = srcName(fileToSrc(p && p.file)) || 'المصدر';
+    return p && p.locator ? name + '، ' + p.locator : name;
+  };
   const PLACES = { rows: null };
   const loadPlaces = async () => {
     if (PLACES.rows) return PLACES.rows;
@@ -1160,16 +1187,20 @@
       statusLine.className = 'hint' + (kind === 'bad' ? ' rev-bad' : '');
     };
 
+    const typeOf = (s) => { const m = /^مساهمة:\s*([^—]+)/.exec(s || ''); return m ? m[1].trim() : ''; };
+    const citeOf = (s) => { const i = (s || '').indexOf('—'); return i > -1 ? s.slice(i + 1).trim() : ''; };
+
     const card = (w) => `
       <div class="card card-pad" style="margin-bottom:10px">
         <div class="orig-top"><span class="orig-word">${esc(w.word)}</span>
           <span class="chip chip-mid">بانتظار المراجعة</span></div>
         ${w.meaning ? `<p class="orig-meaning">${esc(w.meaning)}</p>` : ''}
         ${w.example ? `<p class="hint">${esc(w.example)}</p>` : ''}
+        ${typeOf(w.source) ? `<p class="hint">نوع المساهمة: ${esc(typeOf(w.source))}</p>` : ''}
         <div class="orig-meta">
           <span>${esc(w.governorate || 'مكان غير محدد')}</span>
           <span>${esc(w.origin || 'أصل غير مذكور')}</span>
-          ${w.source ? `<span>${esc(w.source)}</span>` : ''}
+          ${citeOf(w.source) ? `<span>${esc(citeOf(w.source))}</span>` : (w.source ? `<span>${esc(w.source)}</span>` : '')}
         </div>
         <div class="cta-row" style="margin-top:10px">
           <button class="btn btn-primary btn-sm" data-ok="${w.id}">اقبل</button>
